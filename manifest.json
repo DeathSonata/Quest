@@ -1,11 +1,11 @@
 {
- "version": "1.2.6",
- "size": 108986423,
- "sha256": "5e6cbce411c048de377817a5c262ffbae3d084beed809222a78c5c2e69920467",
+ "version": "1.2.7",
+ "size": 108967517,
+ "sha256": "9d5dffced4cc890545810b94b6a8fc9dd48fe52b369f3b040567265d09217176",
  "parts": [
-  "v1.2.6.part0",
-  "v1.2.6.part1",
-  "v1.2.6.part2"
+  "v1.2.7.part0",
+  "v1.2.7.part1",
+  "v1.2.7.part2"
  ],
- "notes": "Atur dan hapus side quest langsung dari notch."
+ "notes": "Perbaikan isi notch yang kadang kosong."
 }
