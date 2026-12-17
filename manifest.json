@@ -1,11 +1,11 @@
 {
- "version": "1.2.3",
- "size": 108972140,
- "sha256": "77ece440c454239f76580fadfb8771697794c120d87ebf3c25c3184145bd6b96",
+ "version": "1.2.4",
+ "size": 108958224,
+ "sha256": "e0ce63a2fc917f3f3f76b41304217865ef7b940303e554833aca920d4b7872e5",
  "parts": [
-  "v1.2.3.part0",
-  "v1.2.3.part1",
-  "v1.2.3.part2"
+  "v1.2.4.part0",
+  "v1.2.4.part1",
+  "v1.2.4.part2"
  ],
- "notes": "Tambah side quest dan jadwal langsung dari notch."
+ "notes": "Pomodoro baru, seret urutan side quest, Tanya AI, Shelf, notch lebih halus."
 }
