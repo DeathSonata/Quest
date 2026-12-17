@@ -1,0 +1,11 @@
+{
+ "version": "1.2.2",
+ "size": 108967562,
+ "sha256": "2cbba09233d13b05d750fb06bd1e6bdaaf2537ce6f47bf361e7076dfa62f8d5e",
+ "parts": [
+  "v1.2.2.part0",
+  "v1.2.2.part1",
+  "v1.2.2.part2"
+ ],
+ "notes": "Update satu tombol dari dalam app."
+}
