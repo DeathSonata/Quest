@@ -1,11 +1,11 @@
 {
- "version": "1.2.5",
- "size": 108974164,
- "sha256": "a1940780a109964057eb1028227c1b43b3ba6abdbc9edd8afce1431fbc9e1f5f",
+ "version": "1.2.6",
+ "size": 108986423,
+ "sha256": "5e6cbce411c048de377817a5c262ffbae3d084beed809222a78c5c2e69920467",
  "parts": [
-  "v1.2.5.part0",
-  "v1.2.5.part1",
-  "v1.2.5.part2"
+  "v1.2.6.part0",
+  "v1.2.6.part1",
+  "v1.2.6.part2"
  ],
- "notes": "Notch membuka dengan animasi pegas yang lebih halus."
+ "notes": "Atur dan hapus side quest langsung dari notch."
 }
