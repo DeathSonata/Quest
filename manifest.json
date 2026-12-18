@@ -1,11 +1,11 @@
 {
- "version": "1.2.15",
- "size": 109135169,
- "sha256": "b2d3946b7866ceb5abb5e54c03e358a3e1e0c96b81a38607d5dac128baeb1822",
+ "version": "1.2.16",
+ "size": 109062912,
+ "sha256": "9f9e7ca62f370da78e08f4136cb45e17f621b223600c0d6fbba349d6b20f506a",
  "parts": [
-  "v1.2.15.part0",
-  "v1.2.15.part1",
-  "v1.2.15.part2"
+  "v1.2.16.part0",
+  "v1.2.16.part1",
+  "v1.2.16.part2"
  ],
- "notes": "Semua side quest (termasuk bawaan) bisa dihapus."
+ "notes": "Tombol di notch menyala saat disorot kursor."
 }
