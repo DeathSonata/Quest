@@ -1,11 +1,11 @@
 {
- "version": "1.2.13",
- "size": 109083936,
- "sha256": "32cb1d37a4a4ed6a7dfb5c2eef2e5234d47ecd147088ef5c7a7dbfa761c1feeb",
+ "version": "1.2.14",
+ "size": 109141443,
+ "sha256": "5a1f344f5f5727410172b30eb8f387bdb6cdc97d14e47f540badb2325df77fea",
  "parts": [
-  "v1.2.13.part0",
-  "v1.2.13.part1",
-  "v1.2.13.part2"
+  "v1.2.14.part0",
+  "v1.2.14.part1",
+  "v1.2.14.part2"
  ],
- "notes": "Ikon baru: permata hijau."
+ "notes": "Skill bawaan bisa disembunyikan; ikon diperbarui otomatis."
 }
