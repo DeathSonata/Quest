@@ -1,11 +1,11 @@
 {
- "version": "1.2.12",
- "size": 109005193,
- "sha256": "8509dd880d379cc8ac637f48953bf5f1a0f758c287ee789a8ffc28285e3761ff",
+ "version": "1.2.13",
+ "size": 109083936,
+ "sha256": "32cb1d37a4a4ed6a7dfb5c2eef2e5234d47ecd147088ef5c7a7dbfa761c1feeb",
  "parts": [
-  "v1.2.12.part0",
-  "v1.2.12.part1",
-  "v1.2.12.part2"
+  "v1.2.13.part0",
+  "v1.2.13.part1",
+  "v1.2.13.part2"
  ],
- "notes": "Sinkron antar device lewat folder Google Drive (Pengaturan, Sinkron antar device)."
+ "notes": "Ikon baru: permata hijau."
 }
