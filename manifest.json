@@ -1,11 +1,11 @@
 {
- "version": "1.2.8",
- "size": 108949181,
- "sha256": "37683b35c51be49fff1e1bc97c0491a2621609a20acf2a7397233cdbc4ca1ef0",
+ "version": "1.2.9",
+ "size": 108959675,
+ "sha256": "c6ae49da897bbbedfcccc9abc3843abbdc504dd25c86fc8f51d62013ac957d63",
  "parts": [
-  "v1.2.8.part0",
-  "v1.2.8.part1",
-  "v1.2.8.part2"
+  "v1.2.9.part0",
+  "v1.2.9.part1",
+  "v1.2.9.part2"
  ],
- "notes": "Pilih tema yang tampil di notch lewat Pengaturan."
+ "notes": "Pilih stat langsung saat bikin/atur side quest di notch."
 }
