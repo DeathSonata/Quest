@@ -1,11 +1,11 @@
 {
- "version": "1.2.9",
- "size": 108959675,
- "sha256": "c6ae49da897bbbedfcccc9abc3843abbdc504dd25c86fc8f51d62013ac957d63",
+ "version": "1.2.10",
+ "size": 108986496,
+ "sha256": "1e99efe9506430e27e9072f08aee023793acd8aed0c8ee7e61fea830681cc1da",
  "parts": [
-  "v1.2.9.part0",
-  "v1.2.9.part1",
-  "v1.2.9.part2"
+  "v1.2.10.part0",
+  "v1.2.10.part1",
+  "v1.2.10.part2"
  ],
- "notes": "Pilih stat langsung saat bikin/atur side quest di notch."
+ "notes": "Perbaikan pilihan stat yang balik sendiri di form notch."
 }
