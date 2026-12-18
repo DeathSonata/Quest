@@ -1,11 +1,11 @@
 {
- "version": "1.2.11",
- "size": 109027649,
- "sha256": "e212b6294d533987724cd809113eccfe147f9ae09cd330943fd3c43a5f9019d1",
+ "version": "1.2.12",
+ "size": 109005193,
+ "sha256": "8509dd880d379cc8ac637f48953bf5f1a0f758c287ee789a8ffc28285e3761ff",
  "parts": [
-  "v1.2.11.part0",
-  "v1.2.11.part1",
-  "v1.2.11.part2"
+  "v1.2.12.part0",
+  "v1.2.12.part1",
+  "v1.2.12.part2"
  ],
- "notes": "Cek update lebih cepat (tanpa jeda 5 menit)."
+ "notes": "Sinkron antar device lewat folder Google Drive (Pengaturan, Sinkron antar device)."
 }
