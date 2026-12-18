@@ -1,11 +1,11 @@
 {
- "version": "1.2.14",
- "size": 109141443,
- "sha256": "5a1f344f5f5727410172b30eb8f387bdb6cdc97d14e47f540badb2325df77fea",
+ "version": "1.2.15",
+ "size": 109135169,
+ "sha256": "b2d3946b7866ceb5abb5e54c03e358a3e1e0c96b81a38607d5dac128baeb1822",
  "parts": [
-  "v1.2.14.part0",
-  "v1.2.14.part1",
-  "v1.2.14.part2"
+  "v1.2.15.part0",
+  "v1.2.15.part1",
+  "v1.2.15.part2"
  ],
- "notes": "Skill bawaan bisa disembunyikan; ikon diperbarui otomatis."
+ "notes": "Semua side quest (termasuk bawaan) bisa dihapus."
 }
