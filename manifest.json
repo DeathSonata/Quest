@@ -1,14 +1,23 @@
 {
- "version": "1.2.38",
- "size": 111471524,
- "sha256": "4db270a4ddba796354a51bb32e602f0dc18258664ee8e3cd43cc70385cb63804",
+ "version": "1.2.39",
+ "size": 111469630,
+ "sha256": "670be03806cc9e3ad11c736013a8ba3e6d05de487c1444a63f86271510715e89",
  "parts": [
-  "v1.2.38.part0",
-  "v1.2.38.part1",
-  "v1.2.38.part2"
+  "v1.2.39.part0",
+  "v1.2.39.part1",
+  "v1.2.39.part2"
  ],
- "notes": "Notch ringan (eksperimen)",
+ "notes": "Notch ringan: animasi mulus",
  "history": [
+  {
+   "v": "1.2.39",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan: animasi buka/tutup sekarang mulus mengikuti refresh layar, dengan gerak pegas yang sedikit memantul.",
+    "Notch ringan: bayangan lembut di bawah notch, isi panel muncul halus saat terbuka, dan daftar panjang memudar di bagian bawah.",
+    "Notch ringan lebih hemat: isi panel hanya digambar ulang saat berubah, dan diam total saat tidak ada yang bergerak."
+   ]
+  },
   {
    "v": "1.2.38",
    "d": "2026-12-22",
@@ -126,13 +135,6 @@
     "Deteksi aplikasi kerja bisa diatur sendiri (Pengaturan → Windows & notch → Integrasi Windows): tambah aplikasi dari daftar yang sedang terbuka atau tulis manual, lalu pilih skill yang timernya dimulai. Aturan bisa dihapus.",
     "Daftar sosmed anti doom-scroll bisa diatur: matikan yang tidak mau dihitung (misal Reddit), atau tambah sendiri dengan kata kunci judul jendela (misal Pinterest, Discord). Daftar yang sama dipakai Quest di HP dan launcher.",
     "Gelar karakter (tulisan di bawah nama) bisa dipilih: otomatis dari stat tertinggi (Petarung, Penjaga, Cendekiawan, Kreator, Pejuang, atau Generalist kalau seimbang) atau tulis sendiri. Ada di Pengaturan → Tampilan."
-   ]
-  },
-  {
-   "v": "1.2.24",
-   "d": "2026-12-22",
-   "items": [
-    "Mode Desktop \"Menempel di desktop\": bingkai putih di sekeliling panel dihilangkan, jadi panel tampil penuh seperti mode cadangan."
    ]
   }
  ]
