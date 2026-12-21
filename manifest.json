@@ -1,11 +1,110 @@
 {
- "version": "1.2.16",
- "size": 109062912,
- "sha256": "9f9e7ca62f370da78e08f4136cb45e17f621b223600c0d6fbba349d6b20f506a",
+ "version": "1.2.17",
+ "size": 109071487,
+ "sha256": "0261f8c5457cc66b03619eba2088a70a777371215e1e3dd8a370c3fdaaf96c0b",
  "parts": [
-  "v1.2.16.part0",
-  "v1.2.16.part1",
-  "v1.2.16.part2"
+  "v1.2.17.part0",
+  "v1.2.17.part1",
+  "v1.2.17.part2"
  ],
- "notes": "Tombol di notch menyala saat disorot kursor."
+ "notes": "Tombol pengingat lebih responsif, StandBy tidak muncul saat nonton, anti doom-scroll, geser notch-layar penuh, bilah atas auto-sembunyi, catatan perubahan per versi.",
+ "history": [
+  {
+   "v": "1.2.17",
+   "d": "2026-12-21",
+   "items": [
+    "Tombol pengingat (\"Sudah gerak\", \"+1 gelas\", \"Nanti\") sekarang langsung bereaksi saat ditekan, area kliknya lebih lebar, dan notch tidak lagi ikut membesar setelah diklik.",
+    "StandBy tidak muncul saat nonton: video yang sedang diputar di browser atau pemutar (YouTube, Netflix, Media Player, VLC, mpv, dll.) dianggap masih aktif.",
+    "Anti doom-scroll baru (Pengaturan → Anti doom-scroll): batas menit sosmed per hari, pengingat kalau scroll kelamaan, hari yang aman dapat +40 XP Tekad, opsional koin −20 kalau lewat batas. Butuh Diary PC.",
+    "Geser: di notch yang terbuka, tarik ke bawah untuk layar penuh. Di layar penuh, tarik garis kecil di tengah bilah atas ke atas (atau klik) untuk kembali ke notch.",
+    "Bilah atas jendela (QUEST · NOTCH · tombol jendela) sekarang tersembunyi dan muncul saat kursor ke paling atas. Bisa dimatikan di Pengaturan.",
+    "Catatan perubahan per versi: tampil sebelum update, sekali setelah update, dan riwayatnya ada di Pengaturan → Update app."
+   ]
+  },
+  {
+   "v": "1.2.16",
+   "d": "2026-12-18",
+   "items": [
+    "Tombol di notch menyala dan sedikit terangkat saat disorot kursor, di semua tema."
+   ]
+  },
+  {
+   "v": "1.2.15",
+   "d": "2026-12-18",
+   "items": [
+    "Semua side quest, termasuk bawaan, bisa dihapus dari Pengaturan (klik × dua kali)."
+   ]
+  },
+  {
+   "v": "1.2.14",
+   "d": "2026-12-18",
+   "items": [
+    "Skill bawaan bisa disembunyikan lewat Pengaturan → Skill bawaan. Skill yang tidak dipakai otomatis disembunyikan.",
+    "Setelah update, Windows diminta memuat ulang ikon app."
+   ]
+  },
+  {
+   "v": "1.2.13",
+   "d": "2026-12-18",
+   "items": [
+    "Ikon app baru: permata hijau dengan centang."
+   ]
+  },
+  {
+   "v": "1.2.12",
+   "d": "2026-12-18",
+   "items": [
+    "Sinkron antar device lewat folder Google Drive (Pengaturan → Sinkron antar device), dengan cadangan otomatis sebelum data ditimpa."
+   ]
+  },
+  {
+   "v": "1.2.11",
+   "d": "2026-12-18",
+   "items": [
+    "Cek update lebih cepat: update baru terdeteksi sekitar 1 menit setelah dirilis."
+   ]
+  },
+  {
+   "v": "1.2.10",
+   "d": "2026-12-18",
+   "items": [
+    "Perbaikan: pilihan stat di form side quest notch tidak lagi balik sendiri."
+   ]
+  },
+  {
+   "v": "1.2.9",
+   "d": "2026-12-18",
+   "items": [
+    "Form side quest di notch: pilih stat langsung (STR · VIT · INT · CRE · WIL), detail skill opsional, XP bisa diatur saat menambah."
+   ]
+  },
+  {
+   "v": "1.2.8",
+   "d": "2026-12-18",
+   "items": [
+    "Pilih tema yang tampil di notch lewat Pengaturan."
+   ]
+  },
+  {
+   "v": "1.2.7",
+   "d": "2026-12-17",
+   "items": [
+    "Perbaikan isi notch yang kadang kosong."
+   ]
+  },
+  {
+   "v": "1.2.6",
+   "d": "2026-12-17",
+   "items": [
+    "Atur dan hapus side quest langsung dari notch (tombol ⋯)."
+   ]
+  },
+  {
+   "v": "1.2.5",
+   "d": "2026-12-17",
+   "items": [
+    "Versi-versi awal: tambah side quest dan jadwal dari notch, urutkan side quest dengan seret, Tanya AI dan Shelf di notch, Pomodoro baru, animasi notch lebih halus, shortcut bisa diganti, avatar Roblox sendiri, update satu tombol."
+   ]
+  }
+ ]
 }
