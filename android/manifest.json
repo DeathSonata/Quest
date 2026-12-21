@@ -1,5 +1,5 @@
 {
- "version": "0.1.1",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.1.1.apk",
- "notes": "Perbaikan tampilan rusak di bawah layar, scroll lebih ringan, tampilan per tab, bar Sims tidak menutupi menu."
+ "version": "0.2.0",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.2.0.apk",
+ "notes": "Sinkron Google Drive pakai login akun (Pengaturan, Data & update)."
 }
