@@ -1,14 +1,23 @@
 {
- "version": "1.2.17",
- "size": 109071487,
- "sha256": "0261f8c5457cc66b03619eba2088a70a777371215e1e3dd8a370c3fdaaf96c0b",
+ "version": "1.2.18",
+ "size": 109062596,
+ "sha256": "1e40aaa49000cc43b19f597d06879febfb22d667ff17f6ab8c6d7caf98b42ff0",
  "parts": [
-  "v1.2.17.part0",
-  "v1.2.17.part1",
-  "v1.2.17.part2"
+  "v1.2.18.part0",
+  "v1.2.18.part1",
+  "v1.2.18.part2"
  ],
- "notes": "Tombol pengingat lebih responsif, StandBy tidak muncul saat nonton, anti doom-scroll, geser notch-layar penuh, bilah atas auto-sembunyi, catatan perubahan per versi.",
+ "notes": "Pengaturan dirapikan jadi 6 tab, ada kotak cari, catatan disingkat.",
  "history": [
+  {
+   "v": "1.2.18",
+   "d": "2026-12-21",
+   "items": [
+    "Pengaturan dirapikan jadi 6 tab: Quest & skill, Pengingat, Tampilan, Windows & notch, Data & update, Lainnya.",
+    "Kotak cari di atas Pengaturan: ketik misalnya \"tema\" atau \"backup\" untuk langsung menemukan bagiannya.",
+    "Catatan panjang di Pengaturan disingkat jadi satu baris; klik untuk membaca selengkapnya."
+   ]
+  },
   {
    "v": "1.2.17",
    "d": "2026-12-21",
