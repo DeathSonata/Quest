@@ -1,14 +1,26 @@
 {
- "version": "1.2.39",
- "size": 111469630,
- "sha256": "670be03806cc9e3ad11c736013a8ba3e6d05de487c1444a63f86271510715e89",
+ "version": "1.2.40",
+ "size": 112778610,
+ "sha256": "d70c6ce5e6731625784d5fbf9d62680a5abf577516ca9b8ade1d20afb38edd0c",
  "parts": [
-  "v1.2.39.part0",
-  "v1.2.39.part1",
-  "v1.2.39.part2"
+  "v1.2.40.part0",
+  "v1.2.40.part1",
+  "v1.2.40.part2"
  ],
- "notes": "Notch ringan: animasi mulus",
+ "notes": "Notch ringan bisa jalan sendiri: sinkron Google Drive, Diary PC, batas sosmed, dan deteksi aplikasi kerja tanpa app Quest besar.",
  "history": [
+  {
+   "v": "1.2.40",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan sekarang bisa jalan sendiri tanpa app Quest besar: sinkron Google Drive (pakai login yang sama) supaya HP tetap dapat data terbaru.",
+    "Notch ringan mencatat Diary PC sendiri (format sama, tanpa PowerShell). Logger lama otomatis diambil alih.",
+    "Notch ringan menghitung menit sosmed dan menampilkan layar batas sosmed sendiri: Tutup tab ini, Kembali kerja, dan 5 menit lagi (−10 koin).",
+    "Notch ringan mendeteksi aplikasi kerja (DaVinci Resolve, Roblox, dan aturanmu) lalu menawarkan atau langsung menyalakan timer sesuai mode deteksi.",
+    "Saat app Quest besar dibuka, ia tetap yang mengurus semuanya; notch hanya mengambil alih saat app ditutup.",
+    "Menu ikon notch di tray menampilkan status Drive dan Diary PC."
+   ]
+  },
   {
    "v": "1.2.39",
    "d": "2026-12-22",
@@ -126,15 +138,6 @@
    "d": "2026-12-22",
    "items": [
     "Tombol pengingat di notch (\"Udahan dulu\", \"+1 gelas\", \"Sudah gerak\", \"Nanti\") lebih gampang ditekan: tombolnya lebih besar, area kliknya lebih lebar, dan selama pengingat bertombol tampil, klik di dekatnya tidak lagi tembus ke aplikasi di belakang atau malah membuka notch."
-   ]
-  },
-  {
-   "v": "1.2.25",
-   "d": "2026-12-22",
-   "items": [
-    "Deteksi aplikasi kerja bisa diatur sendiri (Pengaturan → Windows & notch → Integrasi Windows): tambah aplikasi dari daftar yang sedang terbuka atau tulis manual, lalu pilih skill yang timernya dimulai. Aturan bisa dihapus.",
-    "Daftar sosmed anti doom-scroll bisa diatur: matikan yang tidak mau dihitung (misal Reddit), atau tambah sendiri dengan kata kunci judul jendela (misal Pinterest, Discord). Daftar yang sama dipakai Quest di HP dan launcher.",
-    "Gelar karakter (tulisan di bawah nama) bisa dipilih: otomatis dari stat tertinggi (Petarung, Penjaga, Cendekiawan, Kreator, Pejuang, atau Generalist kalau seimbang) atau tulis sendiri. Ada di Pengaturan → Tampilan."
    ]
   }
  ]
