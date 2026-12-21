@@ -1,14 +1,23 @@
 {
- "version": "1.2.21",
- "size": 109078722,
- "sha256": "2362b710e0d0ead772b79053a918e45c8f018cce33f3f240cc61ed6746173ecd",
+ "version": "1.2.22",
+ "size": 110066211,
+ "sha256": "15e8bd6f0b06b7184437a269768290c9c898e36c53bd8662d4e06613b668289c",
  "parts": [
-  "v1.2.21.part0",
-  "v1.2.21.part1",
-  "v1.2.21.part2"
+  "v1.2.22.part0",
+  "v1.2.22.part1",
+  "v1.2.22.part2"
  ],
- "notes": "Sinkron Google Drive pakai login akun.",
+ "notes": "Mode Desktop, tema Windows gaya Quest, paket ikon folder",
  "history": [
+  {
+   "v": "1.2.22",
+   "d": "2026-12-22",
+   "items": [
+    "Mode Desktop: panel Quest (jam, karakter, quest hari ini, pomodoro) menempel di desktop Windows. Nyalakan di Pengaturan → Windows & notch → Mode Desktop.",
+    "Tema Windows gaya Quest: wallpaper, lock screen, warna aksen teal, dan opsi taskbar teal. Bisa dikembalikan ke bawaan Windows.",
+    "Paket ikon folder gaya Quest (Recording, Editing, Naskah, Game, dan lainnya) yang bisa dipasang ke folder mana saja."
+   ]
+  },
   {
    "v": "1.2.21",
    "d": "2026-12-21",
@@ -118,13 +127,6 @@
    "d": "2026-12-18",
    "items": [
     "Pilih tema yang tampil di notch lewat Pengaturan."
-   ]
-  },
-  {
-   "v": "1.2.7",
-   "d": "2026-12-17",
-   "items": [
-    "Perbaikan isi notch yang kadang kosong."
    ]
   }
  ]
