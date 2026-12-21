@@ -1,14 +1,22 @@
 {
- "version": "1.2.30",
- "size": 110114851,
- "sha256": "7d1f306114ab5bf460360ef40ad9037eeccf8be6a48c2db5e729b5ee984c9fb1",
+ "version": "1.2.31",
+ "size": 110073955,
+ "sha256": "079a0346b871d03f36d462200d59f0e055959ec8a0e060962b3fa15ecb68b386",
  "parts": [
-  "v1.2.30.part0",
-  "v1.2.30.part1",
-  "v1.2.30.part2"
+  "v1.2.31.part0",
+  "v1.2.31.part1",
+  "v1.2.31.part2"
  ],
- "notes": "Berita 24 jam di notch dan panel desktop, jadwal AI ikut template",
+ "notes": "Side quest jadi Quest, perbaikan tombol pengingat",
  "history": [
+  {
+   "v": "1.2.31",
+   "d": "2026-12-22",
+   "items": [
+    "\"Side quest\" sekarang cukup disebut \"Quest\" di seluruh app, notch, dan panel desktop.",
+    "Tombol pengingat di notch: setelah ditekan, notch tidak lagi langsung terbuka sendiri walau kursor masih di atasnya, dan klik yang tersisa dari tombol tidak tembus membuka notch. Teks di notch tidak ikut terseleksi saat diklik."
+   ]
+  },
   {
    "v": "1.2.30",
    "d": "2026-12-22",
@@ -129,13 +137,6 @@
     "Geser: di notch yang terbuka, tarik ke bawah untuk layar penuh. Di layar penuh, tarik garis kecil di tengah bilah atas ke atas (atau klik) untuk kembali ke notch.",
     "Bilah atas jendela (QUEST · NOTCH · tombol jendela) sekarang tersembunyi dan muncul saat kursor ke paling atas. Bisa dimatikan di Pengaturan.",
     "Catatan perubahan per versi: tampil sebelum update, sekali setelah update, dan riwayatnya ada di Pengaturan → Update app."
-   ]
-  },
-  {
-   "v": "1.2.16",
-   "d": "2026-12-18",
-   "items": [
-    "Tombol di notch menyala dan sedikit terangkat saat disorot kursor, di semua tema."
    ]
   }
  ]
