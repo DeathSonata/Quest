@@ -1,14 +1,21 @@
 {
- "version": "1.2.25",
- "size": 110048260,
- "sha256": "b4ff7dbc48547dda6ba9b03c5dbaf8e334d81dfb7f4a3dc9168e1a93e7faa026",
+ "version": "1.2.26",
+ "size": 110058753,
+ "sha256": "20f70d13cf05b4162e100d91db80773db3b179f66a5f393db4164ec77a909126",
  "parts": [
-  "v1.2.25.part0",
-  "v1.2.25.part1",
-  "v1.2.25.part2"
+  "v1.2.26.part0",
+  "v1.2.26.part1",
+  "v1.2.26.part2"
  ],
- "notes": "Pengaturan yang bisa diatur sendiri",
+ "notes": "Tombol pengingat notch lebih gampang ditekan",
  "history": [
+  {
+   "v": "1.2.26",
+   "d": "2026-12-22",
+   "items": [
+    "Tombol pengingat di notch (\"Udahan dulu\", \"+1 gelas\", \"Sudah gerak\", \"Nanti\") lebih gampang ditekan: tombolnya lebih besar, area kliknya lebih lebar, dan selama pengingat bertombol tampil, klik di dekatnya tidak lagi tembus ke aplikasi di belakang atau malah membuka notch."
+   ]
+  },
   {
    "v": "1.2.25",
    "d": "2026-12-22",
@@ -123,13 +130,6 @@
    "d": "2026-12-18",
    "items": [
     "Sinkron antar device lewat folder Google Drive (Pengaturan → Sinkron antar device), dengan cadangan otomatis sebelum data ditimpa."
-   ]
-  },
-  {
-   "v": "1.2.11",
-   "d": "2026-12-18",
-   "items": [
-    "Cek update lebih cepat: update baru terdeteksi sekitar 1 menit setelah dirilis."
    ]
   }
  ]
