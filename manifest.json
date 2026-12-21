@@ -1,14 +1,23 @@
 {
- "version": "1.2.19",
- "size": 109065625,
- "sha256": "e2c24da04bd247bc252b39c66b162a07585d91d225f1881864712679689a6f3c",
+ "version": "1.2.20",
+ "size": 109081612,
+ "sha256": "496a9261596d1eb21d3633fd2c6959e0c93a2270b6a11df1a2d2f6aa744bdbef",
  "parts": [
-  "v1.2.19.part0",
-  "v1.2.19.part1",
-  "v1.2.19.part2"
+  "v1.2.20.part0",
+  "v1.2.20.part1",
+  "v1.2.20.part2"
  ],
- "notes": "Semua skill bisa diatur sendiri, sumber XP bisa diatur.",
+ "notes": "Pilihan model Gemini; gambar avatar di notifikasi notch diperbaiki.",
  "history": [
+  {
+   "v": "1.2.20",
+   "d": "2026-12-21",
+   "items": [
+    "Pilih model AI di Pengaturan → Lainnya → AI: Otomatis, Cepat (Flash-Lite), Pintar (Flash), atau Paling pintar (Pro).",
+    "Mode Otomatis sekarang pindah ke model Gemini lain kalau kuota satu model habis.",
+    "Perbaikan: gambar karakter di notifikasi notch (jadwal, titik cukup, dll.) sekarang memakai avatar milikmu, tidak lagi kosong."
+   ]
+  },
   {
    "v": "1.2.19",
    "d": "2026-12-21",
@@ -115,13 +124,6 @@
    "d": "2026-12-17",
    "items": [
     "Atur dan hapus side quest langsung dari notch (tombol ⋯)."
-   ]
-  },
-  {
-   "v": "1.2.5",
-   "d": "2026-12-17",
-   "items": [
-    "Versi-versi awal: tambah side quest dan jadwal dari notch, urutkan side quest dengan seret, Tanya AI dan Shelf di notch, Pomodoro baru, animasi notch lebih halus, shortcut bisa diganti, avatar Roblox sendiri, update satu tombol."
    ]
   }
  ]
