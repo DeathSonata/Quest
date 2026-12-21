@@ -1,14 +1,23 @@
 {
- "version": "1.2.37",
- "size": 110065458,
- "sha256": "9998984185c4f5a57cc527aaccf3b889377d2660538ba9d7ae1ffa8fc18e49d2",
+ "version": "1.2.38",
+ "size": 111471524,
+ "sha256": "4db270a4ddba796354a51bb32e602f0dc18258664ee8e3cd43cc70385cb63804",
  "parts": [
-  "v1.2.37.part0",
-  "v1.2.37.part1",
-  "v1.2.37.part2"
+  "v1.2.38.part0",
+  "v1.2.38.part1",
+  "v1.2.38.part2"
  ],
- "notes": "Angka RAM sama seperti Task Manager",
+ "notes": "Notch ringan (eksperimen)",
  "history": [
+  {
+   "v": "1.2.38",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan (eksperimen): notch Quest versi baru yang digambar langsung tanpa browser, sekitar 20 MB. Nyalakan di Pengaturan → Windows & notch → Notch ringan.",
+    "Isi notch ringan: pil kecil dengan jam dan timer yang sedang jalan; saat diarahkan mouse terbuka panel Fokus (timer kerja), Quest (daily, langkah main quest, side quest), Jadwal hari ini, dan Pomodoro; pengingat minum dan gerak; pemberitahuan jadwal; otomatis sembunyi saat game atau video layar penuh.",
+    "Saat notch ringan aktif, app Quest ini tidak lagi berjalan sebagai notch: buka lewat tombol \"Buka Quest\" di notch, lalu boleh ditutup sepenuhnya supaya RAM lega. Perubahan dari notch dan dari app saling tersinkron otomatis."
+   ]
+  },
   {
    "v": "1.2.37",
    "d": "2026-12-22",
@@ -124,14 +133,6 @@
    "d": "2026-12-22",
    "items": [
     "Mode Desktop \"Menempel di desktop\": bingkai putih di sekeliling panel dihilangkan, jadi panel tampil penuh seperti mode cadangan."
-   ]
-  },
-  {
-   "v": "1.2.23",
-   "d": "2026-12-22",
-   "items": [
-    "Daftar \"Halaman di notch\" di Pengaturan dirapikan: satu baris per halaman (centang, ikon, nama, tombol naik/turun) dan dibagi dua kolom, jadi tidak perlu scroll panjang. Halaman yang tidak dicentang tampil redup.",
-    "Sinkron antar device lewat folder disembunyikan karena sudah diganti Sinkron Google Drive. Kalau masih aktif, bagian itu tetap tampil dengan peringatan supaya dimatikan."
    ]
   }
  ]
