@@ -1,5 +1,5 @@
 {
- "version": "0.1.0",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.1.0.apk",
- "notes": "Versi HP pertama: quest, jadwal, pomodoro dengan notifikasi, tampilan Sims, Tanya AI Gemini."
+ "version": "0.1.1",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.1.1.apk",
+ "notes": "Perbaikan tampilan rusak di bawah layar, scroll lebih ringan, tampilan per tab, bar Sims tidak menutupi menu."
 }
