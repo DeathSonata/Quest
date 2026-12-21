@@ -1,14 +1,22 @@
 {
- "version": "1.2.35",
- "size": 110066670,
- "sha256": "97726256a81a89c9eb4fff23b1d49bb911c1ce4cd80a58c36fede6a2a165e145",
+ "version": "1.2.36",
+ "size": 110056022,
+ "sha256": "43e2d7c397e50e2074e1b2b1e19fa74b250d0a10d20a017bfc7437aab5b413b7",
  "parts": [
-  "v1.2.35.part0",
-  "v1.2.35.part1",
-  "v1.2.35.part2"
+  "v1.2.36.part0",
+  "v1.2.36.part1",
+  "v1.2.36.part2"
  ],
- "notes": "Preset performa dan info RAM",
+ "notes": "Angka RAM akurat, mode ramping lebih hemat",
  "history": [
+  {
+   "v": "1.2.36",
+   "d": "2026-12-22",
+   "items": [
+    "Cek pemakaian RAM sekarang menghitung memori pribadi tiap proses, jadi angkanya mendekati kolom Memory di Task Manager (sebelumnya ikut menghitung memori bersama, sehingga terlihat jauh lebih besar).",
+    "Mode memori ramping juga menjalankan suara di proses inti Quest dan tidak menyiapkan proses cadangan, jadi jumlah proses Quest berkurang. Berlaku setelah Quest dibuka ulang."
+   ]
+  },
   {
    "v": "1.2.35",
    "d": "2026-12-22",
@@ -126,14 +134,6 @@
     "Mode Desktop: panel Quest (jam, karakter, quest hari ini, pomodoro) menempel di desktop Windows. Nyalakan di Pengaturan → Windows & notch → Mode Desktop.",
     "Tema Windows gaya Quest: wallpaper, lock screen, warna aksen teal, dan opsi taskbar teal. Bisa dikembalikan ke bawaan Windows.",
     "Paket ikon folder gaya Quest (Recording, Editing, Naskah, Game, dan lainnya) yang bisa dipasang ke folder mana saja."
-   ]
-  },
-  {
-   "v": "1.2.21",
-   "d": "2026-12-21",
-   "items": [
-    "Sinkron Google Drive pakai login akun (Pengaturan → Data & update → Sinkron Google Drive). Data disimpan di folder tersembunyi khusus Quest di Drive-mu, dan otomatis nyambung dengan Quest di HP serta PC/laptop lain yang login dengan akun yang sama.",
-    "Tidak perlu lagi memasang Google Drive for desktop. Sinkron lewat folder tetap ada untuk yang lebih suka cara itu."
    ]
   }
  ]
