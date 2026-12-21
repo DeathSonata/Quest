@@ -1,14 +1,23 @@
 {
- "version": "1.2.34",
- "size": 110054280,
- "sha256": "4e5c3ee9b032b751f8f19a14321be33841593827a0dde380162086c2d597035c",
+ "version": "1.2.35",
+ "size": 110066670,
+ "sha256": "97726256a81a89c9eb4fff23b1d49bb911c1ce4cd80a58c36fede6a2a165e145",
  "parts": [
-  "v1.2.34.part0",
-  "v1.2.34.part1",
-  "v1.2.34.part2"
+  "v1.2.35.part0",
+  "v1.2.35.part1",
+  "v1.2.35.part2"
  ],
- "notes": "Tutup tab sosmed, waktu layar HP di Diary",
+ "notes": "Preset performa dan info RAM",
  "history": [
+  {
+   "v": "1.2.35",
+   "d": "2026-12-22",
+   "items": [
+    "Pengaturan → Lainnya → Performa & RAM: pilih preset Hemat RAM, Seimbang, atau Maksimal, atau atur satu per satu (layar batas disiapkan dari awal, helper Windows dimatikan saat tidak dipakai, bersihkan memori saat diam, lepas suara dari memori, mode memori ramping, animasi latar, efek blur).",
+    "Tombol \"Cek pemakaian RAM\" menampilkan RAM tiap bagian Quest (jendela, panel desktop, layar batas, grafis, helper Windows, proses latar) beserta totalnya. \"Bersihkan memori sekarang\" menampilkan angka sebelum dan sesudah.",
+    "Layar batas sosmed tidak lagi menyimpan jendela di memori setelah ditutup (kecuali di preset Maksimal)."
+   ]
+  },
   {
    "v": "1.2.34",
    "d": "2026-12-22",
@@ -125,15 +134,6 @@
    "items": [
     "Sinkron Google Drive pakai login akun (Pengaturan → Data & update → Sinkron Google Drive). Data disimpan di folder tersembunyi khusus Quest di Drive-mu, dan otomatis nyambung dengan Quest di HP serta PC/laptop lain yang login dengan akun yang sama.",
     "Tidak perlu lagi memasang Google Drive for desktop. Sinkron lewat folder tetap ada untuk yang lebih suka cara itu."
-   ]
-  },
-  {
-   "v": "1.2.20",
-   "d": "2026-12-21",
-   "items": [
-    "Pilih model AI di Pengaturan → Lainnya → AI: Otomatis, Cepat (Flash-Lite), Pintar (Flash), atau Paling pintar (Pro).",
-    "Mode Otomatis sekarang pindah ke model Gemini lain kalau kuota satu model habis.",
-    "Perbaikan: gambar karakter di notifikasi notch (jadwal, titik cukup, dll.) sekarang memakai avatar milikmu, tidak lagi kosong."
    ]
   }
  ]
