@@ -1,14 +1,23 @@
 {
- "version": "1.2.27",
- "size": 110107229,
- "sha256": "fb5498a564cfc432cd14426d886d57dd9c15db5e34b002cb72f06ff7f39d2700",
+ "version": "1.2.28",
+ "size": 110031520,
+ "sha256": "c0a3e5837c69a38c538c7b6bf33225a8900cd9707070932d1d7551ee6b6fae9d",
  "parts": [
-  "v1.2.27.part0",
-  "v1.2.27.part1",
-  "v1.2.27.part2"
+  "v1.2.28.part0",
+  "v1.2.28.part1",
+  "v1.2.28.part2"
  ],
- "notes": "Fitur AI: laporan mingguan, gelar AI, saran deteksi, quest dari tujuan",
+ "notes": "Blokir sosmed saat batas habis",
  "history": [
+  {
+   "v": "1.2.28",
+   "d": "2026-12-22",
+   "items": [
+    "Blokir sosmed saat batas habis (Pengaturan → Pengingat → Anti doom-scroll): kalau batas hari ini sudah lewat dan kamu membuka sosmed, layar penghalang muncul. \"Kembali kerja\" memperkecil jendela sosmed (atau menutup aplikasi desktop seperti Discord kalau dipilih).",
+    "Mode bisa dipilih: Mati (cuma diingatkan), Lunak (boleh 5 menit lagi dengan −10 koin, maksimal 2 kali sehari), atau Keras (terkunci sampai hari berganti). Butuh Diary PC menyala.",
+    "Batas dihitung dari total sosmed di PC dan HP. Di HP, blokir memakai layanan Aksesibilitas Quest (Quest HP 0.9.0)."
+   ]
+  },
   {
    "v": "1.2.27",
    "d": "2026-12-22",
@@ -126,13 +135,6 @@
    "items": [
     "Skill bawaan bisa disembunyikan lewat Pengaturan → Skill bawaan. Skill yang tidak dipakai otomatis disembunyikan.",
     "Setelah update, Windows diminta memuat ulang ikon app."
-   ]
-  },
-  {
-   "v": "1.2.13",
-   "d": "2026-12-18",
-   "items": [
-    "Ikon app baru: permata hijau dengan centang."
    ]
   }
  ]
