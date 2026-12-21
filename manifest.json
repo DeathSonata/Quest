@@ -1,14 +1,21 @@
 {
- "version": "1.2.23",
- "size": 110028601,
- "sha256": "f8f730ad29c38ee69c55d440ccd21aee2f4eab8746c819a98782a733d7e5e6d6",
+ "version": "1.2.24",
+ "size": 110058181,
+ "sha256": "45bfbdaedc6dfcf3aacd8e030f65afeddb41835a1477cbd5c6376872c3445652",
  "parts": [
-  "v1.2.23.part0",
-  "v1.2.23.part1",
-  "v1.2.23.part2"
+  "v1.2.24.part0",
+  "v1.2.24.part1",
+  "v1.2.24.part2"
  ],
- "notes": "Daftar halaman notch rapi, sinkron folder disembunyikan",
+ "notes": "Panel desktop tanpa bingkai putih",
  "history": [
+  {
+   "v": "1.2.24",
+   "d": "2026-12-22",
+   "items": [
+    "Mode Desktop \"Menempel di desktop\": bingkai putih di sekeliling panel dihilangkan, jadi panel tampil penuh seperti mode cadangan."
+   ]
+  },
   {
    "v": "1.2.23",
    "d": "2026-12-22",
@@ -121,13 +128,6 @@
    "d": "2026-12-18",
    "items": [
     "Perbaikan: pilihan stat di form side quest notch tidak lagi balik sendiri."
-   ]
-  },
-  {
-   "v": "1.2.9",
-   "d": "2026-12-18",
-   "items": [
-    "Form side quest di notch: pilih stat langsung (STR · VIT · INT · CRE · WIL), detail skill opsional, XP bisa diatur saat menambah."
    ]
   }
  ]
