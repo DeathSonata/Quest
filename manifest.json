@@ -1,14 +1,21 @@
 {
- "version": "1.2.32",
- "size": 110082594,
- "sha256": "f06deca70ac42ea0b46d5523ea17b3693280a3769c10acd396dc6b474591c49d",
+ "version": "1.2.33",
+ "size": 110106215,
+ "sha256": "627e454762e985e908dd7993dd0e64540d4c910b41d387cdb3c8a79f952f869c",
  "parts": [
-  "v1.2.32.part0",
-  "v1.2.32.part1",
-  "v1.2.32.part2"
+  "v1.2.33.part0",
+  "v1.2.33.part1",
+  "v1.2.33.part2"
  ],
- "notes": "Daily, Main, dan Side quest",
+ "notes": "Ikon Alt+Tab memakai logo baru",
  "history": [
+  {
+   "v": "1.2.33",
+   "d": "2026-12-22",
+   "items": [
+    "Ikon Quest di Alt+Tab dan taskbar sekarang memakai logo baru (sebelumnya masih tertimpa logo lama saat app dibuka)."
+   ]
+  },
   {
    "v": "1.2.32",
    "d": "2026-12-22",
@@ -128,15 +135,6 @@
     "Skill tidak lagi dibedakan bawaan dan sendiri: semua skill bisa diganti nama, dipindah stat, dihapus, dan dipulihkan dari satu daftar di tab Quest & skill.",
     "Skill yang dihapus hilang dari daftar dan pilihan quest (termasuk Recording), tapi XP lamanya tetap masuk ke stat.",
     "Sumber XP bisa diatur: XP per menit timer kerja (dan masuk ke skill mana), bonus titik cukup, main quest, video selesai, pomodoro, dan combo side quest. Ada tombol untuk kembali ke angka bawaan."
-   ]
-  },
-  {
-   "v": "1.2.18",
-   "d": "2026-12-21",
-   "items": [
-    "Pengaturan dirapikan jadi 6 tab: Quest & skill, Pengingat, Tampilan, Windows & notch, Data & update, Lainnya.",
-    "Kotak cari di atas Pengaturan: ketik misalnya \"tema\" atau \"backup\" untuk langsung menemukan bagiannya.",
-    "Catatan panjang di Pengaturan disingkat jadi satu baris; klik untuk membaca selengkapnya."
    ]
   }
  ]
