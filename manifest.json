@@ -1,14 +1,24 @@
 {
- "version": "1.2.41",
- "size": 112803394,
- "sha256": "598dbbe5c2a9870d873c92dd2992cdd72e0ffa9041496cbf595b7b4411daa2e5",
+ "version": "1.2.42",
+ "size": 112824115,
+ "sha256": "51e2b0b196d00394a61d6ba4e9f1489029fbe9bf8aced427bfe47aca0395dc68",
  "parts": [
-  "v1.2.41.part0",
-  "v1.2.41.part1",
-  "v1.2.41.part2"
+  "v1.2.42.part0",
+  "v1.2.42.part1",
+  "v1.2.42.part2"
  ],
- "notes": "Animasi notch dirombak ala Nusa, plus halaman Musik, Berita, dan tombol + untuk quest/jadwal di notch.",
+ "notes": "Notch ringan jadi pilihan awal di instalasi baru, ada sambutan, tombol kembali ke notch lama di tray, dan catatan error + nyala ulang otomatis.",
  "history": [
+  {
+   "v": "1.2.42",
+   "d": "2026-12-22",
+   "items": [
+    "Instalasi baru langsung memakai notch ringan. Instalasi lama tidak berubah, dan notch lama (versi browser) tetap ada sebagai cadangan di Pengaturan.",
+    "Saat pertama kali jalan, notch ringan menampilkan sambutan singkat: cara membuka panel, tombol +, dan cara kembali ke notch lama.",
+    "Menu ikon Quest Notch di tray punya pilihan \"Pakai notch lama (versi browser)\": notch ringan berhenti dan app Quest kembali menjadi notch.",
+    "Kalau notch ringan error, penyebabnya dicatat ke file crash.log lalu notch menyala lagi sendiri (maksimal 3 kali dalam 10 menit). Catatannya bisa dibuka lewat menu tray \"Buka catatan error\"."
+   ]
+  },
   {
    "v": "1.2.41",
    "d": "2026-12-22",
@@ -133,16 +143,6 @@
     "Blokir sosmed saat batas habis (Pengaturan → Pengingat → Anti doom-scroll): kalau batas hari ini sudah lewat dan kamu membuka sosmed, layar penghalang muncul. \"Kembali kerja\" memperkecil jendela sosmed (atau menutup aplikasi desktop seperti Discord kalau dipilih).",
     "Mode bisa dipilih: Mati (cuma diingatkan), Lunak (boleh 5 menit lagi dengan −10 koin, maksimal 2 kali sehari), atau Keras (terkunci sampai hari berganti). Butuh Diary PC menyala.",
     "Batas dihitung dari total sosmed di PC dan HP. Di HP, blokir memakai layanan Aksesibilitas Quest (Quest HP 0.9.0)."
-   ]
-  },
-  {
-   "v": "1.2.27",
-   "d": "2026-12-22",
-   "items": [
-    "Laporan petualangan mingguan dari AI: tiap Senin AI menulis cerita singkat minggu lalu (yang bagus, yang bolong, dan satu saran) plus gelar unik minggu itu. Bisa juga dibuat lewat tombol di Rekap mingguan.",
-    "Gelar karakter bisa \"Dari AI, berganti tiap minggu\", lengkap dengan riwayat gelar di Pengaturan → Tampilan → Gelar karakter.",
-    "Deteksi aplikasi kerja: tombol \"Sarankan dengan AI\" mengusulkan aturan dari Diary PC dan aplikasi yang terbuka; aturan bisa berdasarkan judul jendela (misal tab YouTube Studio); nama proses dicocokkan lebih longgar (obs cocok dengan obs64.exe).",
-    "Buat side quest dari tujuan: tulis tujuanmu, AI menyusun 3-5 quest harian lengkap dengan target, XP, dan skill (Pengaturan → Quest & skill → Papan quest)."
    ]
   }
  ]
