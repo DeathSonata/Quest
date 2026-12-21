@@ -1,14 +1,24 @@
 {
- "version": "1.2.43",
- "size": 113041025,
- "sha256": "c580971662f052eec3974f1fc358c6b20d1dc74b85383cb7b4b4552e4136e91c",
+ "version": "1.2.44",
+ "size": 112993620,
+ "sha256": "e9b8ff540edad4ef892a862852ba2def4d51fe89b27fed78655ce82636186daa",
  "parts": [
-  "v1.2.43.part0",
-  "v1.2.43.part1",
-  "v1.2.43.part2"
+  "v1.2.44.part0",
+  "v1.2.44.part1",
+  "v1.2.44.part2"
  ],
- "notes": "Notch ringan ala Nusa: transisi halaman, sembunyi otomatis, Pomodoro baru, Shelf, dan musik dari sesi media Windows.",
+ "notes": "Lirik lagu tersinkron, slider volume, riwayat clipboard di Shelf, dan perbaikan UI yang tabrakan.",
  "history": [
+  {
+   "v": "1.2.44",
+   "d": "2026-12-22",
+   "items": [
+    "Lirik lagu tersinkron di halaman Musik (dari LRCLIB): baris yang sedang dinyanyikan tampil terang dan naik halus mengikuti lagu. Lirik disimpan supaya lagu yang sama tidak dicari ulang.",
+    "Slider volume sungguhan di halaman Musik: klik untuk mengatur, klik ikon speaker untuk bisu, atau putar roda mouse di halaman Musik.",
+    "Shelf punya mode Clipboard: 25 teks atau link terakhir yang kamu salin, klik untuk menyalin lagi, buka link, atau hapus. Hanya disimpan di memori (hilang saat notch ditutup), dan isi dari pengelola kata sandi tidak dicatat.",
+    "Perbaikan: bar progres Fokus tidak lagi menabrak tombol, tanggal di kepala panel tidak menabrak tombol di samping judul, dan halaman baru seperti Shelf selalu muncul walau sebelumnya kamu pernah menyembunyikan halaman lain."
+   ]
+  },
   {
    "v": "1.2.43",
    "d": "2026-12-22",
@@ -139,13 +149,6 @@
     "Halaman baru Berita di notch: rangkuman 24 jam Indonesia dan Dunia, otomatis diperbarui sekitar jam 06.30 dan 17.00, plus tombol Perbarui.",
     "Kartu Berita 24 jam di panel Mode Desktop (bisa dimatikan di Pengaturan → Mode Desktop). Klik berita untuk membuka sumbernya.",
     "Jadwal buatan AI sekarang mengikuti template rutinitas sebagai patokan utama; catatan kebiasaan hanya dipakai untuk jam bangun, tidur, dan energi."
-   ]
-  },
-  {
-   "v": "1.2.29",
-   "d": "2026-12-22",
-   "items": [
-    "Layar penghalang sosmed sekarang muncul langsung (kurang dari setengah detik) saat kamu membuka atau pindah ke tab sosmed setelah batas habis, tidak perlu menunggu Diary PC."
    ]
   }
  ]
