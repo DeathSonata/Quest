@@ -1,14 +1,23 @@
 {
- "version": "1.2.18",
- "size": 109062596,
- "sha256": "1e40aaa49000cc43b19f597d06879febfb22d667ff17f6ab8c6d7caf98b42ff0",
+ "version": "1.2.19",
+ "size": 109065625,
+ "sha256": "e2c24da04bd247bc252b39c66b162a07585d91d225f1881864712679689a6f3c",
  "parts": [
-  "v1.2.18.part0",
-  "v1.2.18.part1",
-  "v1.2.18.part2"
+  "v1.2.19.part0",
+  "v1.2.19.part1",
+  "v1.2.19.part2"
  ],
- "notes": "Pengaturan dirapikan jadi 6 tab, ada kotak cari, catatan disingkat.",
+ "notes": "Semua skill bisa diatur sendiri, sumber XP bisa diatur.",
  "history": [
+  {
+   "v": "1.2.19",
+   "d": "2026-12-21",
+   "items": [
+    "Skill tidak lagi dibedakan bawaan dan sendiri: semua skill bisa diganti nama, dipindah stat, dihapus, dan dipulihkan dari satu daftar di tab Quest & skill.",
+    "Skill yang dihapus hilang dari daftar dan pilihan quest (termasuk Recording), tapi XP lamanya tetap masuk ke stat.",
+    "Sumber XP bisa diatur: XP per menit timer kerja (dan masuk ke skill mana), bonus titik cukup, main quest, video selesai, pomodoro, dan combo side quest. Ada tombol untuk kembali ke angka bawaan."
+   ]
+  },
   {
    "v": "1.2.18",
    "d": "2026-12-21",
