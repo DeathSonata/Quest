@@ -1,14 +1,26 @@
 {
- "version": "1.2.31",
- "size": 110073955,
- "sha256": "079a0346b871d03f36d462200d59f0e055959ec8a0e060962b3fa15ecb68b386",
+ "version": "1.2.32",
+ "size": 110082594,
+ "sha256": "f06deca70ac42ea0b46d5523ea17b3693280a3769c10acd396dc6b474591c49d",
  "parts": [
-  "v1.2.31.part0",
-  "v1.2.31.part1",
-  "v1.2.31.part2"
+  "v1.2.32.part0",
+  "v1.2.32.part1",
+  "v1.2.32.part2"
  ],
- "notes": "Side quest jadi Quest, perbaikan tombol pengingat",
+ "notes": "Daily, Main, dan Side quest",
  "history": [
+  {
+   "v": "1.2.32",
+   "d": "2026-12-22",
+   "items": [
+    "Quest sekarang dibagi tiga di tab Quest: Daily quest (reset tiap hari), Main quest (tujuan besar yang dipecah jadi langkah), dan Side quest (tugas sekali jalan, tidak reset).",
+    "Main quest: tambah, ubah nama, urutkan, dan hapus langkah; atur skill, XP per langkah, bonus selesai, dan tenggat. Sematkan (★) supaya langkah berikutnya muncul di beranda dan notch. Klaim hadiah saat semua langkah beres, atau selesaikan lebih awal. Bisa diarsipkan dan diaktifkan lagi. Tombol AI untuk memecah tujuan jadi langkah.",
+    "Side quest: pilih berat (XP), skill, dan tenggat; sematkan ke atas; bisa dijadikan main quest. Yang sudah selesai tersimpan 14 hari dan bisa dibatalkan.",
+    "Daily quest bisa diatur muncul di hari tertentu saja (misal Sen, Rab, Jum) di Pengaturan → Quest & skill → Papan quest.",
+    "Notch: langkah main quest yang disematkan dan side quest yang belum selesai ikut tampil di halaman Quest. Tombol + di notch bisa langsung membuat side quest.",
+    "Kartu \"Main quest hari ini\" di beranda diganti nama jadi \"Fokus hari ini\" supaya tidak tertukar."
+   ]
+  },
   {
    "v": "1.2.31",
    "d": "2026-12-22",
@@ -125,18 +137,6 @@
     "Pengaturan dirapikan jadi 6 tab: Quest & skill, Pengingat, Tampilan, Windows & notch, Data & update, Lainnya.",
     "Kotak cari di atas Pengaturan: ketik misalnya \"tema\" atau \"backup\" untuk langsung menemukan bagiannya.",
     "Catatan panjang di Pengaturan disingkat jadi satu baris; klik untuk membaca selengkapnya."
-   ]
-  },
-  {
-   "v": "1.2.17",
-   "d": "2026-12-21",
-   "items": [
-    "Tombol pengingat (\"Sudah gerak\", \"+1 gelas\", \"Nanti\") sekarang langsung bereaksi saat ditekan, area kliknya lebih lebar, dan notch tidak lagi ikut membesar setelah diklik.",
-    "StandBy tidak muncul saat nonton: video yang sedang diputar di browser atau pemutar (YouTube, Netflix, Media Player, VLC, mpv, dll.) dianggap masih aktif.",
-    "Anti doom-scroll baru (Pengaturan → Anti doom-scroll): batas menit sosmed per hari, pengingat kalau scroll kelamaan, hari yang aman dapat +40 XP Tekad, opsional koin −20 kalau lewat batas. Butuh Diary PC.",
-    "Geser: di notch yang terbuka, tarik ke bawah untuk layar penuh. Di layar penuh, tarik garis kecil di tengah bilah atas ke atas (atau klik) untuk kembali ke notch.",
-    "Bilah atas jendela (QUEST · NOTCH · tombol jendela) sekarang tersembunyi dan muncul saat kursor ke paling atas. Bisa dimatikan di Pengaturan.",
-    "Catatan perubahan per versi: tampil sebelum update, sekali setelah update, dan riwayatnya ada di Pengaturan → Update app."
    ]
   }
  ]
