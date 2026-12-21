@@ -1,14 +1,23 @@
 {
- "version": "1.2.29",
- "size": 110064827,
- "sha256": "484866fd13ec60b69cb1d0daf28d6818370dedbfc2e5c501bf436455ba40e2d6",
+ "version": "1.2.30",
+ "size": 110114851,
+ "sha256": "7d1f306114ab5bf460360ef40ad9037eeccf8be6a48c2db5e729b5ee984c9fb1",
  "parts": [
-  "v1.2.29.part0",
-  "v1.2.29.part1",
-  "v1.2.29.part2"
+  "v1.2.30.part0",
+  "v1.2.30.part1",
+  "v1.2.30.part2"
  ],
- "notes": "Layar penghalang sosmed muncul langsung",
+ "notes": "Berita 24 jam di notch dan panel desktop, jadwal AI ikut template",
  "history": [
+  {
+   "v": "1.2.30",
+   "d": "2026-12-22",
+   "items": [
+    "Halaman baru Berita di notch: rangkuman 24 jam Indonesia dan Dunia, otomatis diperbarui sekitar jam 06.30 dan 17.00, plus tombol Perbarui.",
+    "Kartu Berita 24 jam di panel Mode Desktop (bisa dimatikan di Pengaturan → Mode Desktop). Klik berita untuk membuka sumbernya.",
+    "Jadwal buatan AI sekarang mengikuti template rutinitas sebagai patokan utama; catatan kebiasaan hanya dipakai untuk jam bangun, tidur, dan energi."
+   ]
+  },
   {
    "v": "1.2.29",
    "d": "2026-12-22",
@@ -127,13 +136,6 @@
    "d": "2026-12-18",
    "items": [
     "Tombol di notch menyala dan sedikit terangkat saat disorot kursor, di semua tema."
-   ]
-  },
-  {
-   "v": "1.2.15",
-   "d": "2026-12-18",
-   "items": [
-    "Semua side quest, termasuk bawaan, bisa dihapus dari Pengaturan (klik × dua kali)."
    ]
   }
  ]
