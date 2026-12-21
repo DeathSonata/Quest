@@ -1,14 +1,23 @@
 {
- "version": "1.2.24",
- "size": 110058181,
- "sha256": "45bfbdaedc6dfcf3aacd8e030f65afeddb41835a1477cbd5c6376872c3445652",
+ "version": "1.2.25",
+ "size": 110048260,
+ "sha256": "b4ff7dbc48547dda6ba9b03c5dbaf8e334d81dfb7f4a3dc9168e1a93e7faa026",
  "parts": [
-  "v1.2.24.part0",
-  "v1.2.24.part1",
-  "v1.2.24.part2"
+  "v1.2.25.part0",
+  "v1.2.25.part1",
+  "v1.2.25.part2"
  ],
- "notes": "Panel desktop tanpa bingkai putih",
+ "notes": "Pengaturan yang bisa diatur sendiri",
  "history": [
+  {
+   "v": "1.2.25",
+   "d": "2026-12-22",
+   "items": [
+    "Deteksi aplikasi kerja bisa diatur sendiri (Pengaturan → Windows & notch → Integrasi Windows): tambah aplikasi dari daftar yang sedang terbuka atau tulis manual, lalu pilih skill yang timernya dimulai. Aturan bisa dihapus.",
+    "Daftar sosmed anti doom-scroll bisa diatur: matikan yang tidak mau dihitung (misal Reddit), atau tambah sendiri dengan kata kunci judul jendela (misal Pinterest, Discord). Daftar yang sama dipakai Quest di HP dan launcher.",
+    "Gelar karakter (tulisan di bawah nama) bisa dipilih: otomatis dari stat tertinggi (Petarung, Penjaga, Cendekiawan, Kreator, Pejuang, atau Generalist kalau seimbang) atau tulis sendiri. Ada di Pengaturan → Tampilan."
+   ]
+  },
   {
    "v": "1.2.24",
    "d": "2026-12-22",
@@ -121,13 +130,6 @@
    "d": "2026-12-18",
    "items": [
     "Cek update lebih cepat: update baru terdeteksi sekitar 1 menit setelah dirilis."
-   ]
-  },
-  {
-   "v": "1.2.10",
-   "d": "2026-12-18",
-   "items": [
-    "Perbaikan: pilihan stat di form side quest notch tidak lagi balik sendiri."
    ]
   }
  ]
