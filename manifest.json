@@ -1,14 +1,26 @@
 {
- "version": "1.2.42",
- "size": 112824115,
- "sha256": "51e2b0b196d00394a61d6ba4e9f1489029fbe9bf8aced427bfe47aca0395dc68",
+ "version": "1.2.43",
+ "size": 113041025,
+ "sha256": "c580971662f052eec3974f1fc358c6b20d1dc74b85383cb7b4b4552e4136e91c",
  "parts": [
-  "v1.2.42.part0",
-  "v1.2.42.part1",
-  "v1.2.42.part2"
+  "v1.2.43.part0",
+  "v1.2.43.part1",
+  "v1.2.43.part2"
  ],
- "notes": "Notch ringan jadi pilihan awal di instalasi baru, ada sambutan, tombol kembali ke notch lama di tray, dan catatan error + nyala ulang otomatis.",
+ "notes": "Notch ringan ala Nusa: transisi halaman, sembunyi otomatis, Pomodoro baru, Shelf, dan musik dari sesi media Windows.",
  "history": [
+  {
+   "v": "1.2.43",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan bergaya Nusa (tetap warna Sims): kepala berisi tanggal dan jam, bar ikon halaman di bawah, panah kiri/kanan, dan tiap halaman punya ukuran panel sendiri.",
+    "Transisi antar halaman: isi halaman bergeser dan memudar sementara kepala dan bar ikon tetap di tempat; ukuran panel berubah halus. Geser touchpad ke samping juga pindah halaman.",
+    "Sembunyi otomatis: kalau tidak dipakai beberapa detik, notch mengecil jadi garis tipis di tepi atas dan muncul lagi saat mouse mendekat. Bisa dimatikan atau diatur waktunya di Pengaturan → Notch ringan.",
+    "Pomodoro baru: bar fase per ronde (fokus 1–4, istirahat, istirahat panjang) yang bisa diklik untuk loncat maju atau mundur, tombol Mulai/Jeda dan reset, plus status dan progres fase.",
+    "Shelf: seret file ke notch (notch otomatis terbuka saat file didekatkan), klik untuk membuka, salin untuk ditempel di folder atau chat, seret keluar lagi ke aplikasi lain, dan hapus dari Shelf.",
+    "Musik membaca sesi media Windows: judul, artis, gambar album, posisi lagu yang bisa diklik untuk loncat, status putar/jeda, dari Spotify, browser (termasuk tab di belakang), dan pemutar lain. Pil notch menampilkan tanda saat musik diputar."
+   ]
+  },
   {
    "v": "1.2.42",
    "d": "2026-12-22",
@@ -134,15 +146,6 @@
    "d": "2026-12-22",
    "items": [
     "Layar penghalang sosmed sekarang muncul langsung (kurang dari setengah detik) saat kamu membuka atau pindah ke tab sosmed setelah batas habis, tidak perlu menunggu Diary PC."
-   ]
-  },
-  {
-   "v": "1.2.28",
-   "d": "2026-12-22",
-   "items": [
-    "Blokir sosmed saat batas habis (Pengaturan → Pengingat → Anti doom-scroll): kalau batas hari ini sudah lewat dan kamu membuka sosmed, layar penghalang muncul. \"Kembali kerja\" memperkecil jendela sosmed (atau menutup aplikasi desktop seperti Discord kalau dipilih).",
-    "Mode bisa dipilih: Mati (cuma diingatkan), Lunak (boleh 5 menit lagi dengan −10 koin, maksimal 2 kali sehari), atau Keras (terkunci sampai hari berganti). Butuh Diary PC menyala.",
-    "Batas dihitung dari total sosmed di PC dan HP. Di HP, blokir memakai layanan Aksesibilitas Quest (Quest HP 0.9.0)."
    ]
   }
  ]
