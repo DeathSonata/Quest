@@ -1,14 +1,22 @@
 {
- "version": "1.2.20",
- "size": 109081612,
- "sha256": "496a9261596d1eb21d3633fd2c6959e0c93a2270b6a11df1a2d2f6aa744bdbef",
+ "version": "1.2.21",
+ "size": 109078722,
+ "sha256": "2362b710e0d0ead772b79053a918e45c8f018cce33f3f240cc61ed6746173ecd",
  "parts": [
-  "v1.2.20.part0",
-  "v1.2.20.part1",
-  "v1.2.20.part2"
+  "v1.2.21.part0",
+  "v1.2.21.part1",
+  "v1.2.21.part2"
  ],
- "notes": "Pilihan model Gemini; gambar avatar di notifikasi notch diperbaiki.",
+ "notes": "Sinkron Google Drive pakai login akun.",
  "history": [
+  {
+   "v": "1.2.21",
+   "d": "2026-12-21",
+   "items": [
+    "Sinkron Google Drive pakai login akun (Pengaturan → Data & update → Sinkron Google Drive). Data disimpan di folder tersembunyi khusus Quest di Drive-mu, dan otomatis nyambung dengan Quest di HP serta PC/laptop lain yang login dengan akun yang sama.",
+    "Tidak perlu lagi memasang Google Drive for desktop. Sinkron lewat folder tetap ada untuk yang lebih suka cara itu."
+   ]
+  },
   {
    "v": "1.2.20",
    "d": "2026-12-21",
@@ -117,13 +125,6 @@
    "d": "2026-12-17",
    "items": [
     "Perbaikan isi notch yang kadang kosong."
-   ]
-  },
-  {
-   "v": "1.2.6",
-   "d": "2026-12-17",
-   "items": [
-    "Atur dan hapus side quest langsung dari notch (tombol ⋯)."
    ]
   }
  ]
