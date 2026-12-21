@@ -1,14 +1,21 @@
 {
- "version": "1.2.28",
- "size": 110031520,
- "sha256": "c0a3e5837c69a38c538c7b6bf33225a8900cd9707070932d1d7551ee6b6fae9d",
+ "version": "1.2.29",
+ "size": 110064827,
+ "sha256": "484866fd13ec60b69cb1d0daf28d6818370dedbfc2e5c501bf436455ba40e2d6",
  "parts": [
-  "v1.2.28.part0",
-  "v1.2.28.part1",
-  "v1.2.28.part2"
+  "v1.2.29.part0",
+  "v1.2.29.part1",
+  "v1.2.29.part2"
  ],
- "notes": "Blokir sosmed saat batas habis",
+ "notes": "Layar penghalang sosmed muncul langsung",
  "history": [
+  {
+   "v": "1.2.29",
+   "d": "2026-12-22",
+   "items": [
+    "Layar penghalang sosmed sekarang muncul langsung (kurang dari setengah detik) saat kamu membuka atau pindah ke tab sosmed setelah batas habis, tidak perlu menunggu Diary PC."
+   ]
+  },
   {
    "v": "1.2.28",
    "d": "2026-12-22",
@@ -127,14 +134,6 @@
    "d": "2026-12-18",
    "items": [
     "Semua side quest, termasuk bawaan, bisa dihapus dari Pengaturan (klik × dua kali)."
-   ]
-  },
-  {
-   "v": "1.2.14",
-   "d": "2026-12-18",
-   "items": [
-    "Skill bawaan bisa disembunyikan lewat Pengaturan → Skill bawaan. Skill yang tidak dipakai otomatis disembunyikan.",
-    "Setelah update, Windows diminta memuat ulang ikon app."
    ]
   }
  ]
