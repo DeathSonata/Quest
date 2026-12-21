@@ -1,14 +1,24 @@
 {
- "version": "1.2.26",
- "size": 110058753,
- "sha256": "20f70d13cf05b4162e100d91db80773db3b179f66a5f393db4164ec77a909126",
+ "version": "1.2.27",
+ "size": 110107229,
+ "sha256": "fb5498a564cfc432cd14426d886d57dd9c15db5e34b002cb72f06ff7f39d2700",
  "parts": [
-  "v1.2.26.part0",
-  "v1.2.26.part1",
-  "v1.2.26.part2"
+  "v1.2.27.part0",
+  "v1.2.27.part1",
+  "v1.2.27.part2"
  ],
- "notes": "Tombol pengingat notch lebih gampang ditekan",
+ "notes": "Fitur AI: laporan mingguan, gelar AI, saran deteksi, quest dari tujuan",
  "history": [
+  {
+   "v": "1.2.27",
+   "d": "2026-12-22",
+   "items": [
+    "Laporan petualangan mingguan dari AI: tiap Senin AI menulis cerita singkat minggu lalu (yang bagus, yang bolong, dan satu saran) plus gelar unik minggu itu. Bisa juga dibuat lewat tombol di Rekap mingguan.",
+    "Gelar karakter bisa \"Dari AI, berganti tiap minggu\", lengkap dengan riwayat gelar di Pengaturan → Tampilan → Gelar karakter.",
+    "Deteksi aplikasi kerja: tombol \"Sarankan dengan AI\" mengusulkan aturan dari Diary PC dan aplikasi yang terbuka; aturan bisa berdasarkan judul jendela (misal tab YouTube Studio); nama proses dicocokkan lebih longgar (obs cocok dengan obs64.exe).",
+    "Buat side quest dari tujuan: tulis tujuanmu, AI menyusun 3-5 quest harian lengkap dengan target, XP, dan skill (Pengaturan → Quest & skill → Papan quest)."
+   ]
+  },
   {
    "v": "1.2.26",
    "d": "2026-12-22",
@@ -123,13 +133,6 @@
    "d": "2026-12-18",
    "items": [
     "Ikon app baru: permata hijau dengan centang."
-   ]
-  },
-  {
-   "v": "1.2.12",
-   "d": "2026-12-18",
-   "items": [
-    "Sinkron antar device lewat folder Google Drive (Pengaturan → Sinkron antar device), dengan cadangan otomatis sebelum data ditimpa."
    ]
   }
  ]
