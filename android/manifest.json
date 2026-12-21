@@ -1,5 +1,5 @@
 {
- "version": "0.2.0",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.2.0.apk",
- "notes": "Sinkron Google Drive pakai login akun (Pengaturan, Data & update)."
+ "version": "0.2.1",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.2.1.apk",
+ "notes": "Perbaikan: Sinkron Google Drive, simpan backup, dan notifikasi pomodoro sekarang muncul/berfungsi."
 }
