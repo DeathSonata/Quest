@@ -1,14 +1,26 @@
 {
- "version": "1.2.52",
- "size": 113200231,
- "sha256": "8b708ee4b79ee2fd8833e8de0f40d41cecf9184a2b33a6cab6a2113e98530b24",
+ "version": "1.2.53",
+ "size": 113170446,
+ "sha256": "e3fdc7257a13e60a80bf63c99780e4e5f3b4b39e36d9248dde5483e22c70e4f1",
  "parts": [
-  "v1.2.52.part0",
-  "v1.2.52.part1",
-  "v1.2.52.part2"
+  "v1.2.53.part0",
+  "v1.2.53.part1",
+  "v1.2.53.part2"
  ],
- "notes": "Kartu Proyek: tahap bisa diatur, jam terisi sendiri dari timer kerja",
+ "notes": "Bilah atas jendela diperbaiki, Daily quest diatur langsung di kartunya",
  "history": [
+  {
+   "v": "1.2.53",
+   "d": "2026-12-22",
+   "items": [
+    "Perbaikan: bilah atas jendela (notch, perbesar, kecilkan, tutup) tidak bisa dipanggil. Sekarang selalu tampil di jendela biasa, dan hanya sembunyi saat layar penuh.",
+    "Daily quest diatur langsung di kartunya lewat tombol Atur: nama, jenis, target, skill, XP, hari muncul, urutan, dan hapus.",
+    "Kolom + Tambah quest di bawah daftar: cukup ketik nama lalu Enter.",
+    "Form catat makanan dilipat; tekan Catat untuk membukanya.",
+    "Skill kembar bisa digabung di Pengaturan, bagian Skill & XP, tanpa XP yang hilang.",
+    "Perbaikan: quest dengan dua skill sekarang bisa dibatalkan centangnya."
+   ]
+  },
   {
    "v": "1.2.52",
    "d": "2026-12-22",
@@ -161,15 +173,6 @@
     "Notch ringan: animasi buka/tutup sekarang mulus mengikuti refresh layar, dengan gerak pegas yang sedikit memantul.",
     "Notch ringan: bayangan lembut di bawah notch, isi panel muncul halus saat terbuka, dan daftar panjang memudar di bagian bawah.",
     "Notch ringan lebih hemat: isi panel hanya digambar ulang saat berubah, dan diam total saat tidak ada yang bergerak."
-   ]
-  },
-  {
-   "v": "1.2.38",
-   "d": "2026-12-22",
-   "items": [
-    "Notch ringan (eksperimen): notch Quest versi baru yang digambar langsung tanpa browser, sekitar 20 MB. Nyalakan di Pengaturan → Windows & notch → Notch ringan.",
-    "Isi notch ringan: pil kecil dengan jam dan timer yang sedang jalan; saat diarahkan mouse terbuka panel Fokus (timer kerja), Quest (daily, langkah main quest, side quest), Jadwal hari ini, dan Pomodoro; pengingat minum dan gerak; pemberitahuan jadwal; otomatis sembunyi saat game atau video layar penuh.",
-    "Saat notch ringan aktif, app Quest ini tidak lagi berjalan sebagai notch: buka lewat tombol \"Buka Quest\" di notch, lalu boleh ditutup sepenuhnya supaya RAM lega. Perubahan dari notch dan dari app saling tersinkron otomatis."
    ]
   }
  ]
