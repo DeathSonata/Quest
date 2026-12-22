@@ -1,14 +1,25 @@
 {
- "version": "1.2.45",
- "size": 113008354,
- "sha256": "fbc7a0059861e67f951784b1e50a72de2d2ce4120c294af3ad6a9ed1e862f30f",
+ "version": "1.2.46",
+ "size": 113050056,
+ "sha256": "be1d5f62a1986a607335459a608a78ad998ad6377667aebca865cf81fa8621f4",
  "parts": [
-  "v1.2.45.part0",
-  "v1.2.45.part1",
-  "v1.2.45.part2"
+  "v1.2.46.part0",
+  "v1.2.46.part1",
+  "v1.2.46.part2"
  ],
- "notes": "Diary menampilkan bar waktu layar HP di bawah bar PC, total layar gabungan, dan status logger yang lebih jelas.",
+ "notes": "Ganti mode notch dengan Ctrl+Alt+N, klik kanan di notch, atau menu tray; halaman ikut terbawa dan tanpa jeda kosong.",
  "history": [
+  {
+   "v": "1.2.46",
+   "d": "2026-12-22",
+   "items": [
+    "Ganti mode notch lebih praktis: tekan Ctrl+Alt+N untuk bolak-balik antara notch ringan dan notch lama (versi browser).",
+    "Klik kanan di notch (yang mana pun) memunculkan menu: Buka Quest, Ganti mode notch, Sembunyikan 30 menit, dan Keluar.",
+    "Menu tray app Quest dan Quest Notch sama-sama punya pilihan ganti mode, plus Tampilkan notch lagi saat sedang disembunyikan.",
+    "Saat ganti mode, halaman yang sedang terbuka ikut terbawa, dan notch lama baru ditutup setelah notch baru siap (tanpa jeda kosong). Kalau app Quest cuma dipakai sebagai notch, app itu ditutup saat pindah ke notch ringan supaya RAM lega.",
+    "Kalau notch ringan error berulang, otomatis kembali ke notch lama supaya notch tidak hilang."
+   ]
+  },
   {
    "v": "1.2.45",
    "d": "2026-12-22",
@@ -141,14 +152,6 @@
     "Daily quest bisa diatur muncul di hari tertentu saja (misal Sen, Rab, Jum) di Pengaturan → Quest & skill → Papan quest.",
     "Notch: langkah main quest yang disematkan dan side quest yang belum selesai ikut tampil di halaman Quest. Tombol + di notch bisa langsung membuat side quest.",
     "Kartu \"Main quest hari ini\" di beranda diganti nama jadi \"Fokus hari ini\" supaya tidak tertukar."
-   ]
-  },
-  {
-   "v": "1.2.31",
-   "d": "2026-12-22",
-   "items": [
-    "\"Side quest\" sekarang cukup disebut \"Quest\" di seluruh app, notch, dan panel desktop.",
-    "Tombol pengingat di notch: setelah ditekan, notch tidak lagi langsung terbuka sendiri walau kursor masih di atasnya, dan klik yang tersisa dari tombol tidak tembus membuka notch. Teks di notch tidak ikut terseleksi saat diklik."
    ]
   }
  ]
