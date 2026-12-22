@@ -1,5 +1,5 @@
 {
- "version": "0.9.9",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.9.apk",
- "notes": "Tampilan Sims dirapikan: profil lebih padat, Jadwal lebih mudah dibaca, font Nunito. Tampilan percobaan dihapus."
+ "version": "0.9.10",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.10.apk",
+ "notes": "Kartu Proyek: tahap bisa diatur sendiri, jam terisi otomatis dari timer kerja, yang tampil cuma tahap aktif."
 }
