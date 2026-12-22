@@ -1,5 +1,5 @@
 {
- "version": "0.9.13",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.13.apk",
- "notes": "Quest menyesuaikan tujuanmu, hadiah tiap naik level, Proyek masuk Main quest, Weekly Quest"
+ "version": "0.9.14",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.14.apk",
+ "notes": "AI memilih model sesuai tugas dan turun otomatis kalau jatah gratis habis"
 }
