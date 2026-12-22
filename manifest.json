@@ -1,14 +1,24 @@
 {
- "version": "1.2.46",
- "size": 113050056,
- "sha256": "be1d5f62a1986a607335459a608a78ad998ad6377667aebca865cf81fa8621f4",
+ "version": "1.2.47",
+ "size": 113041256,
+ "sha256": "cbbe4276caf954c04f499c3631c70d693573fc3055b6abf2ccf4234af4bdf75b",
  "parts": [
-  "v1.2.46.part0",
-  "v1.2.46.part1",
-  "v1.2.46.part2"
+  "v1.2.47.part0",
+  "v1.2.47.part1",
+  "v1.2.47.part2"
  ],
- "notes": "Ganti mode notch dengan Ctrl+Alt+N, klik kanan di notch, atau menu tray; halaman ikut terbawa dan tanpa jeda kosong.",
+ "notes": "Sampul lagu pas di tengah, volume dinamis yang bisa digeser, dan volume muncul di pil ala Dynamic Island.",
  "history": [
+  {
+   "v": "1.2.47",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan: sampul lagu sekarang pas di tengah. Sebelumnya terpotong dari pojok kiri, dan pinggiran hitam atau polos dari gambar YouTube ikut terbawa.",
+    "Notch ringan: nama artis \"- Topic\" dari YouTube dirapikan.",
+    "Volume dinamis: bar volume langsung mengikuti saat volume diubah dari keyboard atau Windows, bisa digeser, isinya bergerak halus, dan ikon speaker berubah sesuai level (bisu, pelan, sedang, keras).",
+    "Volume di pil ala Dynamic Island: saat volume diubah dan notch tertutup, pil memanjang sebentar menampilkan bar dan persentase volume (atau Bisu). Klik untuk membuka halaman Musik."
+   ]
+  },
   {
    "v": "1.2.46",
    "d": "2026-12-22",
@@ -140,18 +150,6 @@
    "d": "2026-12-22",
    "items": [
     "Ikon Quest di Alt+Tab dan taskbar sekarang memakai logo baru (sebelumnya masih tertimpa logo lama saat app dibuka)."
-   ]
-  },
-  {
-   "v": "1.2.32",
-   "d": "2026-12-22",
-   "items": [
-    "Quest sekarang dibagi tiga di tab Quest: Daily quest (reset tiap hari), Main quest (tujuan besar yang dipecah jadi langkah), dan Side quest (tugas sekali jalan, tidak reset).",
-    "Main quest: tambah, ubah nama, urutkan, dan hapus langkah; atur skill, XP per langkah, bonus selesai, dan tenggat. Sematkan (★) supaya langkah berikutnya muncul di beranda dan notch. Klaim hadiah saat semua langkah beres, atau selesaikan lebih awal. Bisa diarsipkan dan diaktifkan lagi. Tombol AI untuk memecah tujuan jadi langkah.",
-    "Side quest: pilih berat (XP), skill, dan tenggat; sematkan ke atas; bisa dijadikan main quest. Yang sudah selesai tersimpan 14 hari dan bisa dibatalkan.",
-    "Daily quest bisa diatur muncul di hari tertentu saja (misal Sen, Rab, Jum) di Pengaturan → Quest & skill → Papan quest.",
-    "Notch: langkah main quest yang disematkan dan side quest yang belum selesai ikut tampil di halaman Quest. Tombol + di notch bisa langsung membuat side quest.",
-    "Kartu \"Main quest hari ini\" di beranda diganti nama jadi \"Fokus hari ini\" supaya tidak tertukar."
    ]
   }
  ]
