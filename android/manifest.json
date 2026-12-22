@@ -1,5 +1,5 @@
 {
- "version": "0.9.7",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.7.apk",
- "notes": "Daftar aplikasi bisa Otomatis (16 kelompok), Atur sendiri, atau Polos. Pindahkan aplikasi, buat dan urutkan kelompokmu, lalu loncat antar kelompok dari deretan tombol di atas."
+ "version": "0.9.8",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.8.apk",
+ "notes": "Tampilan baru (percobaan): profil satu baris, tab di bawah, quest langsung terlihat. Bisa balik ke yang lama kapan saja."
 }
