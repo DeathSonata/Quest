@@ -1,14 +1,25 @@
 {
- "version": "1.2.51",
- "size": 113187982,
- "sha256": "77352b674ac9f812996f941939c160b4f930d42b3cc1862503207b39e9adc368",
+ "version": "1.2.52",
+ "size": 113200231,
+ "sha256": "8b708ee4b79ee2fd8833e8de0f40d41cecf9184a2b33a6cab6a2113e98530b24",
  "parts": [
-  "v1.2.51.part0",
-  "v1.2.51.part1",
-  "v1.2.51.part2"
+  "v1.2.52.part0",
+  "v1.2.52.part1",
+  "v1.2.52.part2"
  ],
- "notes": "Notch lama kini sama dengan notch baru, tampilan Sims dirapikan, tampilan percobaan dihapus",
+ "notes": "Kartu Proyek: tahap bisa diatur, jam terisi sendiri dari timer kerja",
  "history": [
+  {
+   "v": "1.2.52",
+   "d": "2026-12-22",
+   "items": [
+    "Pipeline video jadi kartu Proyek: bisa dipakai untuk video, tugas kuliah, atau kerjaan apa pun.",
+    "Tahap bersatuan jam atau menit terisi sendiri dari timer kerja, termasuk kerja yang dicatat notch dan HP.",
+    "Tombol Atur tahap: ubah nama, target, satuan, skill, dan urutan; tambah atau hapus tahap.",
+    "Yang tampil cuma tahap yang sedang dikerjakan, sisanya dilipat.",
+    "Preset Seimbang dan Lengkap tidak lagi menyalakan kartu Proyek dan info video sendiri."
+   ]
+  },
   {
    "v": "1.2.51",
    "d": "2026-12-22",
@@ -159,13 +170,6 @@
     "Notch ringan (eksperimen): notch Quest versi baru yang digambar langsung tanpa browser, sekitar 20 MB. Nyalakan di Pengaturan → Windows & notch → Notch ringan.",
     "Isi notch ringan: pil kecil dengan jam dan timer yang sedang jalan; saat diarahkan mouse terbuka panel Fokus (timer kerja), Quest (daily, langkah main quest, side quest), Jadwal hari ini, dan Pomodoro; pengingat minum dan gerak; pemberitahuan jadwal; otomatis sembunyi saat game atau video layar penuh.",
     "Saat notch ringan aktif, app Quest ini tidak lagi berjalan sebagai notch: buka lewat tombol \"Buka Quest\" di notch, lalu boleh ditutup sepenuhnya supaya RAM lega. Perubahan dari notch dan dari app saling tersinkron otomatis."
-   ]
-  },
-  {
-   "v": "1.2.37",
-   "d": "2026-12-22",
-   "items": [
-    "Cek pemakaian RAM sekarang mengukur memori yang benar-benar ada di RAM dengan cara yang sama seperti Task Manager. Memori yang hanya dipesan (belum dipakai atau dipindah ke disk) ditampilkan terpisah di bawah total."
    ]
   }
  ]
