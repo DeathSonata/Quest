@@ -1,5 +1,5 @@
 {
- "version": "0.9.6",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.6.apk",
- "notes": "Daftar aplikasi otomatis per kategori (sosmed terlipat di bawah), saran aplikasi jam ini di layar utama, waktu layar HP kini tampil sebagai bar di Diary, dan tampilan update yang rapi."
+ "version": "0.9.7",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.7.apk",
+ "notes": "Daftar aplikasi bisa Otomatis (16 kelompok), Atur sendiri, atau Polos. Pindahkan aplikasi, buat dan urutkan kelompokmu, lalu loncat antar kelompok dari deretan tombol di atas."
 }
