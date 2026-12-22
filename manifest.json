@@ -1,14 +1,26 @@
 {
- "version": "1.2.58",
- "size": 113239673,
- "sha256": "7aec621caa2e9aecbe777b3f3dde621110a7bf31363763cf43434eb7e58cbeea",
+ "version": "1.3.0",
+ "size": 113282677,
+ "sha256": "8101b6604d0654f76d792bd6b03fad8431ae560820d4175afc7b3452569f2abc",
  "parts": [
-  "v1.2.58.part0",
-  "v1.2.58.part1",
-  "v1.2.58.part2"
+  "v1.3.0.part0",
+  "v1.3.0.part1",
+  "v1.3.0.part2"
  ],
- "notes": "Kartu Keuangan: uang putih dan target belanja, plus perbaikan editor proyek",
+ "notes": "Quest jadi dua saja: Daily dan Proyek, satu tombol + Quest, proyek kebiasaan 7 hari",
  "history": [
+  {
+   "v": "1.3.0",
+   "d": "2026-12-22",
+   "items": [
+    "Quest sekarang cuma dua: Daily (dilakukan berulang) dan Proyek (ada garis akhirnya). Main quest dan Side quest lama otomatis tampil sebagai Proyek",
+    "Satu tombol + Quest untuk semuanya. Bisa diisikan AI, atau minta ide kalau belum tahu mau apa",
+    "Proyek kebiasaan membuat Daily-nya sendiri dan terisi tiap Daily dicentang, misalnya 5 dari 7 hari",
+    "Hari yang terlewat hangus, tapi proyeknya lanjut. Kalau target sudah tidak kekejar, bisa diulang, targetnya diturunkan, atau diakhiri",
+    "Proyek yang berhasil bertanya: Daily-nya diteruskan, dihapus, atau diulang lagi",
+    "Kartu Fokus hari ini dihapus, dan Weekly Quest diganti proyek 7 hari. Weekly Quest yang sedang jalan tetap bisa diselesaikan"
+   ]
+  },
   {
    "v": "1.2.58",
    "d": "2026-12-22",
@@ -169,16 +181,6 @@
     "Diary: waktu layar HP sekarang tampil sebagai bar tipis di bawah bar PC dengan jam yang sejajar, jadi kelihatan kapan kamu pindah ke HP. Butuh Quest HP 0.9.6.",
     "Diary: baris baru \"Total layar\" menjumlahkan PC dan HP.",
     "Diary: tulisan \"Menunggu catatan pertama dari logger…\" tidak lagi muncul saat catatan sudah ada; diganti jam catatan terakhir, atau peringatan kalau logger berhenti mencatat lebih dari 5 menit."
-   ]
-  },
-  {
-   "v": "1.2.44",
-   "d": "2026-12-22",
-   "items": [
-    "Lirik lagu tersinkron di halaman Musik (dari LRCLIB): baris yang sedang dinyanyikan tampil terang dan naik halus mengikuti lagu. Lirik disimpan supaya lagu yang sama tidak dicari ulang.",
-    "Slider volume sungguhan di halaman Musik: klik untuk mengatur, klik ikon speaker untuk bisu, atau putar roda mouse di halaman Musik.",
-    "Shelf punya mode Clipboard: 25 teks atau link terakhir yang kamu salin, klik untuk menyalin lagi, buka link, atau hapus. Hanya disimpan di memori (hilang saat notch ditutup), dan isi dari pengelola kata sandi tidak dicatat.",
-    "Perbaikan: bar progres Fokus tidak lagi menabrak tombol, tanggal di kepala panel tidak menabrak tombol di samping judul, dan halaman baru seperti Shelf selalu muncul walau sebelumnya kamu pernah menyembunyikan halaman lain."
    ]
   }
  ]
