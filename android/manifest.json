@@ -1,5 +1,5 @@
 {
- "version": "0.9.16",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.16.apk",
- "notes": "Kartu Keuangan: uang putih dan target belanja, plus perbaikan editor proyek"
+ "version": "0.10.0",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.10.0.apk",
+ "notes": "Quest jadi dua saja: Daily dan Proyek, satu tombol + Quest, proyek kebiasaan 7 hari"
 }
