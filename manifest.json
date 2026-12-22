@@ -1,14 +1,24 @@
 {
- "version": "1.2.49",
- "size": 113062146,
- "sha256": "61b585207e32f0c6469a21964d0a6f22a32a3a64f63479675f42e261b3047c01",
+ "version": "1.2.50",
+ "size": 113160726,
+ "sha256": "43dc0c9496dc0a55be9cf2c4507bc8f7fc7e73a5ddab2917bf2be3890e5a316f",
  "parts": [
-  "v1.2.49.part0",
-  "v1.2.49.part1",
-  "v1.2.49.part2"
+  "v1.2.50.part0",
+  "v1.2.50.part1",
+  "v1.2.50.part2"
  ],
- "notes": "Maskot plumbob, info laptop (baterai, kecerahan, Wi-Fi), salin teks dari layar (Ctrl+Alt+T), Tanya AI di notch (Ctrl+Alt+Space), opsi Shelf, pil minimal, dan pilih layar.",
+ "notes": "Tampilan Sims baru (percobaan), bisa balik ke yang lama kapan saja.",
  "history": [
+  {
+   "v": "1.2.50",
+   "d": "2026-12-22",
+   "items": [
+    "Tampilan Sims baru (percobaan): panel karakter di bawah, fokus, quest, jadwal, dan main quest terlihat sekaligus tanpa scroll. Warna latar berubah mengikuti suasana hati.",
+    "Bisa balik ke tampilan lama kapan saja: tombol di bilah atas, atau Pengaturan → Tampilan → Versi tampilan Sims. Datamu tidak berubah, dan pilihannya diatur per perangkat.",
+    "Main quest tampil sebagai jalur langkah menuju hadiah. Ketuk langkah yang sedang aktif untuk menyelesaikannya.",
+    "Perbaikan: pemberitahuan kecil di tema Sims sekarang muncul di tengah, tidak lagi terpotong di layar sempit."
+   ]
+  },
   {
    "v": "1.2.49",
    "d": "2026-12-22",
@@ -151,15 +161,6 @@
    "items": [
     "Cek pemakaian RAM sekarang menghitung memori pribadi tiap proses, jadi angkanya mendekati kolom Memory di Task Manager (sebelumnya ikut menghitung memori bersama, sehingga terlihat jauh lebih besar).",
     "Mode memori ramping juga menjalankan suara di proses inti Quest dan tidak menyiapkan proses cadangan, jadi jumlah proses Quest berkurang. Berlaku setelah Quest dibuka ulang."
-   ]
-  },
-  {
-   "v": "1.2.35",
-   "d": "2026-12-22",
-   "items": [
-    "Pengaturan → Lainnya → Performa & RAM: pilih preset Hemat RAM, Seimbang, atau Maksimal, atau atur satu per satu (layar batas disiapkan dari awal, helper Windows dimatikan saat tidak dipakai, bersihkan memori saat diam, lepas suara dari memori, mode memori ramping, animasi latar, efek blur).",
-    "Tombol \"Cek pemakaian RAM\" menampilkan RAM tiap bagian Quest (jendela, panel desktop, layar batas, grafis, helper Windows, proses latar) beserta totalnya. \"Bersihkan memori sekarang\" menampilkan angka sebelum dan sesudah.",
-    "Layar batas sosmed tidak lagi menyimpan jendela di memori setelah ditutup (kecuali di preset Maksimal)."
    ]
   }
  ]
