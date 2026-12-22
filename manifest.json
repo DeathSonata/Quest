@@ -1,14 +1,23 @@
 {
- "version": "1.5.1",
- "size": 113471897,
- "sha256": "feb887b6cc06988bef55f7d30d6a58c0b8ec31fdb4498e9fab28afa2f745f760",
+ "version": "1.5.2",
+ "size": 113692893,
+ "sha256": "2c92fea293661607b09cce005b87ec2219d4c880f2f2b3bf35e140567073417d",
  "parts": [
-  "v1.5.1.part0",
-  "v1.5.1.part1",
-  "v1.5.1.part2"
+  "v1.5.2.part0",
+  "v1.5.2.part1",
+  "v1.5.2.part2"
  ],
- "notes": "Karakter dan layar Reload bergerak kena angin",
+ "notes": "Quest jadi desktop",
  "history": [
+  {
+   "v": "1.5.2",
+   "d": "2026-12-23",
+   "items": [
+    "Baru: Quest jadi desktop. Quest selalu ada di paling belakang dan menutupi desktop Windows, app lain terbuka di atasnya, taskbar tetap kelihatan. Nyalakan di Pengaturan, Windows",
+    "Alt+Shift+M untuk melihat desktop asli, Alt+Shift+Q untuk membawa Quest ke depan. Tombol buka folder Desktop ada di bilah atas",
+    "Notch Lite jalan bareng di depan. Kalau Layar Reload terpasang, wallpaper Windows ikut disamakan dan dikembalikan saat mode ini dimatikan"
+   ]
+  },
   {
    "v": "1.5.1",
    "d": "2026-12-23",
@@ -163,16 +172,6 @@
     "Shelf punya riwayat clipboard dan tombol salin file.",
     "Tampilan percobaan dihapus. Tampilan Sims lama dirapikan: profil lebih padat, Jadwal lebih mudah dibaca, tab diam di tempat.",
     "Perbaikan: tombol +1 gelas di pengingat notch dan pilihan 7 hari di Screen time sekarang berfungsi."
-   ]
-  },
-  {
-   "v": "1.2.50",
-   "d": "2026-12-22",
-   "items": [
-    "Tampilan Sims baru (percobaan): panel karakter di bawah, fokus, quest, jadwal, dan main quest terlihat sekaligus tanpa scroll. Warna latar berubah mengikuti suasana hati.",
-    "Bisa balik ke tampilan lama kapan saja: tombol di bilah atas, atau Pengaturan → Tampilan → Versi tampilan Sims. Datamu tidak berubah, dan pilihannya diatur per perangkat.",
-    "Main quest tampil sebagai jalur langkah menuju hadiah. Ketuk langkah yang sedang aktif untuk menyelesaikannya.",
-    "Perbaikan: pemberitahuan kecil di tema Sims sekarang muncul di tengah, tidak lagi terpotong di layar sempit."
    ]
   }
  ]
