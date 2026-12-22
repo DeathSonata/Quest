@@ -1,14 +1,26 @@
 {
- "version": "1.3.0",
- "size": 113282677,
- "sha256": "8101b6604d0654f76d792bd6b03fad8431ae560820d4175afc7b3452569f2abc",
+ "version": "1.4.0",
+ "size": 113371723,
+ "sha256": "5f64acd8fa72de9a6718f194dd72c47cdc3d084ffd5f61fdc69634eaf8d68c9f",
  "parts": [
-  "v1.3.0.part0",
-  "v1.3.0.part1",
-  "v1.3.0.part2"
+  "v1.4.0.part0",
+  "v1.4.0.part1",
+  "v1.4.0.part2"
  ],
- "notes": "Quest jadi dua saja: Daily dan Proyek, satu tombol + Quest, proyek kebiasaan 7 hari",
+ "notes": "Tema Reload baru: karaktermu menunggangi bulan, bulan jadi kursor, dan menu satu layar penuh",
  "history": [
+  {
+   "v": "1.4.0",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload dirombak total: karaktermu menunggangi bulan, dan bulannya jadi kursor di daftar Hari ini",
+    "Quest yang ditunjuk membesar. Klik namanya untuk mencentang, dan air di latar naik tiap ada yang selesai",
+    "Menu Reload jadi satu layar penuh. Buka lewat tombol Menu atau tekan M, pilih dengan mouse atau panah, tutup dengan Esc",
+    "Karakter punya pose berbeda di tiap menu. Kalau sudah pasang avatar sendiri, bisa dipakai lewat Pengaturan, Tampilan, Karakter di bulan",
+    "Notch Plus ikut warna Reload yang baru. Tema lain tidak berubah",
+    "Perbaikan: tulisan QADD di belakang tombol + Quest, dan bilah bawah rekap mingguan yang menciut"
+   ]
+  },
   {
    "v": "1.3.0",
    "d": "2026-12-22",
@@ -172,15 +184,6 @@
     "Menu tray app Quest dan Quest Notch sama-sama punya pilihan ganti mode, plus Tampilkan notch lagi saat sedang disembunyikan.",
     "Saat ganti mode, halaman yang sedang terbuka ikut terbawa, dan notch lama baru ditutup setelah notch baru siap (tanpa jeda kosong). Kalau app Quest cuma dipakai sebagai notch, app itu ditutup saat pindah ke notch ringan supaya RAM lega.",
     "Kalau notch ringan error berulang, otomatis kembali ke notch lama supaya notch tidak hilang."
-   ]
-  },
-  {
-   "v": "1.2.45",
-   "d": "2026-12-22",
-   "items": [
-    "Diary: waktu layar HP sekarang tampil sebagai bar tipis di bawah bar PC dengan jam yang sejajar, jadi kelihatan kapan kamu pindah ke HP. Butuh Quest HP 0.9.6.",
-    "Diary: baris baru \"Total layar\" menjumlahkan PC dan HP.",
-    "Diary: tulisan \"Menunggu catatan pertama dari logger…\" tidak lagi muncul saat catatan sudah ada; diganti jam catatan terakhir, atau peringatan kalau logger berhenti mencatat lebih dari 5 menit."
    ]
   }
  ]
