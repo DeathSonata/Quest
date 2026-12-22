@@ -1,14 +1,29 @@
 {
- "version": "1.2.54",
- "size": 113226381,
- "sha256": "04520117d7b32602ad4d917d7fbc67f4a389dc3a7646c17978e3b21b66f07e9a",
+ "version": "1.2.55",
+ "size": 113238077,
+ "sha256": "062b43d063ca97b4082341aaa53547453dc5535393bd53d5631e3f5e8ec0f0aa",
  "parts": [
-  "v1.2.54.part0",
-  "v1.2.54.part1",
-  "v1.2.54.part2"
+  "v1.2.55.part0",
+  "v1.2.55.part1",
+  "v1.2.55.part2"
  ],
- "notes": "Dashboard baru, tantangan bisa ditulis sendiri atau dibuatkan AI, pengaturan di halamannya, notch bersuara dengan area pemicu lebih kecil",
+ "notes": "Quest menyesuaikan tujuanmu, hadiah tiap naik level, Proyek masuk Main quest, Notch Lite dan Notch Plus",
  "history": [
+  {
+   "v": "1.2.55",
+   "d": "2026-12-22",
+   "items": [
+    "Quest sekarang menanyakan tujuan pakai (kebiasaan, sekolah, kerja, bikin konten). Contoh, achievement, fitur, streak, dan rank ikut menyesuaikan. Bisa diubah di Pengaturan, Quest & skill",
+    "Naik level sekarang ada hadiahnya: koin, warna plumbob, aura karakter, warna notch, dan suara. Pilih di kartu Hadiah level, tab Progres",
+    "Saat naik level muncul kilas balik: apa saja yang kamu kerjakan sejak level sebelumnya",
+    "Hadiah berikutnya selalu terlihat di bawah bar XP",
+    "Proyek digabung ke kartu Main quest di tab Quest, dan tahap yang sedang jalan muncul di Dashboard",
+    "Tantangan minggu ini ganti nama jadi Weekly Quest",
+    "Nama notch baru: Notch Lite (yang ringan) dan Notch Plus (yang lengkap)",
+    "Notch Lite: halaman Catatan dan Screen time, tambah quest harian, dan kabar naik level",
+    "Tujuh achievement baru, dan nama panjang tidak lagi patah di samping karakter"
+   ]
+  },
   {
    "v": "1.2.54",
    "d": "2026-12-22",
@@ -165,18 +180,6 @@
     "Halaman baru Berita di notch: berita 24 jam Indonesia dan Dunia, diperbarui sekitar jam 06.30 dan 17.00 atau lewat tombol Perbarui. Klik berita untuk membukanya.",
     "Tombol + di halaman Quest dan Jadwal notch: ketik quest baru, atau jadwal seperti \"14:00 Belajar 45m\" dan \"19.00-20.30 Rekam\", lalu Enter.",
     "Pengaturan → Notch ringan: pilih halaman mana saja yang tampil di notch."
-   ]
-  },
-  {
-   "v": "1.2.40",
-   "d": "2026-12-22",
-   "items": [
-    "Notch ringan sekarang bisa jalan sendiri tanpa app Quest besar: sinkron Google Drive (pakai login yang sama) supaya HP tetap dapat data terbaru.",
-    "Notch ringan mencatat Diary PC sendiri (format sama, tanpa PowerShell). Logger lama otomatis diambil alih.",
-    "Notch ringan menghitung menit sosmed dan menampilkan layar batas sosmed sendiri: Tutup tab ini, Kembali kerja, dan 5 menit lagi (−10 koin).",
-    "Notch ringan mendeteksi aplikasi kerja (DaVinci Resolve, Roblox, dan aturanmu) lalu menawarkan atau langsung menyalakan timer sesuai mode deteksi.",
-    "Saat app Quest besar dibuka, ia tetap yang mengurus semuanya; notch hanya mengambil alih saat app ditutup.",
-    "Menu ikon notch di tray menampilkan status Drive dan Diary PC."
    ]
   }
  ]
