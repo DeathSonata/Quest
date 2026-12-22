@@ -1,14 +1,24 @@
 {
- "version": "1.5.2",
- "size": 113692893,
- "sha256": "2c92fea293661607b09cce005b87ec2219d4c880f2f2b3bf35e140567073417d",
+ "version": "1.5.3",
+ "size": 113685906,
+ "sha256": "f05cfadbf0c79cd0b7c25dc55fb89252e48eec162500b04d1d48b11df222fd8d",
  "parts": [
-  "v1.5.2.part0",
-  "v1.5.2.part1",
-  "v1.5.2.part2"
+  "v1.5.3.part0",
+  "v1.5.3.part1",
+  "v1.5.3.part2"
  ],
- "notes": "Quest jadi desktop",
+ "notes": "Musik latar dari lagumu sendiri",
  "history": [
+  {
+   "v": "1.5.3",
+   "d": "2026-12-23",
+   "items": [
+    "Baru: musik latar dari lagumu sendiri. Tambah file lagu, bikin playlist, lalu Quest yang memutarnya. Bisa juga seret file lagu ke jendela Quest",
+    "Pindah lagu dengan transisi halus, acak atau urut, dan lanjut dari lagu terakhir saat Quest dibuka lagi",
+    "Musik berhenti sendiri waktu kamu pindah ke app lain. Bisa diubah jadi pelan atau tetap diputar",
+    "Layar Reload: tekan B untuk membuka layar Musik. Tema lain: Pengaturan, Tampilan, Musik latar"
+   ]
+  },
   {
    "v": "1.5.2",
    "d": "2026-12-23",
@@ -159,19 +169,6 @@
     "Tombol Atur tahap: ubah nama, target, satuan, skill, dan urutan; tambah atau hapus tahap.",
     "Yang tampil cuma tahap yang sedang dikerjakan, sisanya dilipat.",
     "Preset Seimbang dan Lengkap tidak lagi menyalakan kartu Proyek dan info video sendiri."
-   ]
-  },
-  {
-   "v": "1.2.51",
-   "d": "2026-12-22",
-   "items": [
-    "Notch lama sekarang tampil dan bergerak sama dengan notch baru: bentuk, warna, ikon, animasi pegas, dan jadi garis tipis saat tidak dipakai.",
-    "Yang khas notch lama tetap ada: Mixer, Catatan, Relaksasi, Screen time, atur dan geser urutan quest, tarik ke bawah untuk layar penuh.",
-    "Halaman Pengaturan langsung di notch: ukuran, cara buka, kecepatan, cincin di pil, maskot, tema, dan urutan halaman.",
-    "Musik di notch: volume Windows, lirik tiga baris, dan volume muncul di pil saat diubah.",
-    "Shelf punya riwayat clipboard dan tombol salin file.",
-    "Tampilan percobaan dihapus. Tampilan Sims lama dirapikan: profil lebih padat, Jadwal lebih mudah dibaca, tab diam di tempat.",
-    "Perbaikan: tombol +1 gelas di pengingat notch dan pilihan 7 hari di Screen time sekarang berfungsi."
    ]
   }
  ]
