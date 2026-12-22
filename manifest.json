@@ -1,14 +1,22 @@
 {
- "version": "1.4.0",
- "size": 113371723,
- "sha256": "5f64acd8fa72de9a6718f194dd72c47cdc3d084ffd5f61fdc69634eaf8d68c9f",
+ "version": "1.4.1",
+ "size": 113371921,
+ "sha256": "eae2cedaeabf0a0740722b5cfd083cf800f3bca4f3e73095af4926e4cb05bddf",
  "parts": [
-  "v1.4.0.part0",
-  "v1.4.0.part1",
-  "v1.4.0.part2"
+  "v1.4.1.part0",
+  "v1.4.1.part1",
+  "v1.4.1.part2"
  ],
- "notes": "Tema Reload baru: karaktermu menunggangi bulan, bulan jadi kursor, dan menu satu layar penuh",
+ "notes": "Reload memakai avatar Roblox-mu, dan bisa muat paket pose",
  "history": [
+  {
+   "v": "1.4.1",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload sekarang memakai avatar Roblox-mu di atas bulan. Kartun tetap bisa dipilih di Pengaturan, Tampilan, Karakter di bulan",
+    "Baru: Muat paket pose. Satu file mengisi semua pose avatar sekaligus, dipakai di semua tema dan Notch Plus"
+   ]
+  },
   {
    "v": "1.4.0",
    "d": "2026-12-23",
@@ -16,7 +24,7 @@
     "Tema Reload dirombak total: karaktermu menunggangi bulan, dan bulannya jadi kursor di daftar Hari ini",
     "Quest yang ditunjuk membesar. Klik namanya untuk mencentang, dan air di latar naik tiap ada yang selesai",
     "Menu Reload jadi satu layar penuh. Buka lewat tombol Menu atau tekan M, pilih dengan mouse atau panah, tutup dengan Esc",
-    "Karakter punya pose berbeda di tiap menu. Kalau sudah pasang avatar sendiri, bisa dipakai lewat Pengaturan, Tampilan, Karakter di bulan",
+    "Karakter punya pose berbeda di tiap menu",
     "Notch Plus ikut warna Reload yang baru. Tema lain tidak berubah",
     "Perbaikan: tulisan QADD di belakang tombol + Quest, dan bilah bawah rekap mingguan yang menciut"
    ]
@@ -173,17 +181,6 @@
     "Notch ringan: nama artis \"- Topic\" dari YouTube dirapikan.",
     "Volume dinamis: bar volume langsung mengikuti saat volume diubah dari keyboard atau Windows, bisa digeser, isinya bergerak halus, dan ikon speaker berubah sesuai level (bisu, pelan, sedang, keras).",
     "Volume di pil ala Dynamic Island: saat volume diubah dan notch tertutup, pil memanjang sebentar menampilkan bar dan persentase volume (atau Bisu). Klik untuk membuka halaman Musik."
-   ]
-  },
-  {
-   "v": "1.2.46",
-   "d": "2026-12-22",
-   "items": [
-    "Ganti mode notch lebih praktis: tekan Ctrl+Alt+N untuk bolak-balik antara notch ringan dan notch lama (versi browser).",
-    "Klik kanan di notch (yang mana pun) memunculkan menu: Buka Quest, Ganti mode notch, Sembunyikan 30 menit, dan Keluar.",
-    "Menu tray app Quest dan Quest Notch sama-sama punya pilihan ganti mode, plus Tampilkan notch lagi saat sedang disembunyikan.",
-    "Saat ganti mode, halaman yang sedang terbuka ikut terbawa, dan notch lama baru ditutup setelah notch baru siap (tanpa jeda kosong). Kalau app Quest cuma dipakai sebagai notch, app itu ditutup saat pindah ke notch ringan supaya RAM lega.",
-    "Kalau notch ringan error berulang, otomatis kembali ke notch lama supaya notch tidak hilang."
    ]
   }
  ]
