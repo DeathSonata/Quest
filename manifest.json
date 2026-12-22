@@ -1,14 +1,27 @@
 {
- "version": "1.2.53",
- "size": 113170446,
- "sha256": "e3fdc7257a13e60a80bf63c99780e4e5f3b4b39e36d9248dde5483e22c70e4f1",
+ "version": "1.2.54",
+ "size": 113226381,
+ "sha256": "04520117d7b32602ad4d917d7fbc67f4a389dc3a7646c17978e3b21b66f07e9a",
  "parts": [
-  "v1.2.53.part0",
-  "v1.2.53.part1",
-  "v1.2.53.part2"
+  "v1.2.54.part0",
+  "v1.2.54.part1",
+  "v1.2.54.part2"
  ],
- "notes": "Bilah atas jendela diperbaiki, Daily quest diatur langsung di kartunya",
+ "notes": "Dashboard baru, tantangan bisa ditulis sendiri atau dibuatkan AI, pengaturan di halamannya, notch bersuara dengan area pemicu lebih kecil",
  "history": [
+  {
+   "v": "1.2.54",
+   "d": "2026-12-22",
+   "items": [
+    "Tab Hari ini jadi Dashboard: quest harian, langkah main quest, side quest, tantangan, dan sekilas hari ini dalam satu tempat. Tab lain untuk mengatur",
+    "Tantangan mingguan bisa ditulis sendiri, diubah, diganti, atau dibuatkan AI. Bisa juga AI yang menentukan tiap Senin",
+    "Beberapa pengaturan pindah ke halamannya: pengingat, batas sosmed, preset makanan, gelar, skill dan XP, estimasi uang, target belanja",
+    "Kebutuhan karakter dan hukuman mode hard dihapus",
+    "Notch ringan dan notch lama sekarang bersuara saat dipakai. Bisa dimatikan di pengaturan notch",
+    "Area pemicu notch jauh lebih kecil: hanya tepi paling atas layar di dekat tengah. Bisa dilebarkan di pengaturan notch",
+    "Terjemah layar tidak lagi menyimpan gambar di folder QuestHarianAri, sisa gambar lama ikut dibersihkan"
+   ]
+  },
   {
    "v": "1.2.53",
    "d": "2026-12-22",
@@ -164,15 +177,6 @@
     "Notch ringan mendeteksi aplikasi kerja (DaVinci Resolve, Roblox, dan aturanmu) lalu menawarkan atau langsung menyalakan timer sesuai mode deteksi.",
     "Saat app Quest besar dibuka, ia tetap yang mengurus semuanya; notch hanya mengambil alih saat app ditutup.",
     "Menu ikon notch di tray menampilkan status Drive dan Diary PC."
-   ]
-  },
-  {
-   "v": "1.2.39",
-   "d": "2026-12-22",
-   "items": [
-    "Notch ringan: animasi buka/tutup sekarang mulus mengikuti refresh layar, dengan gerak pegas yang sedikit memantul.",
-    "Notch ringan: bayangan lembut di bawah notch, isi panel muncul halus saat terbuka, dan daftar panjang memudar di bagian bawah.",
-    "Notch ringan lebih hemat: isi panel hanya digambar ulang saat berubah, dan diam total saat tidak ada yang bergerak."
    ]
   }
  ]
