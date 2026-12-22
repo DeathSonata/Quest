@@ -1,14 +1,23 @@
 {
- "version": "1.2.44",
- "size": 112993620,
- "sha256": "e9b8ff540edad4ef892a862852ba2def4d51fe89b27fed78655ce82636186daa",
+ "version": "1.2.45",
+ "size": 113008354,
+ "sha256": "fbc7a0059861e67f951784b1e50a72de2d2ce4120c294af3ad6a9ed1e862f30f",
  "parts": [
-  "v1.2.44.part0",
-  "v1.2.44.part1",
-  "v1.2.44.part2"
+  "v1.2.45.part0",
+  "v1.2.45.part1",
+  "v1.2.45.part2"
  ],
- "notes": "Lirik lagu tersinkron, slider volume, riwayat clipboard di Shelf, dan perbaikan UI yang tabrakan.",
+ "notes": "Diary menampilkan bar waktu layar HP di bawah bar PC, total layar gabungan, dan status logger yang lebih jelas.",
  "history": [
+  {
+   "v": "1.2.45",
+   "d": "2026-12-22",
+   "items": [
+    "Diary: waktu layar HP sekarang tampil sebagai bar tipis di bawah bar PC dengan jam yang sejajar, jadi kelihatan kapan kamu pindah ke HP. Butuh Quest HP 0.9.6.",
+    "Diary: baris baru \"Total layar\" menjumlahkan PC dan HP.",
+    "Diary: tulisan \"Menunggu catatan pertama dari logger…\" tidak lagi muncul saat catatan sudah ada; diganti jam catatan terakhir, atau peringatan kalau logger berhenti mencatat lebih dari 5 menit."
+   ]
+  },
   {
    "v": "1.2.44",
    "d": "2026-12-22",
@@ -140,15 +149,6 @@
    "items": [
     "\"Side quest\" sekarang cukup disebut \"Quest\" di seluruh app, notch, dan panel desktop.",
     "Tombol pengingat di notch: setelah ditekan, notch tidak lagi langsung terbuka sendiri walau kursor masih di atasnya, dan klik yang tersisa dari tombol tidak tembus membuka notch. Teks di notch tidak ikut terseleksi saat diklik."
-   ]
-  },
-  {
-   "v": "1.2.30",
-   "d": "2026-12-22",
-   "items": [
-    "Halaman baru Berita di notch: rangkuman 24 jam Indonesia dan Dunia, otomatis diperbarui sekitar jam 06.30 dan 17.00, plus tombol Perbarui.",
-    "Kartu Berita 24 jam di panel Mode Desktop (bisa dimatikan di Pengaturan → Mode Desktop). Klik berita untuk membuka sumbernya.",
-    "Jadwal buatan AI sekarang mengikuti template rutinitas sebagai patokan utama; catatan kebiasaan hanya dipakai untuk jam bangun, tidur, dan energi."
    ]
   }
  ]
