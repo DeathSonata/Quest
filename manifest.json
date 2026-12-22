@@ -1,14 +1,27 @@
 {
- "version": "1.2.50",
- "size": 113160726,
- "sha256": "43dc0c9496dc0a55be9cf2c4507bc8f7fc7e73a5ddab2917bf2be3890e5a316f",
+ "version": "1.2.51",
+ "size": 113187982,
+ "sha256": "77352b674ac9f812996f941939c160b4f930d42b3cc1862503207b39e9adc368",
  "parts": [
-  "v1.2.50.part0",
-  "v1.2.50.part1",
-  "v1.2.50.part2"
+  "v1.2.51.part0",
+  "v1.2.51.part1",
+  "v1.2.51.part2"
  ],
- "notes": "Tampilan Sims baru (percobaan), bisa balik ke yang lama kapan saja.",
+ "notes": "Notch lama kini sama dengan notch baru, tampilan Sims dirapikan, tampilan percobaan dihapus",
  "history": [
+  {
+   "v": "1.2.51",
+   "d": "2026-12-22",
+   "items": [
+    "Notch lama sekarang tampil dan bergerak sama dengan notch baru: bentuk, warna, ikon, animasi pegas, dan jadi garis tipis saat tidak dipakai.",
+    "Yang khas notch lama tetap ada: Mixer, Catatan, Relaksasi, Screen time, atur dan geser urutan quest, tarik ke bawah untuk layar penuh.",
+    "Halaman Pengaturan langsung di notch: ukuran, cara buka, kecepatan, cincin di pil, maskot, tema, dan urutan halaman.",
+    "Musik di notch: volume Windows, lirik tiga baris, dan volume muncul di pil saat diubah.",
+    "Shelf punya riwayat clipboard dan tombol salin file.",
+    "Tampilan percobaan dihapus. Tampilan Sims lama dirapikan: profil lebih padat, Jadwal lebih mudah dibaca, tab diam di tempat.",
+    "Perbaikan: tombol +1 gelas di pengingat notch dan pilihan 7 hari di Screen time sekarang berfungsi."
+   ]
+  },
   {
    "v": "1.2.50",
    "d": "2026-12-22",
@@ -153,14 +166,6 @@
    "d": "2026-12-22",
    "items": [
     "Cek pemakaian RAM sekarang mengukur memori yang benar-benar ada di RAM dengan cara yang sama seperti Task Manager. Memori yang hanya dipesan (belum dipakai atau dipindah ke disk) ditampilkan terpisah di bawah total."
-   ]
-  },
-  {
-   "v": "1.2.36",
-   "d": "2026-12-22",
-   "items": [
-    "Cek pemakaian RAM sekarang menghitung memori pribadi tiap proses, jadi angkanya mendekati kolom Memory di Task Manager (sebelumnya ikut menghitung memori bersama, sehingga terlihat jauh lebih besar).",
-    "Mode memori ramping juga menjalankan suara di proses inti Quest dan tidak menyiapkan proses cadangan, jadi jumlah proses Quest berkurang. Berlaku setelah Quest dibuka ulang."
    ]
   }
  ]
