@@ -1,5 +1,5 @@
 {
- "version": "0.9.10",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.10.apk",
- "notes": "Kartu Proyek: tahap bisa diatur sendiri, jam terisi otomatis dari timer kerja, yang tampil cuma tahap aktif."
+ "version": "0.9.11",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.9.11.apk",
+ "notes": "Daily quest diatur langsung di kartunya, form makanan dilipat, skill kembar bisa digabung."
 }
