@@ -1,14 +1,23 @@
 {
- "version": "1.2.55",
- "size": 113238077,
- "sha256": "062b43d063ca97b4082341aaa53547453dc5535393bd53d5631e3f5e8ec0f0aa",
+ "version": "1.2.56",
+ "size": 113269920,
+ "sha256": "5fc0948683841436c1e5a06b559cc9643685b573d61cd7da5c3fefd6775e58da",
  "parts": [
-  "v1.2.55.part0",
-  "v1.2.55.part1",
-  "v1.2.55.part2"
+  "v1.2.56.part0",
+  "v1.2.56.part1",
+  "v1.2.56.part2"
  ],
- "notes": "Quest menyesuaikan tujuanmu, hadiah tiap naik level, Proyek masuk Main quest, Notch Lite dan Notch Plus",
+ "notes": "AI memilih model sesuai tugas dan turun otomatis kalau jatah gratis habis",
  "history": [
+  {
+   "v": "1.2.56",
+   "d": "2026-12-22",
+   "items": [
+    "AI sekarang memilih model sesuai tugasnya: foto makanan, jadwal, laporan mingguan, Weekly Quest, dan pembuat quest memakai Gemini 4 Hydrogen, tugas ringan memakai Flash-Lite",
+    "Kalau jatah gratis model pintar habis, app turun sendiri ke Flash-Lite. Tidak perlu ganti API key",
+    "Pengaturan AI menampilkan model yang terakhir menjawab"
+   ]
+  },
   {
    "v": "1.2.55",
    "d": "2026-12-22",
@@ -168,18 +177,6 @@
     "Saat pertama kali jalan, notch ringan menampilkan sambutan singkat: cara membuka panel, tombol +, dan cara kembali ke notch lama.",
     "Menu ikon Quest Notch di tray punya pilihan \"Pakai notch lama (versi browser)\": notch ringan berhenti dan app Quest kembali menjadi notch.",
     "Kalau notch ringan error, penyebabnya dicatat ke file crash.log lalu notch menyala lagi sendiri (maksimal 3 kali dalam 10 menit). Catatannya bisa dibuka lewat menu tray \"Buka catatan error\"."
-   ]
-  },
-  {
-   "v": "1.2.41",
-   "d": "2026-12-22",
-   "items": [
-    "Notch ringan: animasi buka/tutup dirombak. Pil dan panel sekarang satu bentuk yang memanjang, isi panel ikut tumbuh bersama bentuknya, pil sedikit membesar saat diarahkan mouse, dan gerak tiap frame dibuat rata mengikuti refresh layar.",
-    "Notch ringan: bahu melengkung di sudut atas supaya notch menyatu dengan tepi layar, dan penggambaran tiap frame memakai beberapa inti CPU supaya tetap mulus.",
-    "Halaman baru Musik di notch: judul lagu yang sedang diputar (Spotify, YouTube, YouTube Music, VLC, dll.), tombol sebelumnya / putar-jeda / berikutnya, dan volume.",
-    "Halaman baru Berita di notch: berita 24 jam Indonesia dan Dunia, diperbarui sekitar jam 06.30 dan 17.00 atau lewat tombol Perbarui. Klik berita untuk membukanya.",
-    "Tombol + di halaman Quest dan Jadwal notch: ketik quest baru, atau jadwal seperti \"14:00 Belajar 45m\" dan \"19.00-20.30 Rekam\", lalu Enter.",
-    "Pengaturan → Notch ringan: pilih halaman mana saja yang tampil di notch."
    ]
   }
  ]
