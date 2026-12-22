@@ -1,14 +1,25 @@
 {
- "version": "1.2.57",
- "size": 113258651,
- "sha256": "2b0e53ec6c883e33de878d5c3ea9b3b127c870b4a8e023011448629820c7b97c",
+ "version": "1.2.58",
+ "size": 113239673,
+ "sha256": "7aec621caa2e9aecbe777b3f3dde621110a7bf31363763cf43434eb7e58cbeea",
  "parts": [
-  "v1.2.57.part0",
-  "v1.2.57.part1",
-  "v1.2.57.part2"
+  "v1.2.58.part0",
+  "v1.2.58.part1",
+  "v1.2.58.part2"
  ],
- "notes": "Proyek dengan rundown dan template, api streak, Weekly Quest sampai 3, reset karakter",
+ "notes": "Kartu Keuangan: uang putih dan target belanja, plus perbaikan editor proyek",
  "history": [
+  {
+   "v": "1.2.58",
+   "d": "2026-12-22",
+   "items": [
+    "Kartu baru Keuangan di tab Progres: isi gaji dan pengeluaran wajib, sisanya dihitung jadi uang putih",
+    "Catat belanja dan uang masuk dengan cepat, misalnya 25rb atau 1,5jt. Bulan lama bisa dilihat lagi",
+    "Target belanja menunjukkan berapa bulan lagi tercapai, dikejar berurutan dari yang paling atas",
+    "Untuk pembuat konten, kartu Hadiah satu video tetap dipakai. Bisa diganti ke Keuangan lewat tombol di kartunya",
+    "Perbaikan: isi kotak di editor proyek bisa hilang waktu pindah ke kotak berikutnya"
+   ]
+  },
   {
    "v": "1.2.57",
    "d": "2026-12-22",
@@ -168,18 +179,6 @@
     "Slider volume sungguhan di halaman Musik: klik untuk mengatur, klik ikon speaker untuk bisu, atau putar roda mouse di halaman Musik.",
     "Shelf punya mode Clipboard: 25 teks atau link terakhir yang kamu salin, klik untuk menyalin lagi, buka link, atau hapus. Hanya disimpan di memori (hilang saat notch ditutup), dan isi dari pengelola kata sandi tidak dicatat.",
     "Perbaikan: bar progres Fokus tidak lagi menabrak tombol, tanggal di kepala panel tidak menabrak tombol di samping judul, dan halaman baru seperti Shelf selalu muncul walau sebelumnya kamu pernah menyembunyikan halaman lain."
-   ]
-  },
-  {
-   "v": "1.2.43",
-   "d": "2026-12-22",
-   "items": [
-    "Notch ringan bergaya Nusa (tetap warna Sims): kepala berisi tanggal dan jam, bar ikon halaman di bawah, panah kiri/kanan, dan tiap halaman punya ukuran panel sendiri.",
-    "Transisi antar halaman: isi halaman bergeser dan memudar sementara kepala dan bar ikon tetap di tempat; ukuran panel berubah halus. Geser touchpad ke samping juga pindah halaman.",
-    "Sembunyi otomatis: kalau tidak dipakai beberapa detik, notch mengecil jadi garis tipis di tepi atas dan muncul lagi saat mouse mendekat. Bisa dimatikan atau diatur waktunya di Pengaturan → Notch ringan.",
-    "Pomodoro baru: bar fase per ronde (fokus 1–4, istirahat, istirahat panjang) yang bisa diklik untuk loncat maju atau mundur, tombol Mulai/Jeda dan reset, plus status dan progres fase.",
-    "Shelf: seret file ke notch (notch otomatis terbuka saat file didekatkan), klik untuk membuka, salin untuk ditempel di folder atau chat, seret keluar lagi ke aplikasi lain, dan hapus dari Shelf.",
-    "Musik membaca sesi media Windows: judul, artis, gambar album, posisi lagu yang bisa diklik untuk loncat, status putar/jeda, dari Spotify, browser (termasuk tab di belakang), dan pemutar lain. Pil notch menampilkan tanda saat musik diputar."
    ]
   }
  ]
