@@ -1,14 +1,26 @@
 {
- "version": "1.2.47",
- "size": 113041256,
- "sha256": "cbbe4276caf954c04f499c3631c70d693573fc3055b6abf2ccf4234af4bdf75b",
+ "version": "1.2.48",
+ "size": 113113580,
+ "sha256": "da222a91e19d28278fc4fcd552dbd2857684e79402b954bfc3956cccd9687b52",
  "parts": [
-  "v1.2.47.part0",
-  "v1.2.47.part1",
-  "v1.2.47.part2"
+  "v1.2.48.part0",
+  "v1.2.48.part1",
+  "v1.2.48.part2"
  ],
- "notes": "Sampul lagu pas di tengah, volume dinamis yang bisa digeser, dan volume muncul di pil ala Dynamic Island.",
+ "notes": "Pengaturan langsung di notch ringan: ukuran, cara buka, kecepatan animasi, cincin di pil, lirik, urutan halaman, dan Caps Lock/bahasa keyboard di pil.",
  "history": [
+  {
+   "v": "1.2.48",
+   "d": "2026-12-22",
+   "items": [
+    "Notch ringan punya halaman Pengaturan sendiri (ikon roda gigi di ujung bar ikon), jadi tidak perlu membuka app Quest.",
+    "Pengaturan baru: ukuran notch 100% / 115% / 130%, buka notch dengan diarahkan mouse atau diklik, kecepatan animasi Normal / Cepat, dan lama sembunyi otomatis.",
+    "Cincin di pil: progres kecil di samping jam untuk titik cukup kerja, quest harian yang selesai, atau air minum hari ini.",
+    "Lirik: bisa dimatikan, dan bisa ditampilkan lebih awal 0,3 / 0,6 / 1 detik kalau terasa telat.",
+    "Urutan halaman di notch bisa diubah (naik/turun) dan tiap halaman bisa disembunyikan langsung dari Pengaturan notch.",
+    "Caps Lock dan bahasa keyboard muncul sebentar di pil saat berubah, seperti tampilan volume (bisa dimatikan)."
+   ]
+  },
   {
    "v": "1.2.47",
    "d": "2026-12-22",
@@ -143,13 +155,6 @@
    "items": [
     "Layar batas sosmed punya tombol baru \"Tutup tab ini\" untuk sosmed di browser: tab sosmed langsung ditutup, browser tetap terbuka, dan layar penghalang tidak muncul lagi selama beberapa detik.",
     "Diary sekarang juga menampilkan waktu layar HP (dari Quest Android): total, produktif, hiburan, per kategori, dan aplikasi terlama. Tersinkron lewat Google Drive, jadi kelihatan juga di PC. Tab \"Diary PC\" berganti nama jadi \"Diary\"."
-   ]
-  },
-  {
-   "v": "1.2.33",
-   "d": "2026-12-22",
-   "items": [
-    "Ikon Quest di Alt+Tab dan taskbar sekarang memakai logo baru (sebelumnya masih tertimpa logo lama saat app dibuka)."
    ]
   }
  ]
