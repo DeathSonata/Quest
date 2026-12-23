@@ -1,14 +1,24 @@
 {
- "version": "1.10.0",
- "size": 121254748,
- "sha256": "95153ca7a6542b7890774e934ff6670c1bab33bf7ad16c21f8a86cd355ad2e2e",
+ "version": "1.10.1",
+ "size": 121191458,
+ "sha256": "5fda742d55e45ce723bc728ef9177b40f587137acf09515912a55d672dc384ba",
  "parts": [
-  "v1.10.0.part0",
-  "v1.10.0.part1",
-  "v1.10.0.part2"
+  "v1.10.1.part0",
+  "v1.10.1.part1",
+  "v1.10.1.part2"
  ],
- "notes": "Layar penuh baru di Reload: Tanya AI, Berita, Kalori, Batas Sosmed, StandBy, Pipeline Video, dan Belanja",
+ "notes": "Notch: Quest satu kategori (Daily, Proyek, Jadwal), tambah quest cukup Enter, yang dicentang tetap terlihat",
  "history": [
+  {
+   "v": "1.10.1",
+   "d": "2026-12-23",
+   "items": [
+    "Notch: Quest sekarang satu kategori dengan tab Daily, Proyek, dan Jadwal, jadi daftarnya tidak menumpuk",
+    "Notch: tambah quest cukup ketik lalu Enter, langsung bisa ketik yang berikutnya. Tidak ada lagi pemberitahuan yang harus ditutup. Esc kalau sudah",
+    "Notch: tahap proyek dan tugas sekali jalan yang dicentang tetap terlihat sampai hari berganti, dan bisa dibatalkan dengan klik lagi",
+    "Notch tema Reload: Enter di isian quest dan jadwal langsung siap untuk yang berikutnya"
+   ]
+  },
   {
    "v": "1.10.0",
    "d": "2026-12-23",
@@ -157,19 +167,6 @@
     "Target belanja menunjukkan berapa bulan lagi tercapai, dikejar berurutan dari yang paling atas",
     "Untuk pembuat konten, kartu Hadiah satu video tetap dipakai. Bisa diganti ke Keuangan lewat tombol di kartunya",
     "Perbaikan: isi kotak di editor proyek bisa hilang waktu pindah ke kotak berikutnya"
-   ]
-  },
-  {
-   "v": "1.2.57",
-   "d": "2026-12-22",
-   "items": [
-    "Main quest sekarang berisi proyek dengan rundown dan progress bar. Tahapnya bisa dicentang, dihitung angka, diisi timer kerja, atau diisi daily quest",
-    "Tombol + Proyek baru punya template: Self-growth, Karya atau konten, Tugas atau ujian, dan Kosong. Tahapnya juga bisa disusun AI",
-    "Dashboard menampilkan sampai 3 proyek berbintang, masing-masing dengan tahap yang sedang jalan dan progress bar",
-    "Api streak: menyala kalau semua Main quest di Dashboard dikerjakan hari itu. Bolos sampai 2 hari cuma membeku, lewat dari itu padam. Streak lama dilanjutkan",
-    "Weekly Quest bisa sampai 3 sekaligus",
-    "Achievement pindah ke tab Progres",
-    "Reset karakter di Pengaturan, Data & update: level, koin, streak, dan achievement kembali ke awal. Bisa diurungkan"
    ]
   }
  ]
