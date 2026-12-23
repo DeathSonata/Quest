@@ -1,14 +1,26 @@
 {
- "version": "1.6.0",
- "size": 121081823,
- "sha256": "77a84b3b79124694d96610c50d3a0303bd53167c252a9007d6447e842f6fb874",
+ "version": "1.7.0",
+ "size": 121060536,
+ "sha256": "dbc7c6919fefc7fab994e8ecbd84dcda55bf63e19564e371854b6bb5e04466b5",
  "parts": [
-  "v1.6.0.part0",
-  "v1.6.0.part1",
-  "v1.6.0.part2"
+  "v1.7.0.part0",
+  "v1.7.0.part1",
+  "v1.7.0.part2"
  ],
- "notes": "Satu notch: Mixer, Relaksasi, dan tema pindah ke Notch",
+ "notes": "Reload: rancangan final Malam Pasang, 6 pose baru, layar dan perayaan baru",
  "history": [
+  {
+   "v": "1.7.0",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload memakai rancangan final Malam Pasang: panel lengkung, Menu, Dashboard, Quest, Fokus, dan semua isian baru",
+    "Pasang lagi file paket gambar yang baru (Pengaturan, Tampilan, Pasang paket gambar) supaya 6 pose barunya muncul",
+    "Layar baru: Detail Daily, Riwayat per pekan, Arsip proyek yang bisa dipulihkan, dan halaman kosong yang memberi contoh",
+    "Perayaan baru: streak naik, Weekly tercapai, skill naik, hadiah level, penukaran, pekan baru, dan bulan baru. Esc melewati semuanya sekaligus",
+    "Menghapus dan membuang isian sekarang selalu ditanya lewat satu dialog, tidak lagi menekan Delete dua kali",
+    "Transaksi dan hadiah toko sekarang bisa diubah (tombol U). Jadwal memakai jam mulai dan selesai"
+   ]
+  },
   {
    "v": "1.6.0",
    "d": "2026-12-23",
@@ -159,18 +171,6 @@
     "Notch ringan dan notch lama sekarang bersuara saat dipakai. Bisa dimatikan di pengaturan notch",
     "Area pemicu notch jauh lebih kecil: hanya tepi paling atas layar di dekat tengah. Bisa dilebarkan di pengaturan notch",
     "Terjemah layar tidak lagi menyimpan gambar di folder QuestHarianAri, sisa gambar lama ikut dibersihkan"
-   ]
-  },
-  {
-   "v": "1.2.53",
-   "d": "2026-12-22",
-   "items": [
-    "Perbaikan: bilah atas jendela (notch, perbesar, kecilkan, tutup) tidak bisa dipanggil. Sekarang selalu tampil di jendela biasa, dan hanya sembunyi saat layar penuh.",
-    "Daily quest diatur langsung di kartunya lewat tombol Atur: nama, jenis, target, skill, XP, hari muncul, urutan, dan hapus.",
-    "Kolom + Tambah quest di bawah daftar: cukup ketik nama lalu Enter.",
-    "Form catat makanan dilipat; tekan Catat untuk membukanya.",
-    "Skill kembar bisa digabung di Pengaturan, bagian Skill & XP, tanpa XP yang hilang.",
-    "Perbaikan: quest dengan dua skill sekarang bisa dibatalkan centangnya."
    ]
   }
  ]
