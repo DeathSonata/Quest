@@ -1,14 +1,25 @@
 {
- "version": "1.12.0",
- "size": 121206158,
- "sha256": "44ab0527807a02257b0a3a9af1cbd78603dc1a3e7a3949340ca99858f6447e8c",
+ "version": "1.13.0",
+ "size": 121271063,
+ "sha256": "f5e6430206c7f8b9bcf2301064274c21eb706320b5948b02e60a6fef3f0018fe",
  "parts": [
-  "v1.12.0.part0",
-  "v1.12.0.part1",
-  "v1.12.0.part2"
+  "v1.13.0.part0",
+  "v1.13.0.part1",
+  "v1.13.0.part2"
  ],
- "notes": "Proyek utama lama jadi proyek biasa, dan tahap yang dicentang tetap terlihat di notch",
+ "notes": "Notch lebih cepat muncul, proyek bisa diatur langsung di notch, cincin progres",
  "history": [
+  {
+   "v": "1.13.0",
+   "d": "2026-12-23",
+   "items": [
+    "Notch: muncul dari sembunyi jauh lebih cepat dan langsung terbuka dalam satu gerakan. Gambar tiap frame juga sekitar 3 sampai 4 kali lebih ringan",
+    "Notch: proyek bisa diatur langsung di halamannya. Klik nama proyek atau titik tiga untuk ganti nama, tenggat, sematkan, arsipkan, hapus, dan mengatur tahapnya",
+    "Notch: tombol + di tab Proyek membuat proyek baru. Tulis tahap seperti \"Rekam 3 jam\" atau \"Naskah 1500 kata\", hitungannya jadi sendiri",
+    "Notch: cincin progres untuk tahap berjam, tahap berangka, target kalori, dan minum air, plus tombol bulat untuk mulai atau jeda timer",
+    "Notch: tiap proyek punya bar progres dan sisa hari, streak punya ikon api, dan jadwal yang sedang jalan terisi pelan-pelan dengan sisa waktunya"
+   ]
+  },
   {
    "v": "1.12.0",
    "d": "2026-12-23",
@@ -155,18 +166,6 @@
    "items": [
     "Tema Reload sekarang memakai avatar Roblox-mu di atas bulan. Kartun tetap bisa dipilih di Pengaturan, Tampilan, Karakter di bulan",
     "Baru: Muat paket pose. Satu file mengisi semua pose avatar sekaligus, dipakai di semua tema dan Notch Plus"
-   ]
-  },
-  {
-   "v": "1.4.0",
-   "d": "2026-12-23",
-   "items": [
-    "Tema Reload dirombak total: karaktermu menunggangi bulan, dan bulannya jadi kursor di daftar Hari ini",
-    "Quest yang ditunjuk membesar. Klik namanya untuk mencentang, dan air di latar naik tiap ada yang selesai",
-    "Menu Reload jadi satu layar penuh. Buka lewat tombol Menu atau tekan M, pilih dengan mouse atau panah, tutup dengan Esc",
-    "Karakter punya pose berbeda di tiap menu",
-    "Notch Plus ikut warna Reload yang baru. Tema lain tidak berubah",
-    "Perbaikan: tulisan QADD di belakang tombol + Quest, dan bilah bawah rekap mingguan yang menciut"
    ]
   }
  ]
