@@ -1,24 +1,34 @@
 {
- "version": "1.15.1",
+ "version": "1.16.0",
  "sebelumnya": {
-  "version": "1.15.0",
-  "size": 121279912,
-  "sha256": "c0bc4a40345a93fc02ca863edb8260a54ef9564fe937feacbe0a3b4889255f4a",
+  "version": "1.15.1",
+  "size": 121354154,
+  "sha256": "ff666da6466a56bce8281d1d6e090ab4a19f012687f0c57678fee69b05f42c21",
   "parts": [
-   "v1.15.0.part0",
-   "v1.15.0.part1",
-   "v1.15.0.part2"
+   "v1.15.1.part0",
+   "v1.15.1.part1",
+   "v1.15.1.part2"
   ]
  },
- "size": 121354154,
- "sha256": "ff666da6466a56bce8281d1d6e090ab4a19f012687f0c57678fee69b05f42c21",
+ "size": 121274061,
+ "sha256": "de8a9686bcc3a792dfc7e05bdd1644b17e3fdddb64d63b0eaeded58947fb552e",
  "parts": [
-  "v1.15.1.part0",
-  "v1.15.1.part1",
-  "v1.15.1.part2"
+  "v1.16.0.part0",
+  "v1.16.0.part1",
+  "v1.16.0.part2"
  ],
- "notes": "Wishlist aman saat sinkron",
+ "notes": "Alarm cepat di notch",
  "history": [
+  {
+   "v": "1.16.0",
+   "d": "2026-12-24",
+   "items": [
+    "Baru di notch: alarm cepat. Klik ikon lonceng di kanan atas panel, ketik misalnya 10m angkat mendoan atau 15.30 upload video, lalu Enter.",
+    "Waktunya tiba, notch terbuka dan berbunyi pelan lalu makin jelas selama satu menit. Pesannya tetap tampil sampai kamu pilih Sudah atau 5 menit lagi, juga saat app lain layar penuh.",
+    "Sisa waktu alarm terdekat terlihat di pil. Alarm yang lewat saat PC mati atau tidur diberi tahu begitu PC menyala lagi.",
+    "Pengingat jadwal tidak lagi hilang dalam 7 detik: tampil sampai dijawab, paling lama 15 menit, dengan bunyi pelan. Kalau sedang layar penuh cukup 20 detik."
+   ]
+  },
   {
    "v": "1.15.1",
    "d": "2026-12-24",
@@ -165,19 +175,6 @@
     "Perayaan baru: streak naik, Weekly tercapai, skill naik, hadiah level, penukaran, pekan baru, dan bulan baru. Esc melewati semuanya sekaligus",
     "Menghapus dan membuang isian sekarang selalu ditanya lewat satu dialog, tidak lagi menekan Delete dua kali",
     "Transaksi dan hadiah toko sekarang bisa diubah (tombol U). Jadwal memakai jam mulai dan selesai"
-   ]
-  },
-  {
-   "v": "1.6.0",
-   "d": "2026-12-23",
-   "items": [
-    "Sekarang cuma ada satu notch, namanya Notch. Kalau kamu memakai Notch Plus, Quest memindahkanmu otomatis",
-    "Baru di notch: Mixer (volume tiap aplikasi) dan Relaksasi (hujan, ombak, api unggun, dan lainnya, bisa dicampur)",
-    "Notch ikut warna tema Quest. Kalau lebih suka hijau Sims terus, atur di roda gigi notch, Tampilan",
-    "Di tema Reload, notch memakai rancangan sendiri: pil ringkas, kontrol sesi, dan pergantian sesi",
-    "Sesi Fokus dan Pomodoro sekarang sama di Quest dan di notch. Mulai di satu tempat, jeda di tempat lain",
-    "Halaman Quest di notch: geser baris Daily untuk mengurutkan, dan tombol kurang untuk yang salah tekan",
-    "Ctrl+Alt+N sekarang menyembunyikan atau menampilkan notch. Alt+Shift+W mengecilkan Quest dan menyisakan notch"
    ]
   }
  ]
