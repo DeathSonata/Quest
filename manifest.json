@@ -1,24 +1,36 @@
 {
- "version": "1.16.0",
+ "version": "1.17.0",
  "sebelumnya": {
-  "version": "1.15.1",
-  "size": 121354154,
-  "sha256": "ff666da6466a56bce8281d1d6e090ab4a19f012687f0c57678fee69b05f42c21",
+  "version": "1.16.0",
+  "size": 121274061,
+  "sha256": "de8a9686bcc3a792dfc7e05bdd1644b17e3fdddb64d63b0eaeded58947fb552e",
   "parts": [
-   "v1.15.1.part0",
-   "v1.15.1.part1",
-   "v1.15.1.part2"
+   "v1.16.0.part0",
+   "v1.16.0.part1",
+   "v1.16.0.part2"
   ]
  },
- "size": 121274061,
- "sha256": "de8a9686bcc3a792dfc7e05bdd1644b17e3fdddb64d63b0eaeded58947fb552e",
+ "size": 121321179,
+ "sha256": "ce63bb3b6d92eafa662d5dc7e6dcc9fb6217e98ee3f42a564148c3bfd821c338",
  "parts": [
-  "v1.16.0.part0",
-  "v1.16.0.part1",
-  "v1.16.0.part2"
+  "v1.17.0.part0",
+  "v1.17.0.part1",
+  "v1.17.0.part2"
  ],
- "notes": "Alarm cepat di notch",
+ "notes": "Perayaan api streak, wishlist lebih sederhana",
  "history": [
+  {
+   "v": "1.17.0",
+   "d": "2026-12-24",
+   "items": [
+    "Tema Sims: api streak sekarang dirayakan. Ada lima cara menyala yang bergiliran, satu khusus saat kamu kembali setelah api membeku, dan 10 koin tiap hari api menyala.",
+    "Hari ke-3, 7, 14, 30, 60, dan 100 punya perayaan sendiri, warna api baru, dan bonus koin. Yang sudah terbuka bisa diputar ulang: klik ikon api di sebelah Proyek.",
+    "Api menyala saat kamu tidak sedang di Quest? Notch menampilkan versi kecilnya. Saat layar penuh, notch menunggu sampai kamu keluar.",
+    "Di sebelah ikon api sekarang tertulis apa lagi yang kurang supaya menyala, misalnya 2 proyek lagi.",
+    "Notch, Pengaturan: api streak di pil bisa Mati, Sebentar, atau Selalu. Perayaan api bisa dimatikan di Pengaturan, Fitur.",
+    "Wishlist lebih sederhana: tidak ada lagi Mulai dan Jeda, langsung tombol Selesai. Series dan buku yang jumlahnya diisi punya tombol +1."
+   ]
+  },
   {
    "v": "1.16.0",
    "d": "2026-12-24",
@@ -163,18 +175,6 @@
     "Musik baru: pemutar dengan lirik, playlist, dan antrean yang bisa diurutkan",
     "Halaman baru: Detail Skill dengan riwayat latihan, Waktu layar per aplikasi dan 7 hari, Gerak, Kebiasaan, Pintasan, Tentang, dan Lisensi",
     "Hadiah toko bisa disembunyikan tanpa dihapus, dan tahap proyek bisa punya tenggat sendiri"
-   ]
-  },
-  {
-   "v": "1.7.0",
-   "d": "2026-12-23",
-   "items": [
-    "Tema Reload memakai rancangan final Malam Pasang: panel lengkung, Menu, Dashboard, Quest, Fokus, dan semua isian baru",
-    "Pasang lagi file paket gambar yang baru (Pengaturan, Tampilan, Pasang paket gambar) supaya 6 pose barunya muncul",
-    "Layar baru: Detail Daily, Riwayat per pekan, Arsip proyek yang bisa dipulihkan, dan halaman kosong yang memberi contoh",
-    "Perayaan baru: streak naik, Weekly tercapai, skill naik, hadiah level, penukaran, pekan baru, dan bulan baru. Esc melewati semuanya sekaligus",
-    "Menghapus dan membuang isian sekarang selalu ditanya lewat satu dialog, tidak lagi menekan Delete dua kali",
-    "Transaksi dan hadiah toko sekarang bisa diubah (tombol U). Jadwal memakai jam mulai dan selesai"
    ]
   }
  ]
