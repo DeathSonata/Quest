@@ -1,24 +1,36 @@
 {
- "version": "1.14.1",
+ "version": "1.15.0",
  "sebelumnya": {
-  "version": "1.14.0",
-  "size": 121237621,
-  "sha256": "16afa91185e8426a427ae49b6307293e0e3d92ead9331a600186b2587144a7d6",
+  "version": "1.14.1",
+  "size": 121325506,
+  "sha256": "829af74d88090a32a33fd7b95f3ce342b96c91c0c08875ec616e995f96039fe8",
   "parts": [
-   "v1.14.0.part0",
-   "v1.14.0.part1",
-   "v1.14.0.part2"
+   "v1.14.1.part0",
+   "v1.14.1.part1",
+   "v1.14.1.part2"
   ]
  },
- "size": 121325506,
- "sha256": "829af74d88090a32a33fd7b95f3ce342b96c91c0c08875ec616e995f96039fe8",
+ "size": 121279912,
+ "sha256": "c0bc4a40345a93fc02ca863edb8260a54ef9564fe937feacbe0a3b4889255f4a",
  "parts": [
-  "v1.14.1.part0",
-  "v1.14.1.part1",
-  "v1.14.1.part2"
+  "v1.15.0.part0",
+  "v1.15.0.part1",
+  "v1.15.0.part2"
  ],
- "notes": "Perbaikan penting: gagal dibuka dan data lebih aman",
+ "notes": "Wishlist per tahun, koin bonus tidak hilang lagi",
  "history": [
+  {
+   "v": "1.15.0",
+   "d": "2026-12-24",
+   "items": [
+    "Baru: Wishlist per tahun. Tulis game, film, series, buku, atau barang yang kamu mau di tahun itu. Tanpa tenggat dan tanpa hukuman, streak tidak terpengaruh.",
+    "Tema Reload: buka dari Menu, Quest, Wishlist, atau tekan / lalu ketik wishlist. Tema Sims dan lainnya: kartu Wishlist di halaman Quest.",
+    "Wish barang bisa jadi target belanja sendiri. Wish game bisa menghitung jam main dari Diary PC. Series dan buku tinggal tambah satu episode atau bab.",
+    "Kelar satu wish dapat 25 koin, plus tempat untuk bintang dan kesan satu kalimat. Paling banyak 3 yang jalan bareng, supaya tidak menumpuk.",
+    "Ganti tahun: wish yang belum kelar bisa dibawa ke tahun baru atau dilepas.",
+    "Perbaikan: koin bonus yang umurnya lebih dari 40 hari dulu hilang sendiri dari saldo. Sekarang tidak lagi."
+   ]
+  },
   {
    "v": "1.14.1",
    "d": "2026-12-24",
@@ -169,15 +181,6 @@
     "Pindah lagu dengan transisi halus, acak atau urut, dan lanjut dari lagu terakhir saat Quest dibuka lagi",
     "Musik berhenti sendiri waktu kamu pindah ke app lain. Bisa diubah jadi pelan atau tetap diputar",
     "Layar Reload: tekan B untuk membuka layar Musik. Tema lain: Pengaturan, Tampilan, Musik latar"
-   ]
-  },
-  {
-   "v": "1.5.2",
-   "d": "2026-12-23",
-   "items": [
-    "Baru: Quest jadi desktop. Quest selalu ada di paling belakang dan menutupi desktop Windows, app lain terbuka di atasnya, taskbar tetap kelihatan. Nyalakan di Pengaturan, Windows",
-    "Alt+Shift+M untuk melihat desktop asli, Alt+Shift+Q untuk membawa Quest ke depan. Tombol buka folder Desktop ada di bilah atas",
-    "Notch Lite jalan bareng di depan. Kalau Layar Reload terpasang, wallpaper Windows ikut disamakan dan dikembalikan saat mode ini dimatikan"
    ]
   }
  ]
