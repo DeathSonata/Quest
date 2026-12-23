@@ -1,5 +1,5 @@
 {
- "version": "0.10.0",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.10.0.apk",
- "notes": "Quest jadi dua saja: Daily dan Proyek, satu tombol + Quest, proyek kebiasaan 7 hari"
+ "version": "0.10.1",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.10.1.apk",
+ "notes": "Perbaikan: Quest gagal dibuka kalau ada catatan makan lama atau timer dari kemarin"
 }
