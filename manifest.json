@@ -1,14 +1,35 @@
 {
- "version": "1.14.0",
- "size": 121237621,
- "sha256": "16afa91185e8426a427ae49b6307293e0e3d92ead9331a600186b2587144a7d6",
+ "version": "1.14.1",
+ "sebelumnya": {
+  "version": "1.14.0",
+  "size": 121237621,
+  "sha256": "16afa91185e8426a427ae49b6307293e0e3d92ead9331a600186b2587144a7d6",
+  "parts": [
+   "v1.14.0.part0",
+   "v1.14.0.part1",
+   "v1.14.0.part2"
+  ]
+ },
+ "size": 121325506,
+ "sha256": "829af74d88090a32a33fd7b95f3ce342b96c91c0c08875ec616e995f96039fe8",
  "parts": [
-  "v1.14.0.part0",
-  "v1.14.0.part1",
-  "v1.14.0.part2"
+  "v1.14.1.part0",
+  "v1.14.1.part1",
+  "v1.14.1.part2"
  ],
- "notes": "Kotak cari dan isi halaman di Menu Reload",
+ "notes": "Perbaikan penting: gagal dibuka dan data lebih aman",
  "history": [
+  {
+   "v": "1.14.1",
+   "d": "2026-12-24",
+   "items": [
+    "Perbaikan penting: Quest bisa gagal dibuka kalau timer masih nyala dari kemarin, atau kalau ada catatan makan yang umurnya lebih dari 45 hari. Sekarang tidak lagi.",
+    "Data lebih aman: file ditulis dengan cara yang tahan listrik mati, dan kalau tetap rusak Quest mengambil cadangan harian terbaru sendiri.",
+    "Kalau Quest gagal dibuka, muncul pilihan: coba lagi, pulihkan cadangan, atau kembali ke versi sebelumnya.",
+    "Pengaturan, Windows, Update app: ada tombol kembali ke versi sebelumnya, buka folder data, dan lihat catatan galat.",
+    "Cadangan harian dirapikan sendiri: 30 terakhir disimpan, yang lebih lama satu per bulan."
+   ]
+  },
   {
    "v": "1.14.0",
    "d": "2026-12-24",
@@ -157,15 +178,6 @@
     "Baru: Quest jadi desktop. Quest selalu ada di paling belakang dan menutupi desktop Windows, app lain terbuka di atasnya, taskbar tetap kelihatan. Nyalakan di Pengaturan, Windows",
     "Alt+Shift+M untuk melihat desktop asli, Alt+Shift+Q untuk membawa Quest ke depan. Tombol buka folder Desktop ada di bilah atas",
     "Notch Lite jalan bareng di depan. Kalau Layar Reload terpasang, wallpaper Windows ikut disamakan dan dikembalikan saat mode ini dimatikan"
-   ]
-  },
-  {
-   "v": "1.5.1",
-   "d": "2026-12-23",
-   "items": [
-    "Layar Reload sekarang hidup: rambut ikat, kain, dan tali berkibar kena angin, karakternya bernapas dan berkedip, di semua layar",
-    "Dashboard: laut beriak, bintang berkelip, ada garis angin, dan panelnya bergeser halus mengikuti mouse",
-    "Bisa dimatikan di Pengaturan, Lainnya, Kurangi gerakan. Gerakan juga berhenti sendiri saat Quest tidak sedang dipakai"
    ]
   }
  ]
