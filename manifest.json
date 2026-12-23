@@ -1,24 +1,31 @@
 {
- "version": "1.15.0",
+ "version": "1.15.1",
  "sebelumnya": {
-  "version": "1.14.1",
-  "size": 121325506,
-  "sha256": "829af74d88090a32a33fd7b95f3ce342b96c91c0c08875ec616e995f96039fe8",
+  "version": "1.15.0",
+  "size": 121279912,
+  "sha256": "c0bc4a40345a93fc02ca863edb8260a54ef9564fe937feacbe0a3b4889255f4a",
   "parts": [
-   "v1.14.1.part0",
-   "v1.14.1.part1",
-   "v1.14.1.part2"
+   "v1.15.0.part0",
+   "v1.15.0.part1",
+   "v1.15.0.part2"
   ]
  },
- "size": 121279912,
- "sha256": "c0bc4a40345a93fc02ca863edb8260a54ef9564fe937feacbe0a3b4889255f4a",
+ "size": 121354154,
+ "sha256": "ff666da6466a56bce8281d1d6e090ab4a19f012687f0c57678fee69b05f42c21",
  "parts": [
-  "v1.15.0.part0",
-  "v1.15.0.part1",
-  "v1.15.0.part2"
+  "v1.15.1.part0",
+  "v1.15.1.part1",
+  "v1.15.1.part2"
  ],
- "notes": "Wishlist per tahun, koin bonus tidak hilang lagi",
+ "notes": "Wishlist aman saat sinkron",
  "history": [
+  {
+   "v": "1.15.1",
+   "d": "2026-12-24",
+   "items": [
+    "Wishlist: kalau PC dan HP sinkron, perubahan yang paling baru yang dipakai. Wish yang sudah kelar tidak akan balik jadi belum kelar gara-gara salinan lama."
+   ]
+  },
   {
    "v": "1.15.0",
    "d": "2026-12-24",
@@ -171,16 +178,6 @@
     "Sesi Fokus dan Pomodoro sekarang sama di Quest dan di notch. Mulai di satu tempat, jeda di tempat lain",
     "Halaman Quest di notch: geser baris Daily untuk mengurutkan, dan tombol kurang untuk yang salah tekan",
     "Ctrl+Alt+N sekarang menyembunyikan atau menampilkan notch. Alt+Shift+W mengecilkan Quest dan menyisakan notch"
-   ]
-  },
-  {
-   "v": "1.5.3",
-   "d": "2026-12-23",
-   "items": [
-    "Baru: musik latar dari lagumu sendiri. Tambah file lagu, bikin playlist, lalu Quest yang memutarnya. Bisa juga seret file lagu ke jendela Quest",
-    "Pindah lagu dengan transisi halus, acak atau urut, dan lanjut dari lagu terakhir saat Quest dibuka lagi",
-    "Musik berhenti sendiri waktu kamu pindah ke app lain. Bisa diubah jadi pelan atau tetap diputar",
-    "Layar Reload: tekan B untuk membuka layar Musik. Tema lain: Pengaturan, Tampilan, Musik latar"
    ]
   }
  ]
