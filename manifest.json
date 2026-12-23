@@ -1,14 +1,24 @@
 {
- "version": "1.13.2",
- "size": 121260534,
- "sha256": "8506221d738afbf58ca5c9535c6f1198fe70e20dcf5e215b21ea6016b012f079",
+ "version": "1.14.0",
+ "size": 121237621,
+ "sha256": "16afa91185e8426a427ae49b6307293e0e3d92ead9331a600186b2587144a7d6",
  "parts": [
-  "v1.13.2.part0",
-  "v1.13.2.part1",
-  "v1.13.2.part2"
+  "v1.14.0.part0",
+  "v1.14.0.part1",
+  "v1.14.0.part2"
  ],
- "notes": "Karakter Reload lebih tajam",
+ "notes": "Kotak cari dan isi halaman di Menu Reload",
  "history": [
+  {
+   "v": "1.14.0",
+   "d": "2026-12-24",
+   "items": [
+    "Tema Reload: tekan / dari layar mana pun untuk membuka kotak cari. Ketik yang kamu mau, misalnya belanja, batas, atau catat uang, lalu Enter. Quest, proyek, dan pengaturan juga ketemu.",
+    "Kotak cari juga ada di bilah atas, dan menunjukkan jalan biasanya supaya lama-lama hafal sendiri.",
+    "Menu sekarang menunjukkan isi tiap halaman. Tekan Kanan untuk masuk, atau klik langsung.",
+    "Huruf tombol diseragamkan: B selalu musik, N selalu tambah, U selalu ubah. Belanja di Keuangan pindah ke T, Batas sosmed di Waktu Layar pindah ke L."
+   ]
+  },
   {
    "v": "1.13.2",
    "d": "2026-12-23",
@@ -156,16 +166,6 @@
     "Layar Reload sekarang hidup: rambut ikat, kain, dan tali berkibar kena angin, karakternya bernapas dan berkedip, di semua layar",
     "Dashboard: laut beriak, bintang berkelip, ada garis angin, dan panelnya bergeser halus mengikuti mouse",
     "Bisa dimatikan di Pengaturan, Lainnya, Kurangi gerakan. Gerakan juga berhenti sendiri saat Quest tidak sedang dipakai"
-   ]
-  },
-  {
-   "v": "1.5.0",
-   "d": "2026-12-23",
-   "items": [
-    "Baru: Layar Reload. Tema Reload sekarang bisa tampil penuh layar, lengkap dari Dashboard, Quest, Pomodoro, Toko, Kalender, Jadwal, Diary, Progres, sampai Pengaturan. Butuh file paket gambar, pasang di Pengaturan, Layar Reload",
-    "Semua layar baru bisa dipakai dengan mouse atau keyboard. Daftar tombolnya ada di Pengaturan, Lainnya, Pintasan keyboard",
-    "Di layar baru, sesi fokus tercatat per quest dan Daily bisa punya target menit",
-    "Tema lain, tampilan Reload lama, dan notch tidak berubah"
    ]
   }
  ]
