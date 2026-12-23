@@ -1,14 +1,22 @@
 {
- "version": "1.13.1",
- "size": 121265448,
- "sha256": "2cff0d9470038668bce3c39cecd52495cd9951f75b0bbf32f7ee8a6148758bfc",
+ "version": "1.13.2",
+ "size": 121260534,
+ "sha256": "8506221d738afbf58ca5c9535c6f1198fe70e20dcf5e215b21ea6016b012f079",
  "parts": [
-  "v1.13.1.part0",
-  "v1.13.1.part1",
-  "v1.13.1.part2"
+  "v1.13.2.part0",
+  "v1.13.2.part1",
+  "v1.13.2.part2"
  ],
- "notes": "StandBy muncul di depan app lain, dan video yang diputar tidak dianggap pergi",
+ "notes": "Karakter Reload lebih tajam",
  "history": [
+  {
+   "v": "1.13.2",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload: garis karakter lebih halus dan tidak bergerigi. Pasang lagi paket gambar yang baru supaya gambar karakternya ikut lebih tajam.",
+    "Waktu PC sedang berat, gambar karakter tidak lagi langsung diburamkan. Gerakannya dulu yang dikurangi, dan balik normal sendiri setelah PC lega."
+   ]
+  },
   {
    "v": "1.13.1",
    "d": "2026-12-23",
@@ -158,14 +166,6 @@
     "Semua layar baru bisa dipakai dengan mouse atau keyboard. Daftar tombolnya ada di Pengaturan, Lainnya, Pintasan keyboard",
     "Di layar baru, sesi fokus tercatat per quest dan Daily bisa punya target menit",
     "Tema lain, tampilan Reload lama, dan notch tidak berubah"
-   ]
-  },
-  {
-   "v": "1.4.2",
-   "d": "2026-12-23",
-   "items": [
-    "Avatar di tema Reload otomatis digambar ulang bergaya poster: warna rata, garis tegas, dan cahaya bulan. Berlaku untuk avatar siapa pun",
-    "Pilihan Karakter di bulan sekarang tiga: Avatar gaya Reload, Avatar asli, dan Kartun"
    ]
   }
  ]
