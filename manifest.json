@@ -1,14 +1,26 @@
 {
- "version": "1.7.0",
- "size": 121060536,
- "sha256": "dbc7c6919fefc7fab994e8ecbd84dcda55bf63e19564e371854b6bb5e04466b5",
+ "version": "1.8.0",
+ "size": 121092850,
+ "sha256": "de30971fa9c07a804267a1b2449a3cd409816b186344ee59a5b405729ded2b2a",
  "parts": [
-  "v1.7.0.part0",
-  "v1.7.0.part1",
-  "v1.7.0.part2"
+  "v1.8.0.part0",
+  "v1.8.0.part1",
+  "v1.8.0.part2"
  ],
- "notes": "Reload: rancangan final Malam Pasang, 6 pose baru, layar dan perayaan baru",
+ "notes": "Dashboard lama kembali, isian lengkap, Musik baru, Detail Skill, Waktu layar, dan Gerak",
  "history": [
+  {
+   "v": "1.8.0",
+   "d": "2026-12-23",
+   "items": [
+    "Dashboard kembali ke tampilan sebelumnya: bulan besar dengan kalender lima hari",
+    "Isian lengkap: Daily bisa Centang, Hitungan, atau Fokus, dengan hari tertentu, tanggal mulai, dan stat tujuan. Proyek bisa Tahapan atau Kebiasaan",
+    "Tombol Hapus ada di isian jadwal, tahap, hadiah, transaksi, dan proyek, selalu ditanya dulu",
+    "Musik baru: pemutar dengan lirik, playlist, dan antrean yang bisa diurutkan",
+    "Halaman baru: Detail Skill dengan riwayat latihan, Waktu layar per aplikasi dan 7 hari, Gerak, Kebiasaan, Pintasan, Tentang, dan Lisensi",
+    "Hadiah toko bisa disembunyikan tanpa dihapus, dan tahap proyek bisa punya tenggat sendiri"
+   ]
+  },
   {
    "v": "1.7.0",
    "d": "2026-12-23",
@@ -158,19 +170,6 @@
     "Nama notch baru: Notch Lite (yang ringan) dan Notch Plus (yang lengkap)",
     "Notch Lite: halaman Catatan dan Screen time, tambah quest harian, dan kabar naik level",
     "Tujuh achievement baru, dan nama panjang tidak lagi patah di samping karakter"
-   ]
-  },
-  {
-   "v": "1.2.54",
-   "d": "2026-12-22",
-   "items": [
-    "Tab Hari ini jadi Dashboard: quest harian, langkah main quest, side quest, tantangan, dan sekilas hari ini dalam satu tempat. Tab lain untuk mengatur",
-    "Tantangan mingguan bisa ditulis sendiri, diubah, diganti, atau dibuatkan AI. Bisa juga AI yang menentukan tiap Senin",
-    "Beberapa pengaturan pindah ke halamannya: pengingat, batas sosmed, preset makanan, gelar, skill dan XP, estimasi uang, target belanja",
-    "Kebutuhan karakter dan hukuman mode hard dihapus",
-    "Notch ringan dan notch lama sekarang bersuara saat dipakai. Bisa dimatikan di pengaturan notch",
-    "Area pemicu notch jauh lebih kecil: hanya tepi paling atas layar di dekat tengah. Bisa dilebarkan di pengaturan notch",
-    "Terjemah layar tidak lagi menyimpan gambar di folder QuestHarianAri, sisa gambar lama ikut dibersihkan"
    ]
   }
  ]
