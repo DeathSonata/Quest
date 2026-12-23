@@ -1,14 +1,25 @@
 {
- "version": "1.10.1",
- "size": 121191458,
- "sha256": "5fda742d55e45ce723bc728ef9177b40f587137acf09515912a55d672dc384ba",
+ "version": "1.11.0",
+ "size": 121234293,
+ "sha256": "624d9ea0669c3b92123c5e8fa4b5b110ef187b65bfa41b6bd5313d688e4bf8da",
  "parts": [
-  "v1.10.1.part0",
-  "v1.10.1.part1",
-  "v1.10.1.part2"
+  "v1.11.0.part0",
+  "v1.11.0.part1",
+  "v1.11.0.part2"
  ],
- "notes": "Notch: Quest satu kategori (Daily, Proyek, Jadwal), tambah quest cukup Enter, yang dicentang tetap terlihat",
+ "notes": "Reload: 32 efek suara baru dan panel musik cepat (B)",
  "history": [
+  {
+   "v": "1.11.0",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload punya 32 efek suara baru: pilih, ganti tab, buka dan tutup layar, dialog, simpan, hapus, salah isi, sesi fokus, koin, dan perayaan yang berbeda untuk quest, Daily beres, proyek tamat, level, streak, dan achievement",
+    "Pengaturan, Tampilan, Efek suara: pilih Mati, Pelan, Sedang, atau Keras",
+    "Tekan B dari layar Reload mana pun untuk membuka panel musik. Pilih playlist lalu Enter, langsung diputar tanpa pindah halaman",
+    "Bilah judul Quest punya tombol musik yang menunjukkan lagu yang sedang jalan",
+    "Di layar Playlist, Spasi langsung memutar playlist yang dipilih"
+   ]
+  },
   {
    "v": "1.10.1",
    "d": "2026-12-23",
@@ -156,17 +167,6 @@
     "Hari yang terlewat hangus, tapi proyeknya lanjut. Kalau target sudah tidak kekejar, bisa diulang, targetnya diturunkan, atau diakhiri",
     "Proyek yang berhasil bertanya: Daily-nya diteruskan, dihapus, atau diulang lagi",
     "Kartu Fokus hari ini dihapus, dan Weekly Quest diganti proyek 7 hari. Weekly Quest yang sedang jalan tetap bisa diselesaikan"
-   ]
-  },
-  {
-   "v": "1.2.58",
-   "d": "2026-12-22",
-   "items": [
-    "Kartu baru Keuangan di tab Progres: isi gaji dan pengeluaran wajib, sisanya dihitung jadi uang putih",
-    "Catat belanja dan uang masuk dengan cepat, misalnya 25rb atau 1,5jt. Bulan lama bisa dilihat lagi",
-    "Target belanja menunjukkan berapa bulan lagi tercapai, dikejar berurutan dari yang paling atas",
-    "Untuk pembuat konten, kartu Hadiah satu video tetap dipakai. Bisa diganti ke Keuangan lewat tombol di kartunya",
-    "Perbaikan: isi kotak di editor proyek bisa hilang waktu pindah ke kotak berikutnya"
    ]
   }
  ]
