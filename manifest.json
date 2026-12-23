@@ -1,14 +1,26 @@
 {
- "version": "1.8.0",
- "size": 121092850,
- "sha256": "de30971fa9c07a804267a1b2449a3cd409816b186344ee59a5b405729ded2b2a",
+ "version": "1.9.0",
+ "size": 121208389,
+ "sha256": "253e0cfe39277d1ac7a017d878193aca08eaf753188e5a9bd106e1beb7ff29c3",
  "parts": [
-  "v1.8.0.part0",
-  "v1.8.0.part1",
-  "v1.8.0.part2"
+  "v1.9.0.part0",
+  "v1.9.0.part1",
+  "v1.9.0.part2"
  ],
- "notes": "Dashboard lama kembali, isian lengkap, Musik baru, Detail Skill, Waktu layar, dan Gerak",
+ "notes": "Notch Reload memakai rancangan Batch 11 di semua halaman, pil, dan notifikasi",
  "history": [
+  {
+   "v": "1.9.0",
+   "d": "2026-12-23",
+   "items": [
+    "Notch tema Reload memakai rancangan Batch 11 di semua halaman, pil, dan notifikasinya",
+    "Tambah quest, jadwal, catatan, dan pertanyaan AI langsung diketik di panel notch. Tab pindah kolom, Enter menyimpan, Esc batal",
+    "Tambah quest dari notch bisa pilih Centang, Hitungan, Fokus, atau Sekali, lengkap dengan XP dan stat",
+    "Screen Time di notch punya tab App, Kategori, dan 7 hari",
+    "Quest yang selesai tampil sebentar di pil, dan titik warna di Pengaturan notch mengganti tema app sekaligus",
+    "Pilihan baru di notch: gulir untuk ganti halaman, sembunyi saat layar penuh, dan Pomodoro otomatis ke fase berikutnya"
+   ]
+  },
   {
    "v": "1.8.0",
    "d": "2026-12-23",
@@ -155,21 +167,6 @@
     "AI sekarang memilih model sesuai tugasnya: foto makanan, jadwal, laporan mingguan, Weekly Quest, dan pembuat quest memakai Gemini 4 Hydrogen, tugas ringan memakai Flash-Lite",
     "Kalau jatah gratis model pintar habis, app turun sendiri ke Flash-Lite. Tidak perlu ganti API key",
     "Pengaturan AI menampilkan model yang terakhir menjawab"
-   ]
-  },
-  {
-   "v": "1.2.55",
-   "d": "2026-12-22",
-   "items": [
-    "Quest sekarang menanyakan tujuan pakai (kebiasaan, sekolah, kerja, bikin konten). Contoh, achievement, fitur, streak, dan rank ikut menyesuaikan. Bisa diubah di Pengaturan, Quest & skill",
-    "Naik level sekarang ada hadiahnya: koin, warna plumbob, aura karakter, warna notch, dan suara. Pilih di kartu Hadiah level, tab Progres",
-    "Saat naik level muncul kilas balik: apa saja yang kamu kerjakan sejak level sebelumnya",
-    "Hadiah berikutnya selalu terlihat di bawah bar XP",
-    "Proyek digabung ke kartu Main quest di tab Quest, dan tahap yang sedang jalan muncul di Dashboard",
-    "Tantangan minggu ini ganti nama jadi Weekly Quest",
-    "Nama notch baru: Notch Lite (yang ringan) dan Notch Plus (yang lengkap)",
-    "Notch Lite: halaman Catatan dan Screen time, tambah quest harian, dan kabar naik level",
-    "Tujuh achievement baru, dan nama panjang tidak lagi patah di samping karakter"
    ]
   }
  ]
