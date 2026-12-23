@@ -1,14 +1,26 @@
 {
- "version": "1.9.0",
- "size": 121208389,
- "sha256": "253e0cfe39277d1ac7a017d878193aca08eaf753188e5a9bd106e1beb7ff29c3",
+ "version": "1.10.0",
+ "size": 121254748,
+ "sha256": "95153ca7a6542b7890774e934ff6670c1bab33bf7ad16c21f8a86cd355ad2e2e",
  "parts": [
-  "v1.9.0.part0",
-  "v1.9.0.part1",
-  "v1.9.0.part2"
+  "v1.10.0.part0",
+  "v1.10.0.part1",
+  "v1.10.0.part2"
  ],
- "notes": "Notch Reload memakai rancangan Batch 11 di semua halaman, pil, dan notifikasi",
+ "notes": "Layar penuh baru di Reload: Tanya AI, Berita, Kalori, Batas Sosmed, StandBy, Pipeline Video, dan Belanja",
  "history": [
+  {
+   "v": "1.10.0",
+   "d": "2026-12-23",
+   "items": [
+    "Tema Reload punya layar penuh untuk Tanya AI, Berita, Kalori, Batas Sosmed, StandBy, Pipeline Video, dan Belanja (rancangan Batch 12)",
+    "Tanya AI menyimpan riwayat, bisa ditanya lanjut, dan percakapannya sama dengan notch",
+    "Batas waktu bisa dibuat per aplikasi, misalnya YouTube 60 menit, lengkap dengan peringatan dan tambahan 10 menit",
+    "Pipeline Video: beberapa video sekaligus, tiap tahap punya daftar tugas dan target fokus",
+    "Belanja menghitung dana bebas dari saldo, tagihan wajib, dan dana target. Tagihan bisa diingatkan dan ditandai lunas",
+    "StandBy jadi jam meja dengan agenda dan timer fokus. Buka dengan S di Dashboard"
+   ]
+  },
   {
    "v": "1.9.0",
    "d": "2026-12-23",
@@ -158,15 +170,6 @@
     "Weekly Quest bisa sampai 3 sekaligus",
     "Achievement pindah ke tab Progres",
     "Reset karakter di Pengaturan, Data & update: level, koin, streak, dan achievement kembali ke awal. Bisa diurungkan"
-   ]
-  },
-  {
-   "v": "1.2.56",
-   "d": "2026-12-22",
-   "items": [
-    "AI sekarang memilih model sesuai tugasnya: foto makanan, jadwal, laporan mingguan, Weekly Quest, dan pembuat quest memakai Gemini 4 Hydrogen, tugas ringan memakai Flash-Lite",
-    "Kalau jatah gratis model pintar habis, app turun sendiri ke Flash-Lite. Tidak perlu ganti API key",
-    "Pengaturan AI menampilkan model yang terakhir menjawab"
    ]
   }
  ]
