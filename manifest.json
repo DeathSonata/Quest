@@ -1,24 +1,38 @@
 {
- "version": "1.17.0",
+ "version": "2.0.0",
  "sebelumnya": {
-  "version": "1.16.0",
-  "size": 121274061,
-  "sha256": "de8a9686bcc3a792dfc7e05bdd1644b17e3fdddb64d63b0eaeded58947fb552e",
+  "version": "1.17.0",
+  "size": 121321179,
+  "sha256": "ce63bb3b6d92eafa662d5dc7e6dcc9fb6217e98ee3f42a564148c3bfd821c338",
   "parts": [
-   "v1.16.0.part0",
-   "v1.16.0.part1",
-   "v1.16.0.part2"
+   "v1.17.0.part0",
+   "v1.17.0.part1",
+   "v1.17.0.part2"
   ]
  },
- "size": 121321179,
- "sha256": "ce63bb3b6d92eafa662d5dc7e6dcc9fb6217e98ee3f42a564148c3bfd821c338",
+ "size": 121394573,
+ "sha256": "4e6ee4963053a8656e8be6432af66c89ba0b7627afd4191b0c9e53f83b69f7c7",
  "parts": [
-  "v1.17.0.part0",
-  "v1.17.0.part1",
-  "v1.17.0.part2"
+  "v2.0.0.part0",
+  "v2.0.0.part1",
+  "v2.0.0.part2"
  ],
- "notes": "Perayaan api streak, wishlist lebih sederhana",
+ "notes": "Tampilan baru untuk tema Sims, notch baru, dan nama Quest!",
  "history": [
+  {
+   "v": "2.0.0",
+   "d": "2026-12-24",
+   "items": [
+    "Nama app sekarang Quest! dan tema Sims punya tampilan baru di semua halaman: panel profil dengan taman, menu berikon, dan Dashboard dua kolom yang muat satu layar.",
+    "Dashboard: Proyek punya kartunya sendiri. Tahap dan tugas sekali jalan bisa langsung diselesaikan dari sana.",
+    "Quest, Jadwal, Diary, Progres, dan Pengaturan ditata ulang jadi satu kolom yang lega. Daily memakai sakelar, Jadwal dan isiannya dipisah, dan pencarian pengaturan ada di atas.",
+    "Notch tema Sims ikut baru: warna dan huruf yang sama dengan app, ukuran panel yang tetap saat pindah halaman, tab Daily, Proyek, dan Jadwal di baris sendiri, serta tombol + Quest dan +1 yang dibedakan.",
+    "Karakter di panel profil bisa diganti gambar sendiri lewat paket gambar: Pengaturan, Tampilan, Gambar karakter. Posenya berubah saat timer jalan, dijeda, dan naik level.",
+    "Jendela sempit punya susunan sendiri: profil jadi mendatar di atas dan bilah waktu menempel di bawah.",
+    "Hitungan Nyala di menit terakhir sekarang mengikuti jam ganti harimu, dan avatar tidak lagi bergeser saat halaman digulir.",
+    "Tema Reload dan tema lain tidak berubah."
+   ]
+  },
   {
    "v": "1.17.0",
    "d": "2026-12-24",
@@ -163,18 +177,6 @@
     "Screen Time di notch punya tab App, Kategori, dan 7 hari",
     "Quest yang selesai tampil sebentar di pil, dan titik warna di Pengaturan notch mengganti tema app sekaligus",
     "Pilihan baru di notch: gulir untuk ganti halaman, sembunyi saat layar penuh, dan Pomodoro otomatis ke fase berikutnya"
-   ]
-  },
-  {
-   "v": "1.8.0",
-   "d": "2026-12-23",
-   "items": [
-    "Dashboard kembali ke tampilan sebelumnya: bulan besar dengan kalender lima hari",
-    "Isian lengkap: Daily bisa Centang, Hitungan, atau Fokus, dengan hari tertentu, tanggal mulai, dan stat tujuan. Proyek bisa Tahapan atau Kebiasaan",
-    "Tombol Hapus ada di isian jadwal, tahap, hadiah, transaksi, dan proyek, selalu ditanya dulu",
-    "Musik baru: pemutar dengan lirik, playlist, dan antrean yang bisa diurutkan",
-    "Halaman baru: Detail Skill dengan riwayat latihan, Waktu layar per aplikasi dan 7 hari, Gerak, Kebiasaan, Pintasan, Tentang, dan Lisensi",
-    "Hadiah toko bisa disembunyikan tanpa dihapus, dan tahap proyek bisa punya tenggat sendiri"
    ]
   }
  ]
