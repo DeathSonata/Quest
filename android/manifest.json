@@ -1,5 +1,5 @@
 {
- "version": "0.11.0",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.11.0.apk",
- "notes": "Tampilan Sims baru di semua halaman, sama dengan Quest! di PC. Tombol Kembali sekarang menutup jendela yang terbuka."
+ "version": "0.11.1",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.11.1.apk",
+ "notes": "Jadwal diisi dari jam sampai jam. Quest yang baru dihapus tidak muncul lagi saat sinkron. Data Diary HP lebih hemat."
 }
