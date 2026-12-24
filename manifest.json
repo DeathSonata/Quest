@@ -1,24 +1,34 @@
 {
- "version": "2.1.3",
+ "version": "2.1.4",
  "sebelumnya": {
-  "version": "2.1.2",
-  "size": 121476937,
-  "sha256": "8032bd7151d5e9fb56b7c7ce7c8ec666e8449d715f0daf2e50a1109b0cfac38d",
+  "version": "2.1.3",
+  "size": 121419281,
+  "sha256": "7a6aa2833fc3ee29563dc388b7912d1075cad3f14f0f9a7e5314d2e9eb27174d",
   "parts": [
-   "v2.1.2.part0",
-   "v2.1.2.part1",
-   "v2.1.2.part2"
+   "v2.1.3.part0",
+   "v2.1.3.part1",
+   "v2.1.3.part2"
   ]
  },
- "size": 121419281,
- "sha256": "7a6aa2833fc3ee29563dc388b7912d1075cad3f14f0f9a7e5314d2e9eb27174d",
+ "size": 121405426,
+ "sha256": "782de40f43fae352fb198ee602d3bb808dc7157ee53afb5b6ad23662b6a7bb57",
  "parts": [
-  "v2.1.3.part0",
-  "v2.1.3.part1",
-  "v2.1.3.part2"
+  "v2.1.4.part0",
+  "v2.1.4.part1",
+  "v2.1.4.part2"
  ],
- "notes": "Tema disederhanakan jadi tiga: Reload, Sims, dan Fallout.",
+ "notes": "StandBy tidak muncul saat nonton di Discord atau VLC",
  "history": [
+  {
+   "v": "2.1.4",
+   "d": "2026-12-25",
+   "items": [
+    "StandBy tidak lagi muncul saat kamu nonton siaran layar atau video di Discord. Notch mendengar apakah app yang di depan sedang bersuara, jadi ngobrol di voice juga aman.",
+    "Diperbaiki: StandBy bisa muncul saat nonton di VLC kalau di browser ada video yang dijeda.",
+    "Sesudah film habis, StandBy menunggu dulu selama waktu yang kamu atur, tidak langsung muncul.",
+    "Diperbaiki: Tanya AI di notch selalu mengira pemakainya Ari. Sekarang memakai nama yang kamu isi di Quest."
+   ]
+  },
   {
    "v": "2.1.3",
    "d": "2026-12-24",
@@ -162,18 +172,6 @@
     "Notch: tombol + di tab Proyek membuat proyek baru. Tulis tahap seperti \"Rekam 3 jam\" atau \"Naskah 1500 kata\", hitungannya jadi sendiri",
     "Notch: cincin progres untuk tahap berjam, tahap berangka, target kalori, dan minum air, plus tombol bulat untuk mulai atau jeda timer",
     "Notch: tiap proyek punya bar progres dan sisa hari, streak punya ikon api, dan jadwal yang sedang jalan terisi pelan-pelan dengan sisa waktunya"
-   ]
-  },
-  {
-   "v": "1.12.0",
-   "d": "2026-12-23",
-   "items": [
-    "Proyek utama versi lama sekarang jadi proyek biasa. Nama, tahap, progres, deadline, dan streak-nya ikut pindah, dan bisa diedit, diarsipkan, atau dihapus seperti proyek lain",
-    "Proyek itu sekarang juga muncul di tab Proyek di notch",
-    "Susunan tahapnya tersimpan sebagai template \"Susunanku\". Proyek lain bisa disimpan jadi template lewat Atur, Simpan jadi template",
-    "Tahap yang dihitung dari timer atau angka punya kolom Sudah untuk mengoreksi progres",
-    "Notch: tahap proyek yang sudah dicentang tetap terlihat sampai proyeknya selesai, tidak hilang saat ganti hari",
-    "Perbaikan: Enter di tab Proyek tema Reload sekarang membuka detail proyek, dan timer di notch mengenali skill Kerja"
    ]
   }
  ]
