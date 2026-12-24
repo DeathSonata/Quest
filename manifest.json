@@ -1,24 +1,34 @@
 {
- "version": "2.1.4",
+ "version": "2.1.5",
  "sebelumnya": {
-  "version": "2.1.3",
-  "size": 121419281,
-  "sha256": "7a6aa2833fc3ee29563dc388b7912d1075cad3f14f0f9a7e5314d2e9eb27174d",
+  "version": "2.1.4",
+  "size": 121405426,
+  "sha256": "782de40f43fae352fb198ee602d3bb808dc7157ee53afb5b6ad23662b6a7bb57",
   "parts": [
-   "v2.1.3.part0",
-   "v2.1.3.part1",
-   "v2.1.3.part2"
+   "v2.1.4.part0",
+   "v2.1.4.part1",
+   "v2.1.4.part2"
   ]
  },
- "size": 121405426,
- "sha256": "782de40f43fae352fb198ee602d3bb808dc7157ee53afb5b6ad23662b6a7bb57",
+ "size": 121384110,
+ "sha256": "ce97e1c625551238cc80e170b72f564d0e40ed724f89c2010c4291d85344c1ef",
  "parts": [
-  "v2.1.4.part0",
-  "v2.1.4.part1",
-  "v2.1.4.part2"
+  "v2.1.5.part0",
+  "v2.1.5.part1",
+  "v2.1.5.part2"
  ],
- "notes": "StandBy tidak muncul saat nonton di Discord atau VLC",
+ "notes": "Isian jam di Jadwal lebih gampang diketik",
  "history": [
+  {
+   "v": "2.1.5",
+   "d": "2026-12-25",
+   "items": [
+    "Jadwal: jam sekarang diketik bebas. Tulis 2, 230, atau 14.30, nanti dirapikan sendiri.",
+    "Kolom Sampai menampilkan pilihan jam lengkap dengan lamanya, misalnya 02:45 (1 jam). Bisa juga ketik lamanya langsung: 45m, 1j, atau 1j30.",
+    "Pilih jam mulai, lalu isian pindah sendiri ke jam selesai dan nama aktivitas.",
+    "Diperbaiki: kolom Aktivitas di Jadwal terlalu sempit di tema Fallout."
+   ]
+  },
   {
    "v": "2.1.4",
    "d": "2026-12-25",
@@ -161,17 +171,6 @@
    "items": [
     "StandBy sekarang muncul di depan app lain, termasuk browser layar penuh dan mode Quest jadi desktop. Begitu mouse gerak, app yang tadi kamu buka kembali ke depan.",
     "Film atau video yang sedang diputar tidak lagi dianggap kamu pergi, di situs mana pun. Kalau videonya dijeda dan ditinggal, StandBy baru muncul."
-   ]
-  },
-  {
-   "v": "1.13.0",
-   "d": "2026-12-23",
-   "items": [
-    "Notch: muncul dari sembunyi jauh lebih cepat dan langsung terbuka dalam satu gerakan. Gambar tiap frame juga sekitar 3 sampai 4 kali lebih ringan",
-    "Notch: proyek bisa diatur langsung di halamannya. Klik nama proyek atau titik tiga untuk ganti nama, tenggat, sematkan, arsipkan, hapus, dan mengatur tahapnya",
-    "Notch: tombol + di tab Proyek membuat proyek baru. Tulis tahap seperti \"Rekam 3 jam\" atau \"Naskah 1500 kata\", hitungannya jadi sendiri",
-    "Notch: cincin progres untuk tahap berjam, tahap berangka, target kalori, dan minum air, plus tombol bulat untuk mulai atau jeda timer",
-    "Notch: tiap proyek punya bar progres dan sisa hari, streak punya ikon api, dan jadwal yang sedang jalan terisi pelan-pelan dengan sisa waktunya"
    ]
   }
  ]
