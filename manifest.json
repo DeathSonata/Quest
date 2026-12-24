@@ -1,24 +1,34 @@
 {
- "version": "2.1.0",
+ "version": "2.1.1",
  "sebelumnya": {
-  "version": "2.0.0",
-  "size": 121394573,
-  "sha256": "4e6ee4963053a8656e8be6432af66c89ba0b7627afd4191b0c9e53f83b69f7c7",
+  "version": "2.1.0",
+  "size": 121374243,
+  "sha256": "969f332afc8e67e0b1d3c1a02ee8205323abab5a98f4295781b2324be85fa3e4",
   "parts": [
-   "v2.0.0.part0",
-   "v2.0.0.part1",
-   "v2.0.0.part2"
+   "v2.1.0.part0",
+   "v2.1.0.part1",
+   "v2.1.0.part2"
   ]
  },
- "size": 121374243,
- "sha256": "969f332afc8e67e0b1d3c1a02ee8205323abab5a98f4295781b2324be85fa3e4",
+ "size": 121426792,
+ "sha256": "242a1e65869b320ff1b73a2b0fc4e3ac34a62d9cb7bdd8cc659e2067874cfb61",
  "parts": [
-  "v2.1.0.part0",
-  "v2.1.0.part1",
-  "v2.1.0.part2"
+  "v2.1.1.part0",
+  "v2.1.1.part1",
+  "v2.1.1.part2"
  ],
- "notes": "Tema Sims dilengkapi sampai rincian kecilnya: keadaan kosong, jendela, pesan salah, rundown, dan teks notch.",
+ "notes": "Jadwal diisi dari jam sampai jam, quest yang dihapus tidak kembali lagi, dan detik Pomodoro di notch rata.",
  "history": [
+  {
+   "v": "2.1.1",
+   "d": "2026-12-24",
+   "items": [
+    "Jadwal: tinggal isi dari jam berapa sampai jam berapa. Lamanya dihitung sendiri, dan boleh lewat tengah malam. Berlaku juga di notch, misalnya 14:00-15:30 Belajar.",
+    "Diperbaiki: quest yang baru dihapus kadang muncul lagi, terutama kalau menghapus beberapa sekaligus. Penyebabnya app, notch, dan Google Drive menyimpan di waktu yang sama.",
+    "Diperbaiki: detik Pomodoro di notch kadang berjalan cepat lalu lambat. Sekarang tiap detik tampil sekali.",
+    "Diperbaiki: jam mulai yang sudah diisi di Jadwal kembali sendiri kalau form dibiarkan sebentar."
+   ]
+  },
   {
    "v": "2.1.0",
    "d": "2026-12-24",
@@ -170,18 +180,6 @@
     "Notch: tambah quest cukup ketik lalu Enter, langsung bisa ketik yang berikutnya. Tidak ada lagi pemberitahuan yang harus ditutup. Esc kalau sudah",
     "Notch: tahap proyek dan tugas sekali jalan yang dicentang tetap terlihat sampai hari berganti, dan bisa dibatalkan dengan klik lagi",
     "Notch tema Reload: Enter di isian quest dan jadwal langsung siap untuk yang berikutnya"
-   ]
-  },
-  {
-   "v": "1.10.0",
-   "d": "2026-12-23",
-   "items": [
-    "Tema Reload punya layar penuh untuk Tanya AI, Berita, Kalori, Batas Sosmed, StandBy, Pipeline Video, dan Belanja (rancangan Batch 12)",
-    "Tanya AI menyimpan riwayat, bisa ditanya lanjut, dan percakapannya sama dengan notch",
-    "Batas waktu bisa dibuat per aplikasi, misalnya YouTube 60 menit, lengkap dengan peringatan dan tambahan 10 menit",
-    "Pipeline Video: beberapa video sekaligus, tiap tahap punya daftar tugas dan target fokus",
-    "Belanja menghitung dana bebas dari saldo, tagihan wajib, dan dana target. Tagihan bisa diingatkan dan ditandai lunas",
-    "StandBy jadi jam meja dengan agenda dan timer fokus. Buka dengan S di Dashboard"
    ]
   }
  ]
