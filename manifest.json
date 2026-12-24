@@ -1,24 +1,41 @@
 {
- "version": "2.0.0",
+ "version": "2.1.0",
  "sebelumnya": {
-  "version": "1.17.0",
-  "size": 121321179,
-  "sha256": "ce63bb3b6d92eafa662d5dc7e6dcc9fb6217e98ee3f42a564148c3bfd821c338",
+  "version": "2.0.0",
+  "size": 121394573,
+  "sha256": "4e6ee4963053a8656e8be6432af66c89ba0b7627afd4191b0c9e53f83b69f7c7",
   "parts": [
-   "v1.17.0.part0",
-   "v1.17.0.part1",
-   "v1.17.0.part2"
+   "v2.0.0.part0",
+   "v2.0.0.part1",
+   "v2.0.0.part2"
   ]
  },
- "size": 121394573,
- "sha256": "4e6ee4963053a8656e8be6432af66c89ba0b7627afd4191b0c9e53f83b69f7c7",
+ "size": 121374243,
+ "sha256": "969f332afc8e67e0b1d3c1a02ee8205323abab5a98f4295781b2324be85fa3e4",
  "parts": [
-  "v2.0.0.part0",
-  "v2.0.0.part1",
-  "v2.0.0.part2"
+  "v2.1.0.part0",
+  "v2.1.0.part1",
+  "v2.1.0.part2"
  ],
- "notes": "Tampilan baru untuk tema Sims, notch baru, dan nama Quest!",
+ "notes": "Tema Sims dilengkapi sampai rincian kecilnya: keadaan kosong, jendela, pesan salah, rundown, dan teks notch.",
  "history": [
+  {
+   "v": "2.1.0",
+   "d": "2026-12-24",
+   "items": [
+    "Tema Sims dilengkapi sampai rincian kecilnya: semua halaman yang masih kosong punya gambar, penjelasan, dan tombol untuk mulai mengisi.",
+    "Quest baru: pilih Daily atau Proyek sekali di awal, lalu isiannya muncul. Batal dan Simpan selalu di kanan bawah.",
+    "Ubah Daily dan Atur proyek terbuka sebagai jendela di tengah. Batal di Ubah Daily benar-benar mengembalikan isinya.",
+    "Lihat rundown membuka semua tahap proyek dalam satu jendela dan bisa langsung dicentang di situ.",
+    "Kartu timer menulis keadaannya: belum dimulai, berjalan, dijeda, atau target tercapai, lengkap dengan sisa waktunya.",
+    "Isian yang belum lengkap diberi pesan merah tepat di bawah kolomnya, dan menghapus sesuatu selalu ditanya dulu.",
+    "Mencentang quest cukup memunculkan kilau dan pesan satu baris. Tambahan XP dan koin terlihat di panel profil.",
+    "Kristal dan aura dari Hadiah level sekarang tampil di panel profil.",
+    "Wishlist: episode atau bab yang sudah dilewati bisa diketik langsung.",
+    "Notch: halaman Fokus menulis sisa waktu dan Lanjutkan kerja, alarm yang berbunyi punya ikon lonceng, dan catatan kosong menunjukkan cara mulai.",
+    "Diperbaiki: mengetik lalu langsung menekan tombol di Ubah Daily kadang membuat tekanannya tidak terhitung."
+   ]
+  },
   {
    "v": "2.0.0",
    "d": "2026-12-24",
@@ -165,18 +182,6 @@
     "Pipeline Video: beberapa video sekaligus, tiap tahap punya daftar tugas dan target fokus",
     "Belanja menghitung dana bebas dari saldo, tagihan wajib, dan dana target. Tagihan bisa diingatkan dan ditandai lunas",
     "StandBy jadi jam meja dengan agenda dan timer fokus. Buka dengan S di Dashboard"
-   ]
-  },
-  {
-   "v": "1.9.0",
-   "d": "2026-12-23",
-   "items": [
-    "Notch tema Reload memakai rancangan Batch 11 di semua halaman, pil, dan notifikasinya",
-    "Tambah quest, jadwal, catatan, dan pertanyaan AI langsung diketik di panel notch. Tab pindah kolom, Enter menyimpan, Esc batal",
-    "Tambah quest dari notch bisa pilih Centang, Hitungan, Fokus, atau Sekali, lengkap dengan XP dan stat",
-    "Screen Time di notch punya tab App, Kategori, dan 7 hari",
-    "Quest yang selesai tampil sebentar di pil, dan titik warna di Pengaturan notch mengganti tema app sekaligus",
-    "Pilihan baru di notch: gulir untuk ganti halaman, sembunyi saat layar penuh, dan Pomodoro otomatis ke fase berikutnya"
    ]
   }
  ]
