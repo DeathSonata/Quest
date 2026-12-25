@@ -1,24 +1,36 @@
 {
- "version": "2.1.5",
+ "version": "2.1.6",
  "sebelumnya": {
-  "version": "2.1.4",
-  "size": 121405426,
-  "sha256": "782de40f43fae352fb198ee602d3bb808dc7157ee53afb5b6ad23662b6a7bb57",
+  "version": "2.1.5",
+  "size": 121384110,
+  "sha256": "ce97e1c625551238cc80e170b72f564d0e40ed724f89c2010c4291d85344c1ef",
   "parts": [
-   "v2.1.4.part0",
-   "v2.1.4.part1",
-   "v2.1.4.part2"
+   "v2.1.5.part0",
+   "v2.1.5.part1",
+   "v2.1.5.part2"
   ]
  },
- "size": 121384110,
- "sha256": "ce97e1c625551238cc80e170b72f564d0e40ed724f89c2010c4291d85344c1ef",
+ "size": 121436970,
+ "sha256": "bf23bd629fdca9b89767e6913bb503c941cd9cf48d5ce89cbabbc9aecdca6f1a",
  "parts": [
-  "v2.1.5.part0",
-  "v2.1.5.part1",
-  "v2.1.5.part2"
+  "v2.1.6.part0",
+  "v2.1.6.part1",
+  "v2.1.6.part2"
  ],
- "notes": "Isian jam di Jadwal lebih gampang diketik",
+ "notes": "Notch tipis saat layar penuh, terjemah tanpa buka Quest, nada Pomodoro, dan perbaikan Shelf",
  "history": [
+  {
+   "v": "2.1.6",
+   "d": "2026-12-25",
+   "items": [
+    "Notch bisa jadi garis tipis hanya saat ada app layar penuh, dan kembali normal sesudahnya. Pilih di pengaturan notch: Jadi garis tipis, Layar penuh.",
+    "Waktu sebelum notch jadi tipis sekarang bisa 2 detik.",
+    "Terjemah layar (Alt+Shift+T) jalan lewat notch walau Quest ditutup.",
+    "Pomodoro berbunyi saat fokus atau istirahat selesai. Bisa dimatikan di pengaturan notch: Nada Pomodoro.",
+    "Shelf: file bisa diseret langsung ke WhatsApp dan app lain, seperti menyeret dari File Explorer. Panel notch menutup sendiri saat kamu menyeret keluar. File aslinya tetap di tempat semula.",
+    "Diperbaiki: sesudah membuka file dari Shelf, notch bisa turun ke belakang jendela lain sampai harus dinyalakan ulang."
+   ]
+  },
   {
    "v": "2.1.5",
    "d": "2026-12-25",
@@ -163,14 +175,6 @@
    "items": [
     "Tema Reload: garis karakter lebih halus dan tidak bergerigi. Pasang lagi paket gambar yang baru supaya gambar karakternya ikut lebih tajam.",
     "Waktu PC sedang berat, gambar karakter tidak lagi langsung diburamkan. Gerakannya dulu yang dikurangi, dan balik normal sendiri setelah PC lega."
-   ]
-  },
-  {
-   "v": "1.13.1",
-   "d": "2026-12-23",
-   "items": [
-    "StandBy sekarang muncul di depan app lain, termasuk browser layar penuh dan mode Quest jadi desktop. Begitu mouse gerak, app yang tadi kamu buka kembali ke depan.",
-    "Film atau video yang sedang diputar tidak lagi dianggap kamu pergi, di situs mana pun. Kalau videonya dijeda dan ditinggal, StandBy baru muncul."
    ]
   }
  ]
