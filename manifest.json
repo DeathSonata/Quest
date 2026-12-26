@@ -1,24 +1,33 @@
 {
- "version": "2.1.6",
+ "version": "2.1.7",
  "sebelumnya": {
-  "version": "2.1.5",
-  "size": 121384110,
-  "sha256": "ce97e1c625551238cc80e170b72f564d0e40ed724f89c2010c4291d85344c1ef",
+  "version": "2.1.6",
+  "size": 121436970,
+  "sha256": "bf23bd629fdca9b89767e6913bb503c941cd9cf48d5ce89cbabbc9aecdca6f1a",
   "parts": [
-   "v2.1.5.part0",
-   "v2.1.5.part1",
-   "v2.1.5.part2"
+   "v2.1.6.part0",
+   "v2.1.6.part1",
+   "v2.1.6.part2"
   ]
  },
- "size": 121436970,
- "sha256": "bf23bd629fdca9b89767e6913bb503c941cd9cf48d5ce89cbabbc9aecdca6f1a",
+ "size": 121427607,
+ "sha256": "7ed8251f7fd5c8ce6f032b2cac5c298ebb28333754c28edf07e1d40aa4a31558",
  "parts": [
-  "v2.1.6.part0",
-  "v2.1.6.part1",
-  "v2.1.6.part2"
+  "v2.1.7.part0",
+  "v2.1.7.part1",
+  "v2.1.7.part2"
  ],
- "notes": "Notch tipis saat layar penuh, terjemah tanpa buka Quest, nada Pomodoro, dan perbaikan Shelf",
+ "notes": "Pomodoro: pesan dan bunyi muncul bersamaan, tombol Lanjut dan Jeda, tampilan lonceng rancangan Jeroek",
  "history": [
+  {
+   "v": "2.1.7",
+   "d": "2026-12-26",
+   "items": [
+    "Pomodoro: pesan dan bunyinya sekarang muncul bersamaan, dengan tombol Lanjut dan Jeda. Tetap tampil dan berbunyi sampai kamu memilih.",
+    "Tampilan baru untuk pesan Pomodoro, jadwal, alarm, dan pengingat di notch: lonceng yang bergetar dan tombol di kanan. Rancangan Jeroek.",
+    "Pengingat minum dan gerak juga berbunyi pelan sekali."
+   ]
+  },
   {
    "v": "2.1.6",
    "d": "2026-12-25",
@@ -167,14 +176,6 @@
     "Kotak cari juga ada di bilah atas, dan menunjukkan jalan biasanya supaya lama-lama hafal sendiri.",
     "Menu sekarang menunjukkan isi tiap halaman. Tekan Kanan untuk masuk, atau klik langsung.",
     "Huruf tombol diseragamkan: B selalu musik, N selalu tambah, U selalu ubah. Belanja di Keuangan pindah ke T, Batas sosmed di Waktu Layar pindah ke L."
-   ]
-  },
-  {
-   "v": "1.13.2",
-   "d": "2026-12-23",
-   "items": [
-    "Tema Reload: garis karakter lebih halus dan tidak bergerigi. Pasang lagi paket gambar yang baru supaya gambar karakternya ikut lebih tajam.",
-    "Waktu PC sedang berat, gambar karakter tidak lagi langsung diburamkan. Gerakannya dulu yang dikurangi, dan balik normal sendiri setelah PC lega."
    ]
   }
  ]
