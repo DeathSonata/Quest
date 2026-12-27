@@ -1,24 +1,31 @@
 {
- "version": "2.1.8",
+ "version": "2.1.9",
  "sebelumnya": {
-  "version": "2.1.7",
-  "size": 121427607,
-  "sha256": "7ed8251f7fd5c8ce6f032b2cac5c298ebb28333754c28edf07e1d40aa4a31558",
+  "version": "2.1.8",
+  "size": 121487596,
+  "sha256": "d255cef31663a12c083d297c9faa4520b7055431f440109dce768724079ab098",
   "parts": [
-   "v2.1.7.part0",
-   "v2.1.7.part1",
-   "v2.1.7.part2"
+   "v2.1.8.part0",
+   "v2.1.8.part1",
+   "v2.1.8.part2"
   ]
  },
- "size": 121487596,
- "sha256": "d255cef31663a12c083d297c9faa4520b7055431f440109dce768724079ab098",
+ "size": 121437883,
+ "sha256": "a9b360800bc58aa6dfe062bf1347390beb280b8e8766d64773507e6c227b481b",
  "parts": [
-  "v2.1.8.part0",
-  "v2.1.8.part1",
-  "v2.1.8.part2"
+  "v2.1.9.part0",
+  "v2.1.9.part1",
+  "v2.1.9.part2"
  ],
- "notes": "Notch jadi garis tipis juga saat jendela di-maximize, dan kotak pilihan tema Sims dirapikan",
+ "notes": "Notch tidak lagi terbuka sendiri saat menengok ke atas di game yang mengunci crosshair",
  "history": [
+  {
+   "v": "2.1.9",
+   "d": "2026-12-27",
+   "items": [
+    "Diperbaiki: notch terbuka sendiri saat menengok ke atas dengan cepat di game yang mengunci crosshair. Selama tetikus dipegang game, notch tidak menghalangi, dan baru terbuka kalau kursor berdiam di atasnya sekitar setengah detik."
+   ]
+  },
   {
    "v": "2.1.8",
    "d": "2026-12-27",
@@ -163,17 +170,6 @@
     "Kelar satu wish dapat 25 koin, plus tempat untuk bintang dan kesan satu kalimat. Paling banyak 3 yang jalan bareng, supaya tidak menumpuk.",
     "Ganti tahun: wish yang belum kelar bisa dibawa ke tahun baru atau dilepas.",
     "Perbaikan: koin bonus yang umurnya lebih dari 40 hari dulu hilang sendiri dari saldo. Sekarang tidak lagi."
-   ]
-  },
-  {
-   "v": "1.14.1",
-   "d": "2026-12-24",
-   "items": [
-    "Perbaikan penting: Quest bisa gagal dibuka kalau timer masih nyala dari kemarin, atau kalau ada catatan makan yang umurnya lebih dari 45 hari. Sekarang tidak lagi.",
-    "Data lebih aman: file ditulis dengan cara yang tahan listrik mati, dan kalau tetap rusak Quest mengambil cadangan harian terbaru sendiri.",
-    "Kalau Quest gagal dibuka, muncul pilihan: coba lagi, pulihkan cadangan, atau kembali ke versi sebelumnya.",
-    "Pengaturan, Windows, Update app: ada tombol kembali ke versi sebelumnya, buka folder data, dan lihat catatan galat.",
-    "Cadangan harian dirapikan sendiri: 30 terakhir disimpan, yang lebih lama satu per bulan."
    ]
   }
  ]
