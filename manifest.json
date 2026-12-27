@@ -1,24 +1,32 @@
 {
- "version": "2.1.7",
+ "version": "2.1.8",
  "sebelumnya": {
-  "version": "2.1.6",
-  "size": 121436970,
-  "sha256": "bf23bd629fdca9b89767e6913bb503c941cd9cf48d5ce89cbabbc9aecdca6f1a",
+  "version": "2.1.7",
+  "size": 121427607,
+  "sha256": "7ed8251f7fd5c8ce6f032b2cac5c298ebb28333754c28edf07e1d40aa4a31558",
   "parts": [
-   "v2.1.6.part0",
-   "v2.1.6.part1",
-   "v2.1.6.part2"
+   "v2.1.7.part0",
+   "v2.1.7.part1",
+   "v2.1.7.part2"
   ]
  },
- "size": 121427607,
- "sha256": "7ed8251f7fd5c8ce6f032b2cac5c298ebb28333754c28edf07e1d40aa4a31558",
+ "size": 121487596,
+ "sha256": "d255cef31663a12c083d297c9faa4520b7055431f440109dce768724079ab098",
  "parts": [
-  "v2.1.7.part0",
-  "v2.1.7.part1",
-  "v2.1.7.part2"
+  "v2.1.8.part0",
+  "v2.1.8.part1",
+  "v2.1.8.part2"
  ],
- "notes": "Pomodoro: pesan dan bunyi muncul bersamaan, tombol Lanjut dan Jeda, tampilan lonceng rancangan Jeroek",
+ "notes": "Notch jadi garis tipis juga saat jendela di-maximize, dan kotak pilihan tema Sims dirapikan",
  "history": [
+  {
+   "v": "2.1.8",
+   "d": "2026-12-27",
+   "items": [
+    "Notch jadi garis tipis sekarang juga berlaku untuk jendela yang di-maximize, bukan cuma app layar penuh. Pilihannya berganti nama jadi Saat jendela memenuhi layar.",
+    "Diperbaiki: tulisan di kotak pilihan tema Sims kadang menabrak tanda panahnya."
+   ]
+  },
   {
    "v": "2.1.7",
    "d": "2026-12-26",
@@ -166,16 +174,6 @@
     "Kalau Quest gagal dibuka, muncul pilihan: coba lagi, pulihkan cadangan, atau kembali ke versi sebelumnya.",
     "Pengaturan, Windows, Update app: ada tombol kembali ke versi sebelumnya, buka folder data, dan lihat catatan galat.",
     "Cadangan harian dirapikan sendiri: 30 terakhir disimpan, yang lebih lama satu per bulan."
-   ]
-  },
-  {
-   "v": "1.14.0",
-   "d": "2026-12-24",
-   "items": [
-    "Tema Reload: tekan / dari layar mana pun untuk membuka kotak cari. Ketik yang kamu mau, misalnya belanja, batas, atau catat uang, lalu Enter. Quest, proyek, dan pengaturan juga ketemu.",
-    "Kotak cari juga ada di bilah atas, dan menunjukkan jalan biasanya supaya lama-lama hafal sendiri.",
-    "Menu sekarang menunjukkan isi tiap halaman. Tekan Kanan untuk masuk, atau klik langsung.",
-    "Huruf tombol diseragamkan: B selalu musik, N selalu tambah, U selalu ubah. Belanja di Keuangan pindah ke T, Batas sosmed di Waktu Layar pindah ke L."
    ]
   }
  ]
