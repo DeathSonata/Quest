@@ -1,5 +1,5 @@
 {
- "version": "0.11.1",
- "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.11.1.apk",
- "notes": "Jadwal diisi dari jam sampai jam. Quest yang baru dihapus tidak muncul lagi saat sinkron. Data Diary HP lebih hemat."
+ "version": "0.11.2",
+ "url": "https://raw.githubusercontent.com/DeathSonata/Quest/dist/android/Quest-0.11.2.apk",
+ "notes": "Tampilan disamakan dengan PC 2.1.10: tiga tema (Reload, Sims, Fallout), avatar tidak menumpuk sesudah ganti tema, dan pilihan stat di Atur skill lebih lega"
 }
