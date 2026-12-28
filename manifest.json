@@ -1,24 +1,31 @@
 {
- "version": "2.1.9",
+ "version": "2.1.10",
  "sebelumnya": {
-  "version": "2.1.8",
-  "size": 121487596,
-  "sha256": "d255cef31663a12c083d297c9faa4520b7055431f440109dce768724079ab098",
+  "version": "2.1.9",
+  "size": 121437883,
+  "sha256": "a9b360800bc58aa6dfe062bf1347390beb280b8e8766d64773507e6c227b481b",
   "parts": [
-   "v2.1.8.part0",
-   "v2.1.8.part1",
-   "v2.1.8.part2"
+   "v2.1.9.part0",
+   "v2.1.9.part1",
+   "v2.1.9.part2"
   ]
  },
- "size": 121437883,
- "sha256": "a9b360800bc58aa6dfe062bf1347390beb280b8e8766d64773507e6c227b481b",
+ "size": 121447685,
+ "sha256": "c69d7b46c5189c0c89478ab38423f19cf8df5a37273f375f6269ebf04475ac01",
  "parts": [
-  "v2.1.9.part0",
-  "v2.1.9.part1",
-  "v2.1.9.part2"
+  "v2.1.10.part0",
+  "v2.1.10.part1",
+  "v2.1.10.part2"
  ],
- "notes": "Notch tidak lagi terbuka sendiri saat menengok ke atas di game yang mengunci crosshair",
+ "notes": "Jadwal bisa tersambung ke Google Calendar",
  "history": [
+  {
+   "v": "2.1.10",
+   "d": "2026-12-28",
+   "items": [
+    "Jadwal bisa tersambung ke Google Calendar: Pengaturan, Data & update, Sinkron Google Calendar. Jadwal Quest otomatis muncul di kalender terpisah bernama Quest!, lengkap dengan pengingat di HP."
+   ]
+  },
   {
    "v": "2.1.9",
    "d": "2026-12-27",
@@ -158,18 +165,6 @@
    "d": "2026-12-24",
    "items": [
     "Wishlist: kalau PC dan HP sinkron, perubahan yang paling baru yang dipakai. Wish yang sudah kelar tidak akan balik jadi belum kelar gara-gara salinan lama."
-   ]
-  },
-  {
-   "v": "1.15.0",
-   "d": "2026-12-24",
-   "items": [
-    "Baru: Wishlist per tahun. Tulis game, film, series, buku, atau barang yang kamu mau di tahun itu. Tanpa tenggat dan tanpa hukuman, streak tidak terpengaruh.",
-    "Tema Reload: buka dari Menu, Quest, Wishlist, atau tekan / lalu ketik wishlist. Tema Sims dan lainnya: kartu Wishlist di halaman Quest.",
-    "Wish barang bisa jadi target belanja sendiri. Wish game bisa menghitung jam main dari Diary PC. Series dan buku tinggal tambah satu episode atau bab.",
-    "Kelar satu wish dapat 25 koin, plus tempat untuk bintang dan kesan satu kalimat. Paling banyak 3 yang jalan bareng, supaya tidak menumpuk.",
-    "Ganti tahun: wish yang belum kelar bisa dibawa ke tahun baru atau dilepas.",
-    "Perbaikan: koin bonus yang umurnya lebih dari 40 hari dulu hilang sendiri dari saldo. Sekarang tidak lagi."
    ]
   }
  ]
